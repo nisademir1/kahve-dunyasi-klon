@@ -1,9 +1,8 @@
 # AI-LOG.md — Yapay zeka kullanım günlüğü
 
-> Bu dosya projede yapay zekanın nasıl kullanıldığını kaydeder. Aşağıdaki kayıtlar taslaktır:
-> her kaydı **kendi deneyimine göre gözden geçir, düzelt ve eksikleri tamamla** (özellikle
-> "Elle yapılan düzeltmeler" ve "Değerlendirme" kısımları senin gözlemlerin olmalı).
-> Yeni çalışma yaptıkça kayıt eklemeye devam et.
+> Bu dosya projede yapay zekanın nasıl kullanıldığını kaydeder. Kodun büyük kısmı yapay zeka ile
+> üretildi; hedef siteyle karşılaştırma, hataların tespiti, kurulum ve testler benim tarafımdan yapıldı.
+> Yeni çalışma yaptıkça kayıt eklemeye devam ediyorum.
 
 **Kullanılan araç:** Claude (Anthropic) — sohbet ve kodlama ajanı
 
@@ -13,8 +12,8 @@
 - **Tarih:** Kasım 2026
 - **İstem (özet):** "kahvedunyasi.com'un Vue 3 + Vite ile Atomic Design kullanan klonunu yap."
 - **Çıktı:** Vue 3 + Vite + Vue Router ile ilk sürüm; atom/molecule/organism bileşenleri.
-- **Değerlendirme:** Görünüm hedef siteye benziyordu ancak sonradan gelen proje gereksinimlerine (Nuxt, TypeScript, Firebase) uymuyordu.
-- **Elle yapılan düzeltmeler:** _(doldur)_
+- **Değerlendirme:** Görünüm hedef siteye benziyordu ancak sonradan gelen proje gereksinimlerine (Nuxt, TypeScript, Firebase) uymuyordu. Ayrıca gerçek sitenin görsel ve metinleri kullanılmıştı.
+- **Elle yapılan düzeltmeler:** Projeyi kendi bilgisayarımda çalıştırıp gerçek siteyle ekran görüntüleri üzerinden karşılaştırdım; blog sayfası, Hikayemiz sayfası, boş kategori ekranı ve ürün kartı farklarını tespit edip düzelttirdim.
 
 ### 2. Gereksinim belgesinin analizi
 - **Tarih:** 18 Aralık 2026
@@ -31,14 +30,14 @@
 - **İstem:** "Projeyi yapmaya başla."
 - **Çıktı:** `nuxt.config.ts` (routeRules ile SSR/SSG/CSR dağılımı, runtimeConfig), `tsconfig.json` (strict), klasör yapısı.
 - **Kontrol:** `nuxt prepare` ve `vue-tsc` çalıştırıldı.
-- **Elle yapılan düzeltmeler:** _(doldur)_
+- **Elle yapılan düzeltmeler:** `titleTemplate` ilk olarak `nuxt.config.ts` içine fonksiyon olarak yazılmıştı; fonksiyon config içinde serileştirilemediği için `app.vue` içindeki `useHead`'e taşındı. İlk `npm run dev` çalıştırmasında çıkan Nuxt telemetri sorusuna "No" cevabı verildi.
 
 ### 5. Örnek veri üreticisi
-- **Çıktı:** `server-api/scripts/generate-data.ts` — 120 kurgusal ürün, 26 kategori, 8 kurgusal marka, kampanya, mağaza, SSS; ürün görselleri SVG yer tutucu olarak çiziliyor.
+- **Çıktı:** `server-api/scripts/generate-data.ts` — 120 kurgusal ürün, 24 kategori (5 ana + 19 alt), 8 kurgusal marka, kampanya, mağaza, SSS; ürün görselleri SVG yer tutucu olarak çiziliyor.
 - **Değerlendirme:** Hedef sitenin verisi kullanılmadığı için etik kurala uygun. Tohumlu rastgele sayı üreteciyle her çalıştırmada aynı veri üretiliyor.
 
 ### 6. Express API
-- **Çıktı:** 18 GET ucu; `/api/products` ve `/api/search` filtre + sıralama + sayfalama destekliyor; tutarlı 400/404/500 yanıtları, CORS.
+- **Çıktı:** 19 GET ucu (sonradan `/api/workshops` eklendi); `/api/products` ve `/api/search` filtre + sıralama + sayfalama destekliyor; tutarlı 400/404/500 yanıtları, CORS.
 - **Kontrol:** Uçlar `curl` ile test edildi (geçersiz sıralama → 400, olmayan ürün → 404).
 - **Elle yapılan düzeltmeler:** Favoriler için çok sayıda istek atan ilk çözüm yerine `ids` parametresi eklendi.
 
@@ -56,14 +55,33 @@
 
 ### 10. Uçtan uca akış testi
 - **Test:** Kayıt → ürün sayfası → sepete ekle → adres ekle → kargo seç → kart bilgisi (hatalı/boş form kontrolü) → sipariş onayı → siparişlerim → çıkış sonrası korumalı sayfa yönlendirmesi.
-- **Sonuç:** Akış hatasız tamamlandı. _(Kendi bilgisayarında tekrar dene ve sonucu yaz.)_
+- **Sonuç:** Akış hatasız tamamlandı. Firebase'i bağladıktan sonra kendi bilgisayarımda test hesabıyla tekrar denedim; kullanıcı Authentication'da, sipariş Firestore'daki `orders` koleksiyonunda göründü.
 
 ### 11. Eski Vue sürümünün tasarımlarının Nuxt'a taşınması
 - **Tarih:** 19-20 Aralık 2026
 - **İstem (özet):** "Gereksinimlerden önceki son projeyi temel alarak gereksinimlere göre değiştir."
 - **Çıktı:** Eski projedeki header, mobil menü, sepet çekmecesi/sayfası, Hikayemiz, Atölye, Kurumsal Hediyeler, Sipariş Sorgula, SSS, Mağazalar, Blog ve giriş ekranı tasarımları TypeScript bileşenlerine taşındı; gerçek site metinleri ve görselleri özgün içerik ve yer tutucularla değiştirildi.
-- **Değerlendirme:** _(doldur — tasarım benzerliğini kendin kontrol et)_
-- **Elle yapılan düzeltmeler:** _(doldur)_
+- **Değerlendirme:** İlk Nuxt sürümü hedef siteden çok farklı görünüyordu; eski sürümün tasarımları taşınınca benzerlik belirgin şekilde arttı.
+- **Elle yapılan düzeltmeler:** İlk çizilen logo gerçek logoya (bordo-sarı yuvarlak, kavisli yazı) fazla benziyordu; etik kural gereği özgün bir fincan amblemiyle değiştirildi. Gerçek footer telif satırı ve gerçek blog metinleri de kullanılmadı, yerine özgün metinler yazıldı.
+
+### 12. Hedef siteyle ikinci karşılaştırma ve düzeltmeler
+- **Tarih:** 20 Aralık 2026
+- **İstem (özet):** Gerçek site ile projenin aynı sayfalarının ekran görüntüleri yan yana verilip farkların düzeltilmesi istendi.
+- **Tespit ettiğim farklar:** Üst menüde açılır listenin kapanmayıp sayfa üstünde silik kalması (hata), kategori sayfasında "Tüm Ürünler" butonunun olmaması, Sırala ikonunun farklı olması, Kahve sayfasında "Çok Satanlar" şeridinin eksikliği, ürün kartlarında gerçekte olmayan etiketler, sepetteki üründe adet seçicinin farklı tasarımı, ana sayfada alt kategorilerin de listelenmesi, arama paneli ve giriş ekranının farklı açılması.
+- **Çıktı:** Hepsi düzeltildi. Filtrele butonu masaüstünde gizlendi ama gereksinimdeki "Filtre paneli (mobil)" için mobilde bırakıldı; giriş modalı da gereksinim gereği yorum yazma ve sipariş sorgulamada kullanılmaya devam ediyor.
+- **Değerlendirme:** Yapay zeka sayfaları tek tek ekran görüntüsüyle kontrol etse de gerçek siteyle karşılaştırmayı ancak ben görüntü verince yapabildi; benzerlik kontrolü bende kaldı.
+
+### 13. Firebase kurulumu
+- **Tarih:** 20 Aralık 2026
+- **İstem:** Firebase projesinin adım adım kurulması.
+- **Yapılan:** Firebase projesi oluşturuldu, Email/Password girişi ve Firestore (Standard edition) açıldı, `firestore.rules` yayınlandı, web uygulaması eklenip yapılandırma değerleri `.env` dosyasına yazıldı.
+- **Karşılaşılan sorun:** Firestore oluştururken konum (location) listesi Opera tarayıcısında açılmadı; Chrome'a geçince sorun çözüldü.
+- **Not:** Yapılandırma değerleri yalnızca `.env` içinde, repoya eklenmedi.
+
+### 14. Git geçmişi
+- **Tarih:** 20 Aralık 2026
+- **Yapılan:** Proje 58 anlamlı parçaya bölünerek commit edildi (iskelet, tipler, API, store'lar, bileşen katmanları, sayfalar, dokümanlar) ve GitHub'a yüklendi. `.env` dosyasının repoya gitmediği kontrol edildi.
+- **Karşılaşılan sorun:** GitHub'da depo oluşturulmadan `git push` yapıldığı için "Repository not found" hatası alındı; depo açıldıktan sonra yükleme başarılı oldu.
 
 ---
 

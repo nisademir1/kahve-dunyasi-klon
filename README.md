@@ -10,7 +10,7 @@ Web Programlama dersi dönem projesi: bir kahve ve çikolata e-ticaret sitesinin
 ## Hedef site
 
 - **Site:** kahvedunyasi.com
-- **Seçim gerekçesi:** _(kendi cümlelerinle yaz: ör. kategori, ürün detay, hediye ve kampanya sayfalarıyla 15+ sayfalık zengin yapı, mobil uyumlu tasarım…)_
+- **Seçim gerekçesi:** Kahve Dünyası; kategori ve alt kategori listeleri, ürün detayı, sepet ve çok adımlı ödeme akışının yanında Hikayemiz, Atölye, Mağazalar, Blog, SSS ve kurumsal sayfalar gibi 15'ten fazla farklı sayfa içerdiği için seçildi. Mini sepet, mobil menü, arama paneli gibi pencereleri ve mobil uyumlu tasarımı da projede istenen bileşen çeşitliliğini karşılıyor.
 
 ## Kurulum ve çalıştırma
 
@@ -147,4 +147,8 @@ Hatalar tutarlı biçimde döner: `{ "success": false, "status": 404, "message":
 - Demo modunda şifre sıfırlama e-postası gönderilmez.
 - `npm run generate` çıktısında SSR sayfaları statik HTML olarak üretilmez (yalnızca SSG sayfaları); bu sayfalar `200.html` üzerinden tarayıcıda çizilir. Karma render için `npm run build` kullanılmalıdır.
 - Google ile giriş eklenmedi.
-- _(Kendi testlerinde bulduğun eksikleri buraya ekle.)_
+- Gerçek site SMS ile giriş yapıyor; bu projede Firebase e-posta/şifre girişi kullanıldı (giriş sayfasının görünümü hedef siteye benzetildi).
+- Hedef sitenin logosu, ürün fotoğrafları, ürün adları/fiyatları ve sayfa metinleri etik kural gereği kullanılmadı; yerlerinde yer tutucu görseller ve özgün metinler var.
+- "Filtrele" butonu hedef sitede yok; gereksinimdeki mobil filtre paneli için yalnızca mobilde gösteriliyor.
+- İngilizce dil seçeneği ve mobil uygulama indirme bağlantıları çalışmıyor (yalnızca görünüm).
+- Mağazalar sayfasındaki harita için internet bağlantısı gerekir.
