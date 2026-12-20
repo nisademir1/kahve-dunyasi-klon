@@ -1,0 +1,6813 @@
+[
+  {
+    "id": 1,
+    "slug": "kahve-severler-hediye-kutusu-1",
+    "name": "Kahve Severler Hediye Kutusu",
+    "shortDescription": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu.",
+    "description": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "hediye-gonder",
+    "subcategorySlug": "hediye-kutulari",
+    "brandSlug": "kakao-atolyesi",
+    "price": 1515,
+    "oldPrice": 1895,
+    "images": [
+      "/img/products/hediye-kutulari-2-1.svg",
+      "/img/products/hediye-kutulari-2-2.svg",
+      "/img/products/hediye-kutulari-2-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Online Özel",
+        "color": "#6c0733"
+      },
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 0,
+    "tags": [
+      "hediye kutuları",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-03-03T00:00:00.000Z",
+    "salesCount": 2619
+  },
+  {
+    "id": 2,
+    "slug": "dogum-gunu-kutusu-2",
+    "name": "Doğum Günü Kutusu",
+    "shortDescription": "Özel günler için mesaj kartlı hediyelik ürünler.",
+    "description": "Özel günler için mesaj kartlı hediyelik ürünler. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "hediye-gonder",
+    "subcategorySlug": "ozel-gun",
+    "brandSlug": "demlik",
+    "price": 240,
+    "oldPrice": 300,
+    "images": [
+      "/img/products/ozel-gun-7-1.svg",
+      "/img/products/ozel-gun-7-2.svg",
+      "/img/products/ozel-gun-7-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 63,
+    "tags": [
+      "özel gün",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-04-25T00:00:00.000Z",
+    "salesCount": 3773
+  },
+  {
+    "id": 3,
+    "slug": "orta-kavrulmus-turk-kahvesi-100-g-3",
+    "name": "Orta Kavrulmuş Türk Kahvesi 100 g",
+    "shortDescription": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi.",
+    "description": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "turk-kahvesi",
+    "brandSlug": "demlik",
+    "price": 165,
+    "oldPrice": null,
+    "images": [
+      "/img/products/turk-kahvesi-1-1.svg",
+      "/img/products/turk-kahvesi-1-2.svg",
+      "/img/products/turk-kahvesi-1-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 18
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 22
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 23
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 81,
+    "tags": [
+      "türk kahvesi",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "100 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-24T00:00:00.000Z",
+    "salesCount": 3883
+  },
+  {
+    "id": 4,
+    "slug": "kolombiya-filtre-kahve-250-g-4",
+    "name": "Kolombiya Filtre Kahve 250 g",
+    "shortDescription": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve.",
+    "description": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "filtre-kahve",
+    "brandSlug": "sutlu-ruya",
+    "price": 455,
+    "oldPrice": null,
+    "images": [
+      "/img/products/filtre-kahve-1-1.svg",
+      "/img/products/filtre-kahve-1-2.svg",
+      "/img/products/filtre-kahve-1-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 19
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 7
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 22
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 84,
+    "tags": [
+      "filtre kahve",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-03-23T00:00:00.000Z",
+    "salesCount": 1057
+  },
+  {
+    "id": 5,
+    "slug": "yogun-kapsul-kahve-10-lu-5",
+    "name": "Yoğun Kapsül Kahve 10'lu",
+    "shortDescription": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar.",
+    "description": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "kapsul-kahve",
+    "brandSlug": "sutlu-ruya",
+    "price": 285,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kapsul-kahve-1-1.svg",
+      "/img/products/kapsul-kahve-1-2.svg",
+      "/img/products/kapsul-kahve-1-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 59,
+    "tags": [
+      "kapsül kahve",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "10'lu"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-21T00:00:00.000Z",
+    "salesCount": 1894
+  },
+  {
+    "id": 6,
+    "slug": "espresso-cekirdek-250-g-6",
+    "name": "Espresso Çekirdek 250 g",
+    "shortDescription": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve.",
+    "description": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "espresso",
+    "brandSlug": "demlik",
+    "price": 1080,
+    "oldPrice": null,
+    "images": [
+      "/img/products/espresso-0-1.svg",
+      "/img/products/espresso-0-2.svg",
+      "/img/products/espresso-0-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 38
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 12
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 5
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 54,
+    "tags": [
+      "espresso",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-12-06T00:00:00.000Z",
+    "salesCount": 3286
+  },
+  {
+    "id": 7,
+    "slug": "geleneksel-salep-250-g-7",
+    "name": "Geleneksel Salep 250 g",
+    "shortDescription": "Sütle hazırlanan, kış günlerinin sıcak içeceği.",
+    "description": "Sütle hazırlanan, kış günlerinin sıcak içeceği. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "salep-ve-sicak-cikolata",
+    "brandSlug": "kakao-atolyesi",
+    "price": 250,
+    "oldPrice": null,
+    "images": [
+      "/img/products/salep-ve-sicak-cikolata-1-1.svg",
+      "/img/products/salep-ve-sicak-cikolata-1-2.svg",
+      "/img/products/salep-ve-sicak-cikolata-1-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 7
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 38
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 5
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 41,
+    "tags": [
+      "salep ve sıcak çikolata",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-12-21T00:00:00.000Z",
+    "salesCount": 3085
+  },
+  {
+    "id": 8,
+    "slug": "3-u-1-arada-klasik-20-li-8",
+    "name": "3'ü 1 Arada Klasik 20'li",
+    "shortDescription": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve.",
+    "description": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "hazir-kahveler",
+    "brandSlug": "bitter-dukkan",
+    "price": 285,
+    "oldPrice": null,
+    "images": [
+      "/img/products/hazir-kahveler-9-1.svg",
+      "/img/products/hazir-kahveler-9-2.svg",
+      "/img/products/hazir-kahveler-9-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Online Özel",
+        "color": "#6c0733"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 71,
+    "tags": [
+      "hazır kahveler",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "20'li"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-01-19T00:00:00.000Z",
+    "salesCount": 3962
+  },
+  {
+    "id": 9,
+    "slug": "karamel-surup-250-ml-9",
+    "name": "Karamel Şurup 250 ml",
+    "shortDescription": "Kahve ve tatlılara aroma katmak için şurup.",
+    "description": "Kahve ve tatlılara aroma katmak için şurup. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "suruplar",
+    "brandSlug": "anadolu-kavurma",
+    "price": 205,
+    "oldPrice": null,
+    "images": [
+      "/img/products/suruplar-1-1.svg",
+      "/img/products/suruplar-1-2.svg",
+      "/img/products/suruplar-1-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 37
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 30
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 3
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 77,
+    "tags": [
+      "şuruplar",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-04-17T00:00:00.000Z",
+    "salesCount": 4856
+  },
+  {
+    "id": 10,
+    "slug": "bitter-tablet-cikolata-80-g-10",
+    "name": "Bitter Tablet Çikolata 80 g",
+    "shortDescription": "Yüksek kakao oranlı, ince dokulu tablet çikolata.",
+    "description": "Yüksek kakao oranlı, ince dokulu tablet çikolata. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "atistirmalik-ve-cikolata",
+    "brandSlug": "anadolu-kavurma",
+    "price": 220,
+    "oldPrice": null,
+    "images": [
+      "/img/products/atistirmalik-ve-cikolata-5-1.svg",
+      "/img/products/atistirmalik-ve-cikolata-5-2.svg",
+      "/img/products/atistirmalik-ve-cikolata-5-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 39,
+    "tags": [
+      "atıştırmalık ve çikolata",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [
+      "3-al-2-ode"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "80 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-11T00:00:00.000Z",
+    "salesCount": 3041
+  },
+  {
+    "id": 11,
+    "slug": "karisik-cikolata-kutusu-250-g-11",
+    "name": "Karışık Çikolata Kutusu 250 g",
+    "shortDescription": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu.",
+    "description": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "kutu-cikolata",
+    "brandSlug": "findik-bahcesi",
+    "price": 525,
+    "oldPrice": 655,
+    "images": [
+      "/img/products/kutu-cikolata-6-1.svg",
+      "/img/products/kutu-cikolata-6-2.svg",
+      "/img/products/kutu-cikolata-6-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 100,
+    "tags": [
+      "kutu çikolata",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-02T00:00:00.000Z",
+    "salesCount": 861
+  },
+  {
+    "id": 12,
+    "slug": "cikolata-kapli-findik-150-g-12",
+    "name": "Çikolata Kaplı Fındık 150 g",
+    "shortDescription": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık.",
+    "description": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "cikolata-kaplilar",
+    "brandSlug": "bitter-dukkan",
+    "price": 130,
+    "oldPrice": null,
+    "images": [
+      "/img/products/cikolata-kaplilar-9-1.svg",
+      "/img/products/cikolata-kaplilar-9-2.svg",
+      "/img/products/cikolata-kaplilar-9-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 55,
+    "tags": [
+      "çikolata kaplılar",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "150 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "salesCount": 1782
+  },
+  {
+    "id": 13,
+    "slug": "seker-ilavesiz-bitter-40-g-13",
+    "name": "Şeker İlavesiz Bitter 40 g",
+    "shortDescription": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri.",
+    "description": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "fit-lezzetler",
+    "brandSlug": "kakao-atolyesi",
+    "price": 50,
+    "oldPrice": 65,
+    "images": [
+      "/img/products/fit-lezzetler-8-1.svg",
+      "/img/products/fit-lezzetler-8-2.svg",
+      "/img/products/fit-lezzetler-8-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 39,
+    "tags": [
+      "fit lezzetler",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "40 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00.000Z",
+    "salesCount": 2370
+  },
+  {
+    "id": 14,
+    "slug": "turk-kahvesi-fincani-ikili-14",
+    "name": "Türk Kahvesi Fincanı İkili",
+    "shortDescription": "Kahve keyfini tamamlayan şık servis ürünleri.",
+    "description": "Kahve keyfini tamamlayan şık servis ürünleri. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "fincan-ve-kupa",
+    "brandSlug": "demlik",
+    "price": 605,
+    "oldPrice": null,
+    "images": [
+      "/img/products/fincan-ve-kupa-2-1.svg",
+      "/img/products/fincan-ve-kupa-2-2.svg",
+      "/img/products/fincan-ve-kupa-2-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 11,
+    "tags": [
+      "fincan ve kupa",
+      "demlik"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-24T00:00:00.000Z",
+    "salesCount": 1593
+  },
+  {
+    "id": 15,
+    "slug": "paslanmaz-celik-termos-350-ml-15",
+    "name": "Paslanmaz Çelik Termos 350 ml",
+    "shortDescription": "İçeceğinizin sıcaklığını saatlerce koruyan termos.",
+    "description": "İçeceğinizin sıcaklığını saatlerce koruyan termos. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "termos",
+    "brandSlug": "sutlu-ruya",
+    "price": 500,
+    "oldPrice": 625,
+    "images": [
+      "/img/products/termos-5-1.svg",
+      "/img/products/termos-5-2.svg",
+      "/img/products/termos-5-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 0,
+    "tags": [
+      "termos",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "350 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-03T00:00:00.000Z",
+    "salesCount": 1928
+  },
+  {
+    "id": 16,
+    "slug": "french-press-16",
+    "name": "French Press",
+    "shortDescription": "Evde kahve demlemek için gerekli ekipmanlar.",
+    "description": "Evde kahve demlemek için gerekli ekipmanlar. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "demleme-ekipmani",
+    "brandSlug": "sutlu-ruya",
+    "price": 1015,
+    "oldPrice": 1270,
+    "images": [
+      "/img/products/demleme-ekipmani-4-1.svg",
+      "/img/products/demleme-ekipmani-4-2.svg",
+      "/img/products/demleme-ekipmani-4-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Çok Satan",
+        "color": "#d6a81c"
+      },
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 89,
+    "tags": [
+      "demleme ekipmanı",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-12-06T00:00:00.000Z",
+    "salesCount": 901
+  },
+  {
+    "id": 17,
+    "slug": "saf-kakao-200-g-17",
+    "name": "Saf Kakao 200 g",
+    "shortDescription": "Pasta ve içecek hazırlamak için yoğun aromalı kakao tozu.",
+    "description": "Pasta ve içecek hazırlamak için yoğun aromalı kakao tozu. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "kakao",
+    "brandSlug": "fincan-kopuk",
+    "price": 165,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kakao-8-1.svg",
+      "/img/products/kakao-8-2.svg",
+      "/img/products/kakao-8-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 19,
+    "tags": [
+      "kakao",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "200 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-04T00:00:00.000Z",
+    "salesCount": 2151
+  },
+  {
+    "id": 18,
+    "slug": "bitter-kuvertur-500-g-18",
+    "name": "Bitter Kuvertür 500 g",
+    "shortDescription": "Kaplama ve dekor için kolay eriyen kuvertür çikolata.",
+    "description": "Kaplama ve dekor için kolay eriyen kuvertür çikolata. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "kuvertur-cikolata",
+    "brandSlug": "kakao-atolyesi",
+    "price": 385,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kuvertur-cikolata-8-1.svg",
+      "/img/products/kuvertur-cikolata-8-2.svg",
+      "/img/products/kuvertur-cikolata-8-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 29,
+    "tags": [
+      "kuvertür çikolata",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-07-04T00:00:00.000Z",
+    "salesCount": 4211
+  },
+  {
+    "id": 19,
+    "slug": "bitter-pul-cikolata-200-g-19",
+    "name": "Bitter Pul Çikolata 200 g",
+    "shortDescription": "Kek ve kurabiyeler için damla çikolata.",
+    "description": "Kek ve kurabiyeler için damla çikolata. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "pul-cikolata",
+    "brandSlug": "kakao-atolyesi",
+    "price": 130,
+    "oldPrice": 165,
+    "images": [
+      "/img/products/pul-cikolata-9-1.svg",
+      "/img/products/pul-cikolata-9-2.svg",
+      "/img/products/pul-cikolata-9-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 111,
+    "tags": [
+      "pul çikolata",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "200 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-09-22T00:00:00.000Z",
+    "salesCount": 4757
+  },
+  {
+    "id": 20,
+    "slug": "cikolata-severler-hediye-kutusu-20",
+    "name": "Çikolata Severler Hediye Kutusu",
+    "shortDescription": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu.",
+    "description": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "hediye-gonder",
+    "subcategorySlug": "hediye-kutulari",
+    "brandSlug": "fincan-kopuk",
+    "price": 805,
+    "oldPrice": null,
+    "images": [
+      "/img/products/hediye-kutulari-5-1.svg",
+      "/img/products/hediye-kutulari-5-2.svg",
+      "/img/products/hediye-kutulari-5-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 47,
+    "tags": [
+      "hediye kutuları",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-14T00:00:00.000Z",
+    "salesCount": 3620
+  },
+  {
+    "id": 21,
+    "slug": "gecmis-olsun-kutusu-21",
+    "name": "Geçmiş Olsun Kutusu",
+    "shortDescription": "Özel günler için mesaj kartlı hediyelik ürünler.",
+    "description": "Özel günler için mesaj kartlı hediyelik ürünler. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "hediye-gonder",
+    "subcategorySlug": "ozel-gun",
+    "brandSlug": "demlik",
+    "price": 695,
+    "oldPrice": null,
+    "images": [
+      "/img/products/ozel-gun-7-1.svg",
+      "/img/products/ozel-gun-7-2.svg",
+      "/img/products/ozel-gun-7-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 46,
+    "tags": [
+      "özel gün",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-06-13T00:00:00.000Z",
+    "salesCount": 3853
+  },
+  {
+    "id": 22,
+    "slug": "cok-kavrulmus-turk-kahvesi-100-g-22",
+    "name": "Çok Kavrulmuş Türk Kahvesi 100 g",
+    "shortDescription": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi.",
+    "description": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "turk-kahvesi",
+    "brandSlug": "fincan-kopuk",
+    "price": 210,
+    "oldPrice": null,
+    "images": [
+      "/img/products/turk-kahvesi-6-1.svg",
+      "/img/products/turk-kahvesi-6-2.svg",
+      "/img/products/turk-kahvesi-6-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 2
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 29
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 23
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 64,
+    "tags": [
+      "türk kahvesi",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "100 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-22T00:00:00.000Z",
+    "salesCount": 4486
+  },
+  {
+    "id": 23,
+    "slug": "etiyopya-filtre-kahve-250-g-23",
+    "name": "Etiyopya Filtre Kahve 250 g",
+    "shortDescription": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve.",
+    "description": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "filtre-kahve",
+    "brandSlug": "sutlu-ruya",
+    "price": 1095,
+    "oldPrice": null,
+    "images": [
+      "/img/products/filtre-kahve-3-1.svg",
+      "/img/products/filtre-kahve-3-2.svg",
+      "/img/products/filtre-kahve-3-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 20
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 5
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 30
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 22,
+    "tags": [
+      "filtre kahve",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-06-10T00:00:00.000Z",
+    "salesCount": 1989
+  },
+  {
+    "id": 24,
+    "slug": "yumusak-icimli-kapsul-kahve-10-lu-24",
+    "name": "Yumuşak İçimli Kapsül Kahve 10'lu",
+    "shortDescription": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar.",
+    "description": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "kapsul-kahve",
+    "brandSlug": "sutlu-ruya",
+    "price": 275,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kapsul-kahve-4-1.svg",
+      "/img/products/kapsul-kahve-4-2.svg",
+      "/img/products/kapsul-kahve-4-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 112,
+    "tags": [
+      "kapsül kahve",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "10'lu"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-05-07T00:00:00.000Z",
+    "salesCount": 4490
+  },
+  {
+    "id": 25,
+    "slug": "espresso-blend-250-g-25",
+    "name": "Espresso Blend 250 g",
+    "shortDescription": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve.",
+    "description": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "espresso",
+    "brandSlug": "demlik",
+    "price": 1135,
+    "oldPrice": 1420,
+    "images": [
+      "/img/products/espresso-2-1.svg",
+      "/img/products/espresso-2-2.svg",
+      "/img/products/espresso-2-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 24
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 22
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 27
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 41,
+    "tags": [
+      "espresso",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-22T00:00:00.000Z",
+    "salesCount": 1526
+  },
+  {
+    "id": 26,
+    "slug": "tarcinli-salep-250-g-26",
+    "name": "Tarçınlı Salep 250 g",
+    "shortDescription": "Sütle hazırlanan, kış günlerinin sıcak içeceği.",
+    "description": "Sütle hazırlanan, kış günlerinin sıcak içeceği. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "salep-ve-sicak-cikolata",
+    "brandSlug": "kakao-atolyesi",
+    "price": 265,
+    "oldPrice": null,
+    "images": [
+      "/img/products/salep-ve-sicak-cikolata-1-1.svg",
+      "/img/products/salep-ve-sicak-cikolata-1-2.svg",
+      "/img/products/salep-ve-sicak-cikolata-1-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 33
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 13
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 7
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 53,
+    "tags": [
+      "salep ve sıcak çikolata",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-04-02T00:00:00.000Z",
+    "salesCount": 4349
+  },
+  {
+    "id": 27,
+    "slug": "2-si-1-arada-20-li-27",
+    "name": "2'si 1 Arada 20'li",
+    "shortDescription": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve.",
+    "description": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "hazir-kahveler",
+    "brandSlug": "kakao-atolyesi",
+    "price": 335,
+    "oldPrice": 420,
+    "images": [
+      "/img/products/hazir-kahveler-1-1.svg",
+      "/img/products/hazir-kahveler-1-2.svg",
+      "/img/products/hazir-kahveler-1-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 22,
+    "tags": [
+      "hazır kahveler",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "20'li"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-09-24T00:00:00.000Z",
+    "salesCount": 1016
+  },
+  {
+    "id": 28,
+    "slug": "vanilya-surup-250-ml-28",
+    "name": "Vanilya Şurup 250 ml",
+    "shortDescription": "Kahve ve tatlılara aroma katmak için şurup.",
+    "description": "Kahve ve tatlılara aroma katmak için şurup. Çekirdek Evi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "suruplar",
+    "brandSlug": "cekirdek-evi",
+    "price": 360,
+    "oldPrice": null,
+    "images": [
+      "/img/products/suruplar-0-1.svg",
+      "/img/products/suruplar-0-2.svg",
+      "/img/products/suruplar-0-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 35
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 27
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 5
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 20,
+    "tags": [
+      "şuruplar",
+      "çekirdek evi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Çekirdek Evi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-25T00:00:00.000Z",
+    "salesCount": 2782
+  },
+  {
+    "id": 29,
+    "slug": "sutlu-tablet-cikolata-80-g-29",
+    "name": "Sütlü Tablet Çikolata 80 g",
+    "shortDescription": "Yüksek kakao oranlı, ince dokulu tablet çikolata.",
+    "description": "Yüksek kakao oranlı, ince dokulu tablet çikolata. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "atistirmalik-ve-cikolata",
+    "brandSlug": "sutlu-ruya",
+    "price": 190,
+    "oldPrice": 240,
+    "images": [
+      "/img/products/atistirmalik-ve-cikolata-9-1.svg",
+      "/img/products/atistirmalik-ve-cikolata-9-2.svg",
+      "/img/products/atistirmalik-ve-cikolata-9-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 40,
+    "tags": [
+      "atıştırmalık ve çikolata",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [
+      "3-al-2-ode"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "80 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-09-26T00:00:00.000Z",
+    "salesCount": 1454
+  },
+  {
+    "id": 30,
+    "slug": "pralin-kutusu-250-g-30",
+    "name": "Pralin Kutusu 250 g",
+    "shortDescription": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu.",
+    "description": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "kutu-cikolata",
+    "brandSlug": "anadolu-kavurma",
+    "price": 430,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kutu-cikolata-2-1.svg",
+      "/img/products/kutu-cikolata-2-2.svg",
+      "/img/products/kutu-cikolata-2-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 50,
+    "tags": [
+      "kutu çikolata",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "salesCount": 444
+  },
+  {
+    "id": 31,
+    "slug": "cikolata-kapli-badem-150-g-31",
+    "name": "Çikolata Kaplı Badem 150 g",
+    "shortDescription": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık.",
+    "description": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "cikolata-kaplilar",
+    "brandSlug": "fincan-kopuk",
+    "price": 355,
+    "oldPrice": null,
+    "images": [
+      "/img/products/cikolata-kaplilar-6-1.svg",
+      "/img/products/cikolata-kaplilar-6-2.svg",
+      "/img/products/cikolata-kaplilar-6-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 70,
+    "tags": [
+      "çikolata kaplılar",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "150 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-07T00:00:00.000Z",
+    "salesCount": 1490
+  },
+  {
+    "id": 32,
+    "slug": "proteinli-cikolata-bar-40-g-32",
+    "name": "Proteinli Çikolata Bar 40 g",
+    "shortDescription": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri.",
+    "description": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "fit-lezzetler",
+    "brandSlug": "findik-bahcesi",
+    "price": 240,
+    "oldPrice": null,
+    "images": [
+      "/img/products/fit-lezzetler-4-1.svg",
+      "/img/products/fit-lezzetler-4-2.svg",
+      "/img/products/fit-lezzetler-4-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 102,
+    "tags": [
+      "fit lezzetler",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "40 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-02T00:00:00.000Z",
+    "salesCount": 3408
+  },
+  {
+    "id": 33,
+    "slug": "porselen-kupa-33",
+    "name": "Porselen Kupa",
+    "shortDescription": "Kahve keyfini tamamlayan şık servis ürünleri.",
+    "description": "Kahve keyfini tamamlayan şık servis ürünleri. Çekirdek Evi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "fincan-ve-kupa",
+    "brandSlug": "cekirdek-evi",
+    "price": 700,
+    "oldPrice": 875,
+    "images": [
+      "/img/products/fincan-ve-kupa-1-1.svg",
+      "/img/products/fincan-ve-kupa-1-2.svg",
+      "/img/products/fincan-ve-kupa-1-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 74,
+    "tags": [
+      "fincan ve kupa",
+      "çekirdek evi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Çekirdek Evi"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-04T00:00:00.000Z",
+    "salesCount": 1440
+  },
+  {
+    "id": 34,
+    "slug": "seyahat-bardagi-350-ml-34",
+    "name": "Seyahat Bardağı 350 ml",
+    "shortDescription": "İçeceğinizin sıcaklığını saatlerce koruyan termos.",
+    "description": "İçeceğinizin sıcaklığını saatlerce koruyan termos. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "termos",
+    "brandSlug": "kakao-atolyesi",
+    "price": 355,
+    "oldPrice": null,
+    "images": [
+      "/img/products/termos-4-1.svg",
+      "/img/products/termos-4-2.svg",
+      "/img/products/termos-4-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 0,
+    "tags": [
+      "termos",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "350 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-09T00:00:00.000Z",
+    "salesCount": 3186
+  },
+  {
+    "id": 35,
+    "slug": "bakir-cezve-35",
+    "name": "Bakır Cezve",
+    "shortDescription": "Evde kahve demlemek için gerekli ekipmanlar.",
+    "description": "Evde kahve demlemek için gerekli ekipmanlar. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "demleme-ekipmani",
+    "brandSlug": "anadolu-kavurma",
+    "price": 785,
+    "oldPrice": null,
+    "images": [
+      "/img/products/demleme-ekipmani-7-1.svg",
+      "/img/products/demleme-ekipmani-7-2.svg",
+      "/img/products/demleme-ekipmani-7-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 77,
+    "tags": [
+      "demleme ekipmanı",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-09-25T00:00:00.000Z",
+    "salesCount": 3045
+  },
+  {
+    "id": 36,
+    "slug": "alkali-kakao-200-g-36",
+    "name": "Alkali Kakao 200 g",
+    "shortDescription": "Pasta ve içecek hazırlamak için yoğun aromalı kakao tozu.",
+    "description": "Pasta ve içecek hazırlamak için yoğun aromalı kakao tozu. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "kakao",
+    "brandSlug": "anadolu-kavurma",
+    "price": 290,
+    "oldPrice": 365,
+    "images": [
+      "/img/products/kakao-5-1.svg",
+      "/img/products/kakao-5-2.svg",
+      "/img/products/kakao-5-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 97,
+    "tags": [
+      "kakao",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "200 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-09-08T00:00:00.000Z",
+    "salesCount": 2
+  },
+  {
+    "id": 37,
+    "slug": "sutlu-kuvertur-500-g-37",
+    "name": "Sütlü Kuvertür 500 g",
+    "shortDescription": "Kaplama ve dekor için kolay eriyen kuvertür çikolata.",
+    "description": "Kaplama ve dekor için kolay eriyen kuvertür çikolata. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "kuvertur-cikolata",
+    "brandSlug": "fincan-kopuk",
+    "price": 595,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kuvertur-cikolata-0-1.svg",
+      "/img/products/kuvertur-cikolata-0-2.svg",
+      "/img/products/kuvertur-cikolata-0-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 102,
+    "tags": [
+      "kuvertür çikolata",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-06-28T00:00:00.000Z",
+    "salesCount": 3430
+  },
+  {
+    "id": 38,
+    "slug": "sutlu-pul-cikolata-200-g-38",
+    "name": "Sütlü Pul Çikolata 200 g",
+    "shortDescription": "Kek ve kurabiyeler için damla çikolata.",
+    "description": "Kek ve kurabiyeler için damla çikolata. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "pul-cikolata",
+    "brandSlug": "fincan-kopuk",
+    "price": 135,
+    "oldPrice": null,
+    "images": [
+      "/img/products/pul-cikolata-0-1.svg",
+      "/img/products/pul-cikolata-0-2.svg",
+      "/img/products/pul-cikolata-0-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 29,
+    "tags": [
+      "pul çikolata",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "200 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-11T00:00:00.000Z",
+    "salesCount": 1094
+  },
+  {
+    "id": 39,
+    "slug": "yilbasi-hediye-kutusu-39",
+    "name": "Yılbaşı Hediye Kutusu",
+    "shortDescription": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu.",
+    "description": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "hediye-gonder",
+    "subcategorySlug": "hediye-kutulari",
+    "brandSlug": "findik-bahcesi",
+    "price": 2340,
+    "oldPrice": null,
+    "images": [
+      "/img/products/hediye-kutulari-0-1.svg",
+      "/img/products/hediye-kutulari-0-2.svg",
+      "/img/products/hediye-kutulari-0-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 34,
+    "tags": [
+      "hediye kutuları",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-03T00:00:00.000Z",
+    "salesCount": 1398
+  },
+  {
+    "id": 40,
+    "slug": "ogretmenler-gunu-kutusu-40",
+    "name": "Öğretmenler Günü Kutusu",
+    "shortDescription": "Özel günler için mesaj kartlı hediyelik ürünler.",
+    "description": "Özel günler için mesaj kartlı hediyelik ürünler. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "hediye-gonder",
+    "subcategorySlug": "ozel-gun",
+    "brandSlug": "bitter-dukkan",
+    "price": 280,
+    "oldPrice": 350,
+    "images": [
+      "/img/products/ozel-gun-0-1.svg",
+      "/img/products/ozel-gun-0-2.svg",
+      "/img/products/ozel-gun-0-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 0,
+    "tags": [
+      "özel gün",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-01-04T00:00:00.000Z",
+    "salesCount": 3251
+  },
+  {
+    "id": 41,
+    "slug": "damla-sakizli-turk-kahvesi-100-g-41",
+    "name": "Damla Sakızlı Türk Kahvesi 100 g",
+    "shortDescription": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi.",
+    "description": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "turk-kahvesi",
+    "brandSlug": "demlik",
+    "price": 160,
+    "oldPrice": 200,
+    "images": [
+      "/img/products/turk-kahvesi-7-1.svg",
+      "/img/products/turk-kahvesi-7-2.svg",
+      "/img/products/turk-kahvesi-7-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 22
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 27
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 23
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 87,
+    "tags": [
+      "türk kahvesi",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "100 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-04-26T00:00:00.000Z",
+    "salesCount": 1571
+  },
+  {
+    "id": 42,
+    "slug": "brezilya-filtre-kahve-250-g-42",
+    "name": "Brezilya Filtre Kahve 250 g",
+    "shortDescription": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve.",
+    "description": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve. Çekirdek Evi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "filtre-kahve",
+    "brandSlug": "cekirdek-evi",
+    "price": 1035,
+    "oldPrice": null,
+    "images": [
+      "/img/products/filtre-kahve-7-1.svg",
+      "/img/products/filtre-kahve-7-2.svg",
+      "/img/products/filtre-kahve-7-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Yeni",
+        "color": "#01a49f"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 30
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 26
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 12
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 7,
+    "tags": [
+      "filtre kahve",
+      "çekirdek evi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Çekirdek Evi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-02T00:00:00.000Z",
+    "salesCount": 3822
+  },
+  {
+    "id": 43,
+    "slug": "lungo-kapsul-kahve-10-lu-43",
+    "name": "Lungo Kapsül Kahve 10'lu",
+    "shortDescription": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar.",
+    "description": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "kapsul-kahve",
+    "brandSlug": "anadolu-kavurma",
+    "price": 395,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kapsul-kahve-8-1.svg",
+      "/img/products/kapsul-kahve-8-2.svg",
+      "/img/products/kapsul-kahve-8-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 68,
+    "tags": [
+      "kapsül kahve",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "10'lu"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-01-04T00:00:00.000Z",
+    "salesCount": 10
+  },
+  {
+    "id": 44,
+    "slug": "ristretto-cekirdek-250-g-44",
+    "name": "Ristretto Çekirdek 250 g",
+    "shortDescription": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve.",
+    "description": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve. Çekirdek Evi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "espresso",
+    "brandSlug": "cekirdek-evi",
+    "price": 760,
+    "oldPrice": null,
+    "images": [
+      "/img/products/espresso-4-1.svg",
+      "/img/products/espresso-4-2.svg",
+      "/img/products/espresso-4-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 18
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 31
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 19
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 117,
+    "tags": [
+      "espresso",
+      "çekirdek evi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Çekirdek Evi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-03T00:00:00.000Z",
+    "salesCount": 2758
+  },
+  {
+    "id": 45,
+    "slug": "sicak-cikolata-250-g-45",
+    "name": "Sıcak Çikolata 250 g",
+    "shortDescription": "Sütle hazırlanan, kış günlerinin sıcak içeceği.",
+    "description": "Sütle hazırlanan, kış günlerinin sıcak içeceği. Çekirdek Evi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "salep-ve-sicak-cikolata",
+    "brandSlug": "cekirdek-evi",
+    "price": 170,
+    "oldPrice": null,
+    "images": [
+      "/img/products/salep-ve-sicak-cikolata-4-1.svg",
+      "/img/products/salep-ve-sicak-cikolata-4-2.svg",
+      "/img/products/salep-ve-sicak-cikolata-4-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 3
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 36
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 19
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 49,
+    "tags": [
+      "salep ve sıcak çikolata",
+      "çekirdek evi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Çekirdek Evi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-04-20T00:00:00.000Z",
+    "salesCount": 3800
+  },
+  {
+    "id": 46,
+    "slug": "3-u-1-arada-findikli-20-li-46",
+    "name": "3'ü 1 Arada Fındıklı 20'li",
+    "shortDescription": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve.",
+    "description": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "hazir-kahveler",
+    "brandSlug": "fincan-kopuk",
+    "price": 420,
+    "oldPrice": null,
+    "images": [
+      "/img/products/hazir-kahveler-5-1.svg",
+      "/img/products/hazir-kahveler-5-2.svg",
+      "/img/products/hazir-kahveler-5-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 72,
+    "tags": [
+      "hazır kahveler",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "20'li"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-24T00:00:00.000Z",
+    "salesCount": 847
+  },
+  {
+    "id": 47,
+    "slug": "findik-surup-250-ml-47",
+    "name": "Fındık Şurup 250 ml",
+    "shortDescription": "Kahve ve tatlılara aroma katmak için şurup.",
+    "description": "Kahve ve tatlılara aroma katmak için şurup. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "suruplar",
+    "brandSlug": "bitter-dukkan",
+    "price": 365,
+    "oldPrice": null,
+    "images": [
+      "/img/products/suruplar-7-1.svg",
+      "/img/products/suruplar-7-2.svg",
+      "/img/products/suruplar-7-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 40
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 33
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 5
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 51,
+    "tags": [
+      "şuruplar",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "salesCount": 3938
+  },
+  {
+    "id": 48,
+    "slug": "findikli-tablet-cikolata-80-g-48",
+    "name": "Fındıklı Tablet Çikolata 80 g",
+    "shortDescription": "Yüksek kakao oranlı, ince dokulu tablet çikolata.",
+    "description": "Yüksek kakao oranlı, ince dokulu tablet çikolata. Çekirdek Evi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "atistirmalik-ve-cikolata",
+    "brandSlug": "cekirdek-evi",
+    "price": 205,
+    "oldPrice": 255,
+    "images": [
+      "/img/products/atistirmalik-ve-cikolata-5-1.svg",
+      "/img/products/atistirmalik-ve-cikolata-5-2.svg",
+      "/img/products/atistirmalik-ve-cikolata-5-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 120,
+    "tags": [
+      "atıştırmalık ve çikolata",
+      "çekirdek evi"
+    ],
+    "campaignSlugs": [
+      "3-al-2-ode"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Çekirdek Evi"
+      },
+      {
+        "label": "Miktar",
+        "value": "80 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-06-21T00:00:00.000Z",
+    "salesCount": 300
+  },
+  {
+    "id": 49,
+    "slug": "madlen-cikolata-kutusu-250-g-49",
+    "name": "Madlen Çikolata Kutusu 250 g",
+    "shortDescription": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu.",
+    "description": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "kutu-cikolata",
+    "brandSlug": "sutlu-ruya",
+    "price": 410,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kutu-cikolata-0-1.svg",
+      "/img/products/kutu-cikolata-0-2.svg",
+      "/img/products/kutu-cikolata-0-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 0,
+    "tags": [
+      "kutu çikolata",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-06-09T00:00:00.000Z",
+    "salesCount": 3003
+  },
+  {
+    "id": 50,
+    "slug": "cikolata-kapli-kahve-cekirdegi-150-g-50",
+    "name": "Çikolata Kaplı Kahve Çekirdeği 150 g",
+    "shortDescription": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık.",
+    "description": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "cikolata-kaplilar",
+    "brandSlug": "demlik",
+    "price": 205,
+    "oldPrice": 255,
+    "images": [
+      "/img/products/cikolata-kaplilar-7-1.svg",
+      "/img/products/cikolata-kaplilar-7-2.svg",
+      "/img/products/cikolata-kaplilar-7-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 19,
+    "tags": [
+      "çikolata kaplılar",
+      "demlik"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "150 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-09-05T00:00:00.000Z",
+    "salesCount": 2426
+  },
+  {
+    "id": 51,
+    "slug": "hurmali-bar-40-g-51",
+    "name": "Hurmalı Bar 40 g",
+    "shortDescription": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri.",
+    "description": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "fit-lezzetler",
+    "brandSlug": "findik-bahcesi",
+    "price": 95,
+    "oldPrice": null,
+    "images": [
+      "/img/products/fit-lezzetler-4-1.svg",
+      "/img/products/fit-lezzetler-4-2.svg",
+      "/img/products/fit-lezzetler-4-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 43,
+    "tags": [
+      "fit lezzetler",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "40 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-22T00:00:00.000Z",
+    "salesCount": 3715
+  },
+  {
+    "id": 52,
+    "slug": "cift-cidarli-bardak-52",
+    "name": "Çift Cidarlı Bardak",
+    "shortDescription": "Kahve keyfini tamamlayan şık servis ürünleri.",
+    "description": "Kahve keyfini tamamlayan şık servis ürünleri. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "fincan-ve-kupa",
+    "brandSlug": "sutlu-ruya",
+    "price": 490,
+    "oldPrice": 615,
+    "images": [
+      "/img/products/fincan-ve-kupa-8-1.svg",
+      "/img/products/fincan-ve-kupa-8-2.svg",
+      "/img/products/fincan-ve-kupa-8-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 58,
+    "tags": [
+      "fincan ve kupa",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-21T00:00:00.000Z",
+    "salesCount": 1850
+  },
+  {
+    "id": 53,
+    "slug": "mini-termos-350-ml-53",
+    "name": "Mini Termos 350 ml",
+    "shortDescription": "İçeceğinizin sıcaklığını saatlerce koruyan termos.",
+    "description": "İçeceğinizin sıcaklığını saatlerce koruyan termos. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "termos",
+    "brandSlug": "findik-bahcesi",
+    "price": 725,
+    "oldPrice": null,
+    "images": [
+      "/img/products/termos-9-1.svg",
+      "/img/products/termos-9-2.svg",
+      "/img/products/termos-9-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 25,
+    "tags": [
+      "termos",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "350 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-06-21T00:00:00.000Z",
+    "salesCount": 157
+  },
+  {
+    "id": 54,
+    "slug": "dripper-seti-54",
+    "name": "Dripper Seti",
+    "shortDescription": "Evde kahve demlemek için gerekli ekipmanlar.",
+    "description": "Evde kahve demlemek için gerekli ekipmanlar. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "demleme-ekipmani",
+    "brandSlug": "sutlu-ruya",
+    "price": 440,
+    "oldPrice": null,
+    "images": [
+      "/img/products/demleme-ekipmani-1-1.svg",
+      "/img/products/demleme-ekipmani-1-2.svg",
+      "/img/products/demleme-ekipmani-1-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 118,
+    "tags": [
+      "demleme ekipmanı",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "salesCount": 4245
+  },
+  {
+    "id": 55,
+    "slug": "saf-kakao-500-g-55",
+    "name": "Saf Kakao 500 g",
+    "shortDescription": "Pasta ve içecek hazırlamak için yoğun aromalı kakao tozu.",
+    "description": "Pasta ve içecek hazırlamak için yoğun aromalı kakao tozu. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "kakao",
+    "brandSlug": "findik-bahcesi",
+    "price": 175,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kakao-1-1.svg",
+      "/img/products/kakao-1-2.svg",
+      "/img/products/kakao-1-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Yeni",
+        "color": "#01a49f"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 12,
+    "tags": [
+      "kakao",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-11T00:00:00.000Z",
+    "salesCount": 2894
+  },
+  {
+    "id": 56,
+    "slug": "beyaz-kuvertur-500-g-56",
+    "name": "Beyaz Kuvertür 500 g",
+    "shortDescription": "Kaplama ve dekor için kolay eriyen kuvertür çikolata.",
+    "description": "Kaplama ve dekor için kolay eriyen kuvertür çikolata. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "kuvertur-cikolata",
+    "brandSlug": "demlik",
+    "price": 385,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kuvertur-cikolata-7-1.svg",
+      "/img/products/kuvertur-cikolata-7-2.svg",
+      "/img/products/kuvertur-cikolata-7-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 7,
+    "tags": [
+      "kuvertür çikolata",
+      "demlik"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-04T00:00:00.000Z",
+    "salesCount": 2868
+  },
+  {
+    "id": 57,
+    "slug": "tesekkurler-hediye-kutusu-57",
+    "name": "Teşekkürler Hediye Kutusu",
+    "shortDescription": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu.",
+    "description": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "hediye-gonder",
+    "subcategorySlug": "hediye-kutulari",
+    "brandSlug": "bitter-dukkan",
+    "price": 2355,
+    "oldPrice": null,
+    "images": [
+      "/img/products/hediye-kutulari-8-1.svg",
+      "/img/products/hediye-kutulari-8-2.svg",
+      "/img/products/hediye-kutulari-8-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 6,
+    "tags": [
+      "hediye kutuları",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-12-05T00:00:00.000Z",
+    "salesCount": 947
+  },
+  {
+    "id": 58,
+    "slug": "dibek-kahvesi-100-g-58",
+    "name": "Dibek Kahvesi 100 g",
+    "shortDescription": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi.",
+    "description": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "turk-kahvesi",
+    "brandSlug": "kakao-atolyesi",
+    "price": 160,
+    "oldPrice": null,
+    "images": [
+      "/img/products/turk-kahvesi-7-1.svg",
+      "/img/products/turk-kahvesi-7-2.svg",
+      "/img/products/turk-kahvesi-7-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 31
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 24
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 25
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 80,
+    "tags": [
+      "türk kahvesi",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "100 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-05T00:00:00.000Z",
+    "salesCount": 3849
+  },
+  {
+    "id": 59,
+    "slug": "guatemala-filtre-kahve-250-g-59",
+    "name": "Guatemala Filtre Kahve 250 g",
+    "shortDescription": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve.",
+    "description": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "filtre-kahve",
+    "brandSlug": "sutlu-ruya",
+    "price": 700,
+    "oldPrice": 875,
+    "images": [
+      "/img/products/filtre-kahve-2-1.svg",
+      "/img/products/filtre-kahve-2-2.svg",
+      "/img/products/filtre-kahve-2-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 8
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 23
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 29
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 0,
+    "tags": [
+      "filtre kahve",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-08T00:00:00.000Z",
+    "salesCount": 1733
+  },
+  {
+    "id": 60,
+    "slug": "kafeinsiz-kapsul-kahve-10-lu-60",
+    "name": "Kafeinsiz Kapsül Kahve 10'lu",
+    "shortDescription": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar.",
+    "description": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "kapsul-kahve",
+    "brandSlug": "findik-bahcesi",
+    "price": 225,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kapsul-kahve-5-1.svg",
+      "/img/products/kapsul-kahve-5-2.svg",
+      "/img/products/kapsul-kahve-5-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 40,
+    "tags": [
+      "kapsül kahve",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "10'lu"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-12-22T00:00:00.000Z",
+    "salesCount": 1827
+  },
+  {
+    "id": 61,
+    "slug": "espresso-cekirdek-1-kg-61",
+    "name": "Espresso Çekirdek 1 kg",
+    "shortDescription": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve.",
+    "description": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "espresso",
+    "brandSlug": "sutlu-ruya",
+    "price": 485,
+    "oldPrice": null,
+    "images": [
+      "/img/products/espresso-7-1.svg",
+      "/img/products/espresso-7-2.svg",
+      "/img/products/espresso-7-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 36
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 25
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 22
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 58,
+    "tags": [
+      "espresso",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "1 kg"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-04-10T00:00:00.000Z",
+    "salesCount": 1176
+  },
+  {
+    "id": 62,
+    "slug": "bitter-sicak-cikolata-250-g-62",
+    "name": "Bitter Sıcak Çikolata 250 g",
+    "shortDescription": "Sütle hazırlanan, kış günlerinin sıcak içeceği.",
+    "description": "Sütle hazırlanan, kış günlerinin sıcak içeceği. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "salep-ve-sicak-cikolata",
+    "brandSlug": "findik-bahcesi",
+    "price": 255,
+    "oldPrice": null,
+    "images": [
+      "/img/products/salep-ve-sicak-cikolata-0-1.svg",
+      "/img/products/salep-ve-sicak-cikolata-0-2.svg",
+      "/img/products/salep-ve-sicak-cikolata-0-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 6
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 7
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 27
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 96,
+    "tags": [
+      "salep ve sıcak çikolata",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "salesCount": 3668
+  },
+  {
+    "id": 63,
+    "slug": "sutlu-kopuklu-hazir-kahve-20-li-63",
+    "name": "Sütlü Köpüklü Hazır Kahve 20'li",
+    "shortDescription": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve.",
+    "description": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "hazir-kahveler",
+    "brandSlug": "demlik",
+    "price": 330,
+    "oldPrice": null,
+    "images": [
+      "/img/products/hazir-kahveler-9-1.svg",
+      "/img/products/hazir-kahveler-9-2.svg",
+      "/img/products/hazir-kahveler-9-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 73,
+    "tags": [
+      "hazır kahveler",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "20'li"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-03-13T00:00:00.000Z",
+    "salesCount": 3654
+  },
+  {
+    "id": 64,
+    "slug": "cikolata-surup-250-ml-64",
+    "name": "Çikolata Şurup 250 ml",
+    "shortDescription": "Kahve ve tatlılara aroma katmak için şurup.",
+    "description": "Kahve ve tatlılara aroma katmak için şurup. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "suruplar",
+    "brandSlug": "demlik",
+    "price": 325,
+    "oldPrice": null,
+    "images": [
+      "/img/products/suruplar-5-1.svg",
+      "/img/products/suruplar-5-2.svg",
+      "/img/products/suruplar-5-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 8
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 20
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 6
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 57,
+    "tags": [
+      "şuruplar",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-01-08T00:00:00.000Z",
+    "salesCount": 634
+  },
+  {
+    "id": 65,
+    "slug": "antep-fistikli-tablet-cikolata-80-g-65",
+    "name": "Antep Fıstıklı Tablet Çikolata 80 g",
+    "shortDescription": "Yüksek kakao oranlı, ince dokulu tablet çikolata.",
+    "description": "Yüksek kakao oranlı, ince dokulu tablet çikolata. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "atistirmalik-ve-cikolata",
+    "brandSlug": "kakao-atolyesi",
+    "price": 180,
+    "oldPrice": null,
+    "images": [
+      "/img/products/atistirmalik-ve-cikolata-6-1.svg",
+      "/img/products/atistirmalik-ve-cikolata-6-2.svg",
+      "/img/products/atistirmalik-ve-cikolata-6-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 25,
+    "tags": [
+      "atıştırmalık ve çikolata",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "3-al-2-ode"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "80 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-13T00:00:00.000Z",
+    "salesCount": 3671
+  },
+  {
+    "id": 66,
+    "slug": "truf-kutusu-250-g-66",
+    "name": "Trüf Kutusu 250 g",
+    "shortDescription": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu.",
+    "description": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "kutu-cikolata",
+    "brandSlug": "sutlu-ruya",
+    "price": 615,
+    "oldPrice": 770,
+    "images": [
+      "/img/products/kutu-cikolata-4-1.svg",
+      "/img/products/kutu-cikolata-4-2.svg",
+      "/img/products/kutu-cikolata-4-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 50,
+    "tags": [
+      "kutu çikolata",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-16T00:00:00.000Z",
+    "salesCount": 1778
+  },
+  {
+    "id": 67,
+    "slug": "cikolata-kapli-portakal-150-g-67",
+    "name": "Çikolata Kaplı Portakal 150 g",
+    "shortDescription": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık.",
+    "description": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "cikolata-kaplilar",
+    "brandSlug": "kakao-atolyesi",
+    "price": 180,
+    "oldPrice": 225,
+    "images": [
+      "/img/products/cikolata-kaplilar-7-1.svg",
+      "/img/products/cikolata-kaplilar-7-2.svg",
+      "/img/products/cikolata-kaplilar-7-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 13,
+    "tags": [
+      "çikolata kaplılar",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "150 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-03T00:00:00.000Z",
+    "salesCount": 1218
+  },
+  {
+    "id": 68,
+    "slug": "seker-ilavesiz-bitter-6-li-68",
+    "name": "Şeker İlavesiz Bitter 6'lı",
+    "shortDescription": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri.",
+    "description": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "fit-lezzetler",
+    "brandSlug": "sutlu-ruya",
+    "price": 180,
+    "oldPrice": 225,
+    "images": [
+      "/img/products/fit-lezzetler-7-1.svg",
+      "/img/products/fit-lezzetler-7-2.svg",
+      "/img/products/fit-lezzetler-7-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 17,
+    "tags": [
+      "fit lezzetler",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "6'lı"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00.000Z",
+    "salesCount": 1234
+  },
+  {
+    "id": 69,
+    "slug": "espresso-fincan-seti-69",
+    "name": "Espresso Fincan Seti",
+    "shortDescription": "Kahve keyfini tamamlayan şık servis ürünleri.",
+    "description": "Kahve keyfini tamamlayan şık servis ürünleri. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "fincan-ve-kupa",
+    "brandSlug": "bitter-dukkan",
+    "price": 420,
+    "oldPrice": null,
+    "images": [
+      "/img/products/fincan-ve-kupa-9-1.svg",
+      "/img/products/fincan-ve-kupa-9-2.svg",
+      "/img/products/fincan-ve-kupa-9-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 107,
+    "tags": [
+      "fincan ve kupa",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-04-16T00:00:00.000Z",
+    "salesCount": 416
+  },
+  {
+    "id": 70,
+    "slug": "paslanmaz-celik-termos-500-ml-70",
+    "name": "Paslanmaz Çelik Termos 500 ml",
+    "shortDescription": "İçeceğinizin sıcaklığını saatlerce koruyan termos.",
+    "description": "İçeceğinizin sıcaklığını saatlerce koruyan termos. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "termos",
+    "brandSlug": "kakao-atolyesi",
+    "price": 710,
+    "oldPrice": null,
+    "images": [
+      "/img/products/termos-9-1.svg",
+      "/img/products/termos-9-2.svg",
+      "/img/products/termos-9-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 83,
+    "tags": [
+      "termos",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-20T00:00:00.000Z",
+    "salesCount": 969
+  },
+  {
+    "id": 71,
+    "slug": "manuel-kahve-degirmeni-71",
+    "name": "Manuel Kahve Değirmeni",
+    "shortDescription": "Evde kahve demlemek için gerekli ekipmanlar.",
+    "description": "Evde kahve demlemek için gerekli ekipmanlar. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "demleme-ekipmani",
+    "brandSlug": "fincan-kopuk",
+    "price": 850,
+    "oldPrice": null,
+    "images": [
+      "/img/products/demleme-ekipmani-8-1.svg",
+      "/img/products/demleme-ekipmani-8-2.svg",
+      "/img/products/demleme-ekipmani-8-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Çok Satan",
+        "color": "#d6a81c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 88,
+    "tags": [
+      "demleme ekipmanı",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "Standart"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-06-16T00:00:00.000Z",
+    "salesCount": 1890
+  },
+  {
+    "id": 72,
+    "slug": "alkali-kakao-500-g-72",
+    "name": "Alkali Kakao 500 g",
+    "shortDescription": "Pasta ve içecek hazırlamak için yoğun aromalı kakao tozu.",
+    "description": "Pasta ve içecek hazırlamak için yoğun aromalı kakao tozu. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "kakao",
+    "brandSlug": "demlik",
+    "price": 155,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kakao-2-1.svg",
+      "/img/products/kakao-2-2.svg",
+      "/img/products/kakao-2-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 88,
+    "tags": [
+      "kakao",
+      "demlik"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-12-26T00:00:00.000Z",
+    "salesCount": 1236
+  },
+  {
+    "id": 73,
+    "slug": "bitter-kuvertur-1-kg-73",
+    "name": "Bitter Kuvertür 1 kg",
+    "shortDescription": "Kaplama ve dekor için kolay eriyen kuvertür çikolata.",
+    "description": "Kaplama ve dekor için kolay eriyen kuvertür çikolata. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "kuvertur-cikolata",
+    "brandSlug": "bitter-dukkan",
+    "price": 490,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kuvertur-cikolata-2-1.svg",
+      "/img/products/kuvertur-cikolata-2-2.svg",
+      "/img/products/kuvertur-cikolata-2-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 81,
+    "tags": [
+      "kuvertür çikolata",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "1 kg"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "salesCount": 3108
+  },
+  {
+    "id": 74,
+    "slug": "kahve-severler-hediye-kutusu-buyuk-74",
+    "name": "Kahve Severler Hediye Kutusu Büyük",
+    "shortDescription": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu.",
+    "description": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "hediye-gonder",
+    "subcategorySlug": "hediye-kutulari",
+    "brandSlug": "demlik",
+    "price": 2005,
+    "oldPrice": null,
+    "images": [
+      "/img/products/hediye-kutulari-1-1.svg",
+      "/img/products/hediye-kutulari-1-2.svg",
+      "/img/products/hediye-kutulari-1-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 95,
+    "tags": [
+      "hediye kutuları",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "Büyük"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-19T00:00:00.000Z",
+    "salesCount": 1880
+  },
+  {
+    "id": 75,
+    "slug": "menengic-kahvesi-100-g-75",
+    "name": "Menengiç Kahvesi 100 g",
+    "shortDescription": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi.",
+    "description": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "turk-kahvesi",
+    "brandSlug": "fincan-kopuk",
+    "price": 110,
+    "oldPrice": null,
+    "images": [
+      "/img/products/turk-kahvesi-7-1.svg",
+      "/img/products/turk-kahvesi-7-2.svg",
+      "/img/products/turk-kahvesi-7-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 38
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 36
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 6
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 107,
+    "tags": [
+      "türk kahvesi",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "100 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "salesCount": 338
+  },
+  {
+    "id": 76,
+    "slug": "findik-aromali-filtre-kahve-250-g-76",
+    "name": "Fındık Aromalı Filtre Kahve 250 g",
+    "shortDescription": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve.",
+    "description": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "filtre-kahve",
+    "brandSlug": "findik-bahcesi",
+    "price": 845,
+    "oldPrice": null,
+    "images": [
+      "/img/products/filtre-kahve-7-1.svg",
+      "/img/products/filtre-kahve-7-2.svg",
+      "/img/products/filtre-kahve-7-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 3
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 17
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 21
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 56,
+    "tags": [
+      "filtre kahve",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-26T00:00:00.000Z",
+    "salesCount": 1160
+  },
+  {
+    "id": 77,
+    "slug": "yogun-kapsul-kahve-20-li-77",
+    "name": "Yoğun Kapsül Kahve 20'li",
+    "shortDescription": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar.",
+    "description": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "kapsul-kahve",
+    "brandSlug": "findik-bahcesi",
+    "price": 265,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kapsul-kahve-7-1.svg",
+      "/img/products/kapsul-kahve-7-2.svg",
+      "/img/products/kapsul-kahve-7-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Çok Satan",
+        "color": "#d6a81c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 10,
+    "tags": [
+      "kapsül kahve",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "20'li"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-24T00:00:00.000Z",
+    "salesCount": 3449
+  },
+  {
+    "id": 78,
+    "slug": "espresso-blend-1-kg-78",
+    "name": "Espresso Blend 1 kg",
+    "shortDescription": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve.",
+    "description": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "espresso",
+    "brandSlug": "fincan-kopuk",
+    "price": 990,
+    "oldPrice": null,
+    "images": [
+      "/img/products/espresso-7-1.svg",
+      "/img/products/espresso-7-2.svg",
+      "/img/products/espresso-7-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 0
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 24
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 6
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 20,
+    "tags": [
+      "espresso",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "1 kg"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-01-25T00:00:00.000Z",
+    "salesCount": 4184
+  },
+  {
+    "id": 79,
+    "slug": "beyaz-sicak-cikolata-250-g-79",
+    "name": "Beyaz Sıcak Çikolata 250 g",
+    "shortDescription": "Sütle hazırlanan, kış günlerinin sıcak içeceği.",
+    "description": "Sütle hazırlanan, kış günlerinin sıcak içeceği. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "salep-ve-sicak-cikolata",
+    "brandSlug": "kakao-atolyesi",
+    "price": 255,
+    "oldPrice": null,
+    "images": [
+      "/img/products/salep-ve-sicak-cikolata-5-1.svg",
+      "/img/products/salep-ve-sicak-cikolata-5-2.svg",
+      "/img/products/salep-ve-sicak-cikolata-5-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 33
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 12
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 20
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 53,
+    "tags": [
+      "salep ve sıcak çikolata",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-01-19T00:00:00.000Z",
+    "salesCount": 2744
+  },
+  {
+    "id": 80,
+    "slug": "3-u-1-arada-klasik-40-li-80",
+    "name": "3'ü 1 Arada Klasik 40'lı",
+    "shortDescription": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve.",
+    "description": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "hazir-kahveler",
+    "brandSlug": "demlik",
+    "price": 275,
+    "oldPrice": 345,
+    "images": [
+      "/img/products/hazir-kahveler-7-1.svg",
+      "/img/products/hazir-kahveler-7-2.svg",
+      "/img/products/hazir-kahveler-7-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 89,
+    "tags": [
+      "hazır kahveler",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "40'lı"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-24T00:00:00.000Z",
+    "salesCount": 173
+  },
+  {
+    "id": 81,
+    "slug": "karamel-surup-700-ml-81",
+    "name": "Karamel Şurup 700 ml",
+    "shortDescription": "Kahve ve tatlılara aroma katmak için şurup.",
+    "description": "Kahve ve tatlılara aroma katmak için şurup. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "suruplar",
+    "brandSlug": "bitter-dukkan",
+    "price": 295,
+    "oldPrice": null,
+    "images": [
+      "/img/products/suruplar-8-1.svg",
+      "/img/products/suruplar-8-2.svg",
+      "/img/products/suruplar-8-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 40
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 39
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 25
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 45,
+    "tags": [
+      "şuruplar",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "700 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-09-16T00:00:00.000Z",
+    "salesCount": 3756
+  },
+  {
+    "id": 82,
+    "slug": "beyaz-tablet-cikolata-80-g-82",
+    "name": "Beyaz Tablet Çikolata 80 g",
+    "shortDescription": "Yüksek kakao oranlı, ince dokulu tablet çikolata.",
+    "description": "Yüksek kakao oranlı, ince dokulu tablet çikolata. Çekirdek Evi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "atistirmalik-ve-cikolata",
+    "brandSlug": "cekirdek-evi",
+    "price": 75,
+    "oldPrice": null,
+    "images": [
+      "/img/products/atistirmalik-ve-cikolata-3-1.svg",
+      "/img/products/atistirmalik-ve-cikolata-3-2.svg",
+      "/img/products/atistirmalik-ve-cikolata-3-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Çok Satan",
+        "color": "#d6a81c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 97,
+    "tags": [
+      "atıştırmalık ve çikolata",
+      "çekirdek evi"
+    ],
+    "campaignSlugs": [
+      "3-al-2-ode"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Çekirdek Evi"
+      },
+      {
+        "label": "Miktar",
+        "value": "80 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-08T00:00:00.000Z",
+    "salesCount": 3539
+  },
+  {
+    "id": 83,
+    "slug": "karisik-cikolata-kutusu-500-g-83",
+    "name": "Karışık Çikolata Kutusu 500 g",
+    "shortDescription": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu.",
+    "description": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "kutu-cikolata",
+    "brandSlug": "kakao-atolyesi",
+    "price": 440,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kutu-cikolata-1-1.svg",
+      "/img/products/kutu-cikolata-1-2.svg",
+      "/img/products/kutu-cikolata-1-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Yeni",
+        "color": "#01a49f"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 86,
+    "tags": [
+      "kutu çikolata",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-03-25T00:00:00.000Z",
+    "salesCount": 3723
+  },
+  {
+    "id": 84,
+    "slug": "cikolata-kapli-findik-300-g-84",
+    "name": "Çikolata Kaplı Fındık 300 g",
+    "shortDescription": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık.",
+    "description": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "cikolata-kaplilar",
+    "brandSlug": "fincan-kopuk",
+    "price": 230,
+    "oldPrice": 290,
+    "images": [
+      "/img/products/cikolata-kaplilar-6-1.svg",
+      "/img/products/cikolata-kaplilar-6-2.svg",
+      "/img/products/cikolata-kaplilar-6-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 32,
+    "tags": [
+      "çikolata kaplılar",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "300 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-05-01T00:00:00.000Z",
+    "salesCount": 1278
+  },
+  {
+    "id": 85,
+    "slug": "proteinli-cikolata-bar-6-li-85",
+    "name": "Proteinli Çikolata Bar 6'lı",
+    "shortDescription": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri.",
+    "description": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "fit-lezzetler",
+    "brandSlug": "kakao-atolyesi",
+    "price": 60,
+    "oldPrice": null,
+    "images": [
+      "/img/products/fit-lezzetler-0-1.svg",
+      "/img/products/fit-lezzetler-0-2.svg",
+      "/img/products/fit-lezzetler-0-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 80,
+    "tags": [
+      "fit lezzetler",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "6'lı"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-15T00:00:00.000Z",
+    "salesCount": 445
+  },
+  {
+    "id": 86,
+    "slug": "seyahat-bardagi-500-ml-86",
+    "name": "Seyahat Bardağı 500 ml",
+    "shortDescription": "İçeceğinizin sıcaklığını saatlerce koruyan termos.",
+    "description": "İçeceğinizin sıcaklığını saatlerce koruyan termos. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "termos",
+    "brandSlug": "bitter-dukkan",
+    "price": 455,
+    "oldPrice": null,
+    "images": [
+      "/img/products/termos-8-1.svg",
+      "/img/products/termos-8-2.svg",
+      "/img/products/termos-8-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 6,
+    "tags": [
+      "termos",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-01-04T00:00:00.000Z",
+    "salesCount": 3211
+  },
+  {
+    "id": 87,
+    "slug": "sutlu-kuvertur-1-kg-87",
+    "name": "Sütlü Kuvertür 1 kg",
+    "shortDescription": "Kaplama ve dekor için kolay eriyen kuvertür çikolata.",
+    "description": "Kaplama ve dekor için kolay eriyen kuvertür çikolata. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "kuvertur-cikolata",
+    "brandSlug": "fincan-kopuk",
+    "price": 500,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kuvertur-cikolata-1-1.svg",
+      "/img/products/kuvertur-cikolata-1-2.svg",
+      "/img/products/kuvertur-cikolata-1-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 18,
+    "tags": [
+      "kuvertür çikolata",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "1 kg"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-05-17T00:00:00.000Z",
+    "salesCount": 1489
+  },
+  {
+    "id": 88,
+    "slug": "cikolata-severler-hediye-kutusu-buyuk-88",
+    "name": "Çikolata Severler Hediye Kutusu Büyük",
+    "shortDescription": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu.",
+    "description": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "hediye-gonder",
+    "subcategorySlug": "hediye-kutulari",
+    "brandSlug": "anadolu-kavurma",
+    "price": 1305,
+    "oldPrice": 1630,
+    "images": [
+      "/img/products/hediye-kutulari-0-1.svg",
+      "/img/products/hediye-kutulari-0-2.svg",
+      "/img/products/hediye-kutulari-0-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Yeni",
+        "color": "#01a49f"
+      },
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 99,
+    "tags": [
+      "hediye kutuları",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "Büyük"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-04-19T00:00:00.000Z",
+    "salesCount": 1540
+  },
+  {
+    "id": 89,
+    "slug": "orta-kavrulmus-turk-kahvesi-250-g-89",
+    "name": "Orta Kavrulmuş Türk Kahvesi 250 g",
+    "shortDescription": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi.",
+    "description": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "turk-kahvesi",
+    "brandSlug": "bitter-dukkan",
+    "price": 210,
+    "oldPrice": 265,
+    "images": [
+      "/img/products/turk-kahvesi-5-1.svg",
+      "/img/products/turk-kahvesi-5-2.svg",
+      "/img/products/turk-kahvesi-5-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 29
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 39
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 6
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 82,
+    "tags": [
+      "türk kahvesi",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-06-01T00:00:00.000Z",
+    "salesCount": 2361
+  },
+  {
+    "id": 90,
+    "slug": "karamel-aromali-filtre-kahve-250-g-90",
+    "name": "Karamel Aromalı Filtre Kahve 250 g",
+    "shortDescription": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve.",
+    "description": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "filtre-kahve",
+    "brandSlug": "bitter-dukkan",
+    "price": 440,
+    "oldPrice": null,
+    "images": [
+      "/img/products/filtre-kahve-4-1.svg",
+      "/img/products/filtre-kahve-4-2.svg",
+      "/img/products/filtre-kahve-4-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Çok Satan",
+        "color": "#d6a81c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 10
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 32
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 13
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 0,
+    "tags": [
+      "filtre kahve",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-04-05T00:00:00.000Z",
+    "salesCount": 1344
+  },
+  {
+    "id": 91,
+    "slug": "yumusak-icimli-kapsul-kahve-20-li-91",
+    "name": "Yumuşak İçimli Kapsül Kahve 20'li",
+    "shortDescription": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar.",
+    "description": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "kapsul-kahve",
+    "brandSlug": "demlik",
+    "price": 225,
+    "oldPrice": 280,
+    "images": [
+      "/img/products/kapsul-kahve-4-1.svg",
+      "/img/products/kapsul-kahve-4-2.svg",
+      "/img/products/kapsul-kahve-4-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 103,
+    "tags": [
+      "kapsül kahve",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "20'li"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-22T00:00:00.000Z",
+    "salesCount": 3710
+  },
+  {
+    "id": 92,
+    "slug": "ristretto-cekirdek-1-kg-92",
+    "name": "Ristretto Çekirdek 1 kg",
+    "shortDescription": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve.",
+    "description": "Espresso makineleri için dengeli gövdeye sahip çekirdek kahve. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "espresso",
+    "brandSlug": "kakao-atolyesi",
+    "price": 350,
+    "oldPrice": null,
+    "images": [
+      "/img/products/espresso-4-1.svg",
+      "/img/products/espresso-4-2.svg",
+      "/img/products/espresso-4-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 34
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 15
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 18
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 25,
+    "tags": [
+      "espresso",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "1 kg"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-01-05T00:00:00.000Z",
+    "salesCount": 4110
+  },
+  {
+    "id": 93,
+    "slug": "geleneksel-salep-400-g-93",
+    "name": "Geleneksel Salep 400 g",
+    "shortDescription": "Sütle hazırlanan, kış günlerinin sıcak içeceği.",
+    "description": "Sütle hazırlanan, kış günlerinin sıcak içeceği. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "salep-ve-sicak-cikolata",
+    "brandSlug": "bitter-dukkan",
+    "price": 290,
+    "oldPrice": 365,
+    "images": [
+      "/img/products/salep-ve-sicak-cikolata-9-1.svg",
+      "/img/products/salep-ve-sicak-cikolata-9-2.svg",
+      "/img/products/salep-ve-sicak-cikolata-9-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 1
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 40
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 9
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 32,
+    "tags": [
+      "salep ve sıcak çikolata",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "400 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-25T00:00:00.000Z",
+    "salesCount": 1461
+  },
+  {
+    "id": 94,
+    "slug": "2-si-1-arada-40-li-94",
+    "name": "2'si 1 Arada 40'lı",
+    "shortDescription": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve.",
+    "description": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "hazir-kahveler",
+    "brandSlug": "kakao-atolyesi",
+    "price": 285,
+    "oldPrice": null,
+    "images": [
+      "/img/products/hazir-kahveler-7-1.svg",
+      "/img/products/hazir-kahveler-7-2.svg",
+      "/img/products/hazir-kahveler-7-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 74,
+    "tags": [
+      "hazır kahveler",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "40'lı"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-03-28T00:00:00.000Z",
+    "salesCount": 1416
+  },
+  {
+    "id": 95,
+    "slug": "vanilya-surup-700-ml-95",
+    "name": "Vanilya Şurup 700 ml",
+    "shortDescription": "Kahve ve tatlılara aroma katmak için şurup.",
+    "description": "Kahve ve tatlılara aroma katmak için şurup. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "suruplar",
+    "brandSlug": "fincan-kopuk",
+    "price": 235,
+    "oldPrice": 295,
+    "images": [
+      "/img/products/suruplar-8-1.svg",
+      "/img/products/suruplar-8-2.svg",
+      "/img/products/suruplar-8-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 40
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 26
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 24
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 38,
+    "tags": [
+      "şuruplar",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "700 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-06-22T00:00:00.000Z",
+    "salesCount": 4382
+  },
+  {
+    "id": 96,
+    "slug": "bitter-tablet-cikolata-200-g-96",
+    "name": "Bitter Tablet Çikolata 200 g",
+    "shortDescription": "Yüksek kakao oranlı, ince dokulu tablet çikolata.",
+    "description": "Yüksek kakao oranlı, ince dokulu tablet çikolata. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "atistirmalik-ve-cikolata",
+    "brandSlug": "kakao-atolyesi",
+    "price": 70,
+    "oldPrice": null,
+    "images": [
+      "/img/products/atistirmalik-ve-cikolata-2-1.svg",
+      "/img/products/atistirmalik-ve-cikolata-2-2.svg",
+      "/img/products/atistirmalik-ve-cikolata-2-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 0,
+    "tags": [
+      "atıştırmalık ve çikolata",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "3-al-2-ode"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "200 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-09-21T00:00:00.000Z",
+    "salesCount": 2120
+  },
+  {
+    "id": 97,
+    "slug": "pralin-kutusu-500-g-97",
+    "name": "Pralin Kutusu 500 g",
+    "shortDescription": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu.",
+    "description": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu. Çekirdek Evi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "kutu-cikolata",
+    "brandSlug": "cekirdek-evi",
+    "price": 640,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kutu-cikolata-4-1.svg",
+      "/img/products/kutu-cikolata-4-2.svg",
+      "/img/products/kutu-cikolata-4-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 109,
+    "tags": [
+      "kutu çikolata",
+      "çekirdek evi"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Çekirdek Evi"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-10T00:00:00.000Z",
+    "salesCount": 1643
+  },
+  {
+    "id": 98,
+    "slug": "cikolata-kapli-badem-300-g-98",
+    "name": "Çikolata Kaplı Badem 300 g",
+    "shortDescription": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık.",
+    "description": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "cikolata-kaplilar",
+    "brandSlug": "fincan-kopuk",
+    "price": 355,
+    "oldPrice": 445,
+    "images": [
+      "/img/products/cikolata-kaplilar-6-1.svg",
+      "/img/products/cikolata-kaplilar-6-2.svg",
+      "/img/products/cikolata-kaplilar-6-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 65,
+    "tags": [
+      "çikolata kaplılar",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "300 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-01-26T00:00:00.000Z",
+    "salesCount": 4474
+  },
+  {
+    "id": 99,
+    "slug": "hurmali-bar-6-li-99",
+    "name": "Hurmalı Bar 6'lı",
+    "shortDescription": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri.",
+    "description": "Şeker ilavesiz ve dengeli atıştırmalık seçenekleri. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "fit-lezzetler",
+    "brandSlug": "demlik",
+    "price": 60,
+    "oldPrice": 75,
+    "images": [
+      "/img/products/fit-lezzetler-5-1.svg",
+      "/img/products/fit-lezzetler-5-2.svg",
+      "/img/products/fit-lezzetler-5-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 111,
+    "tags": [
+      "fit lezzetler",
+      "demlik"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "6'lı"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-04-03T00:00:00.000Z",
+    "salesCount": 3807
+  },
+  {
+    "id": 100,
+    "slug": "mini-termos-500-ml-100",
+    "name": "Mini Termos 500 ml",
+    "shortDescription": "İçeceğinizin sıcaklığını saatlerce koruyan termos.",
+    "description": "İçeceğinizin sıcaklığını saatlerce koruyan termos. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "aksesuar",
+    "subcategorySlug": "termos",
+    "brandSlug": "kakao-atolyesi",
+    "price": 730,
+    "oldPrice": null,
+    "images": [
+      "/img/products/termos-9-1.svg",
+      "/img/products/termos-9-2.svg",
+      "/img/products/termos-9-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 6,
+    "tags": [
+      "termos",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-03-18T00:00:00.000Z",
+    "salesCount": 3654
+  },
+  {
+    "id": 101,
+    "slug": "beyaz-kuvertur-1-kg-101",
+    "name": "Beyaz Kuvertür 1 kg",
+    "shortDescription": "Kaplama ve dekor için kolay eriyen kuvertür çikolata.",
+    "description": "Kaplama ve dekor için kolay eriyen kuvertür çikolata. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "pastacilik",
+    "subcategorySlug": "kuvertur-cikolata",
+    "brandSlug": "fincan-kopuk",
+    "price": 535,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kuvertur-cikolata-2-1.svg",
+      "/img/products/kuvertur-cikolata-2-2.svg",
+      "/img/products/kuvertur-cikolata-2-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 103,
+    "tags": [
+      "kuvertür çikolata",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "1 kg"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-03-12T00:00:00.000Z",
+    "salesCount": 2444
+  },
+  {
+    "id": 102,
+    "slug": "yilbasi-hediye-kutusu-buyuk-102",
+    "name": "Yılbaşı Hediye Kutusu Büyük",
+    "shortDescription": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu.",
+    "description": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "hediye-gonder",
+    "subcategorySlug": "hediye-kutulari",
+    "brandSlug": "anadolu-kavurma",
+    "price": 1545,
+    "oldPrice": 1930,
+    "images": [
+      "/img/products/hediye-kutulari-0-1.svg",
+      "/img/products/hediye-kutulari-0-2.svg",
+      "/img/products/hediye-kutulari-0-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 77,
+    "tags": [
+      "hediye kutuları",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "Büyük"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-02T00:00:00.000Z",
+    "salesCount": 1960
+  },
+  {
+    "id": 103,
+    "slug": "cok-kavrulmus-turk-kahvesi-250-g-103",
+    "name": "Çok Kavrulmuş Türk Kahvesi 250 g",
+    "shortDescription": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi.",
+    "description": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "turk-kahvesi",
+    "brandSlug": "kakao-atolyesi",
+    "price": 130,
+    "oldPrice": 165,
+    "images": [
+      "/img/products/turk-kahvesi-7-1.svg",
+      "/img/products/turk-kahvesi-7-2.svg",
+      "/img/products/turk-kahvesi-7-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 5
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 17
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 22
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 99,
+    "tags": [
+      "türk kahvesi",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-08-15T00:00:00.000Z",
+    "salesCount": 4043
+  },
+  {
+    "id": 104,
+    "slug": "kolombiya-filtre-kahve-1-kg-104",
+    "name": "Kolombiya Filtre Kahve 1 kg",
+    "shortDescription": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve.",
+    "description": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "filtre-kahve",
+    "brandSlug": "bitter-dukkan",
+    "price": 945,
+    "oldPrice": null,
+    "images": [
+      "/img/products/filtre-kahve-2-1.svg",
+      "/img/products/filtre-kahve-2-2.svg",
+      "/img/products/filtre-kahve-2-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Online Özel",
+        "color": "#6c0733"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 39
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 36
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 18
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 0,
+    "tags": [
+      "filtre kahve",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "1 kg"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-06-15T00:00:00.000Z",
+    "salesCount": 1432
+  },
+  {
+    "id": 105,
+    "slug": "lungo-kapsul-kahve-20-li-105",
+    "name": "Lungo Kapsül Kahve 20'li",
+    "shortDescription": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar.",
+    "description": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "kapsul-kahve",
+    "brandSlug": "anadolu-kavurma",
+    "price": 250,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kapsul-kahve-8-1.svg",
+      "/img/products/kapsul-kahve-8-2.svg",
+      "/img/products/kapsul-kahve-8-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 58,
+    "tags": [
+      "kapsül kahve",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "20'li"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-03-05T00:00:00.000Z",
+    "salesCount": 4423
+  },
+  {
+    "id": 106,
+    "slug": "tarcinli-salep-400-g-106",
+    "name": "Tarçınlı Salep 400 g",
+    "shortDescription": "Sütle hazırlanan, kış günlerinin sıcak içeceği.",
+    "description": "Sütle hazırlanan, kış günlerinin sıcak içeceği. Demlik tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "salep-ve-sicak-cikolata",
+    "brandSlug": "demlik",
+    "price": 190,
+    "oldPrice": null,
+    "images": [
+      "/img/products/salep-ve-sicak-cikolata-5-1.svg",
+      "/img/products/salep-ve-sicak-cikolata-5-2.svg",
+      "/img/products/salep-ve-sicak-cikolata-5-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Çok Satan",
+        "color": "#d6a81c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 40
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 17
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 5
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 111,
+    "tags": [
+      "salep ve sıcak çikolata",
+      "demlik"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Demlik"
+      },
+      {
+        "label": "Miktar",
+        "value": "400 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-10T00:00:00.000Z",
+    "salesCount": 509
+  },
+  {
+    "id": 107,
+    "slug": "3-u-1-arada-findikli-40-li-107",
+    "name": "3'ü 1 Arada Fındıklı 40'lı",
+    "shortDescription": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve.",
+    "description": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "hazir-kahveler",
+    "brandSlug": "findik-bahcesi",
+    "price": 390,
+    "oldPrice": null,
+    "images": [
+      "/img/products/hazir-kahveler-7-1.svg",
+      "/img/products/hazir-kahveler-7-2.svg",
+      "/img/products/hazir-kahveler-7-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 22,
+    "tags": [
+      "hazır kahveler",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "40'lı"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-02T00:00:00.000Z",
+    "salesCount": 3243
+  },
+  {
+    "id": 108,
+    "slug": "findik-surup-700-ml-108",
+    "name": "Fındık Şurup 700 ml",
+    "shortDescription": "Kahve ve tatlılara aroma katmak için şurup.",
+    "description": "Kahve ve tatlılara aroma katmak için şurup. Bitter Dükkan tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "suruplar",
+    "brandSlug": "bitter-dukkan",
+    "price": 220,
+    "oldPrice": null,
+    "images": [
+      "/img/products/suruplar-9-1.svg",
+      "/img/products/suruplar-9-2.svg",
+      "/img/products/suruplar-9-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 6
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 11
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 30
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 61,
+    "tags": [
+      "şuruplar",
+      "bitter dükkan"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bitter Dükkan"
+      },
+      {
+        "label": "Miktar",
+        "value": "700 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-07-26T00:00:00.000Z",
+    "salesCount": 4465
+  },
+  {
+    "id": 109,
+    "slug": "sutlu-tablet-cikolata-200-g-109",
+    "name": "Sütlü Tablet Çikolata 200 g",
+    "shortDescription": "Yüksek kakao oranlı, ince dokulu tablet çikolata.",
+    "description": "Yüksek kakao oranlı, ince dokulu tablet çikolata. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "atistirmalik-ve-cikolata",
+    "brandSlug": "fincan-kopuk",
+    "price": 110,
+    "oldPrice": null,
+    "images": [
+      "/img/products/atistirmalik-ve-cikolata-8-1.svg",
+      "/img/products/atistirmalik-ve-cikolata-8-2.svg",
+      "/img/products/atistirmalik-ve-cikolata-8-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 20,
+    "tags": [
+      "atıştırmalık ve çikolata",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [
+      "3-al-2-ode"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "200 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-08T00:00:00.000Z",
+    "salesCount": 1172
+  },
+  {
+    "id": 110,
+    "slug": "madlen-cikolata-kutusu-500-g-110",
+    "name": "Madlen Çikolata Kutusu 500 g",
+    "shortDescription": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu.",
+    "description": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "kutu-cikolata",
+    "brandSlug": "kakao-atolyesi",
+    "price": 745,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kutu-cikolata-1-1.svg",
+      "/img/products/kutu-cikolata-1-2.svg",
+      "/img/products/kutu-cikolata-1-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 76,
+    "tags": [
+      "kutu çikolata",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-07-05T00:00:00.000Z",
+    "salesCount": 4121
+  },
+  {
+    "id": 111,
+    "slug": "cikolata-kapli-kahve-cekirdegi-300-g-111",
+    "name": "Çikolata Kaplı Kahve Çekirdeği 300 g",
+    "shortDescription": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık.",
+    "description": "Kuruyemiş ve meyvelerin çikolatayla buluştuğu atıştırmalık. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "cikolata-kaplilar",
+    "brandSlug": "anadolu-kavurma",
+    "price": 245,
+    "oldPrice": 305,
+    "images": [
+      "/img/products/cikolata-kaplilar-7-1.svg",
+      "/img/products/cikolata-kaplilar-7-2.svg",
+      "/img/products/cikolata-kaplilar-7-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Yeni",
+        "color": "#01a49f"
+      },
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 24,
+    "tags": [
+      "çikolata kaplılar",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "300 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-06-24T00:00:00.000Z",
+    "salesCount": 4732
+  },
+  {
+    "id": 112,
+    "slug": "tesekkurler-hediye-kutusu-buyuk-112",
+    "name": "Teşekkürler Hediye Kutusu Büyük",
+    "shortDescription": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu.",
+    "description": "Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "hediye-gonder",
+    "subcategorySlug": "hediye-kutulari",
+    "brandSlug": "sutlu-ruya",
+    "price": 640,
+    "oldPrice": null,
+    "images": [
+      "/img/products/hediye-kutulari-2-1.svg",
+      "/img/products/hediye-kutulari-2-2.svg",
+      "/img/products/hediye-kutulari-2-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 23,
+    "tags": [
+      "hediye kutuları",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "Büyük"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-11-12T00:00:00.000Z",
+    "salesCount": 4610
+  },
+  {
+    "id": 113,
+    "slug": "damla-sakizli-turk-kahvesi-250-g-113",
+    "name": "Damla Sakızlı Türk Kahvesi 250 g",
+    "shortDescription": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi.",
+    "description": "İnce öğütülmüş, bol köpüklü bir fincan için hazırlanmış Türk kahvesi. Fındık Bahçesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "turk-kahvesi",
+    "brandSlug": "findik-bahcesi",
+    "price": 240,
+    "oldPrice": null,
+    "images": [
+      "/img/products/turk-kahvesi-0-1.svg",
+      "/img/products/turk-kahvesi-0-2.svg",
+      "/img/products/turk-kahvesi-0-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 20
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 40
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 15
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 103,
+    "tags": [
+      "türk kahvesi",
+      "fındık bahçesi"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fındık Bahçesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "250 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-25T00:00:00.000Z",
+    "salesCount": 2339
+  },
+  {
+    "id": 114,
+    "slug": "etiyopya-filtre-kahve-1-kg-114",
+    "name": "Etiyopya Filtre Kahve 1 kg",
+    "shortDescription": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve.",
+    "description": "Filtre kahve makinesi ve French press için uygun öğütülmüş kahve. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "filtre-kahve",
+    "brandSlug": "anadolu-kavurma",
+    "price": 945,
+    "oldPrice": null,
+    "images": [
+      "/img/products/filtre-kahve-5-1.svg",
+      "/img/products/filtre-kahve-5-2.svg",
+      "/img/products/filtre-kahve-5-3.svg"
+    ],
+    "badges": [],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 36
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 21
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 18
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 79,
+    "tags": [
+      "filtre kahve",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "1 kg"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-27T00:00:00.000Z",
+    "salesCount": 1991
+  },
+  {
+    "id": 115,
+    "slug": "kafeinsiz-kapsul-kahve-20-li-115",
+    "name": "Kafeinsiz Kapsül Kahve 20'li",
+    "shortDescription": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar.",
+    "description": "Kapsül kahve makineleriyle uyumlu, tek kullanımlık porsiyonlar. Sütlü Rüya tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "kapsul-kahve",
+    "brandSlug": "sutlu-ruya",
+    "price": 240,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kapsul-kahve-6-1.svg",
+      "/img/products/kapsul-kahve-6-2.svg",
+      "/img/products/kapsul-kahve-6-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 0,
+    "tags": [
+      "kapsül kahve",
+      "sütlü rüya"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sütlü Rüya"
+      },
+      {
+        "label": "Miktar",
+        "value": "20'li"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-05-15T00:00:00.000Z",
+    "salesCount": 2440
+  },
+  {
+    "id": 116,
+    "slug": "sicak-cikolata-400-g-116",
+    "name": "Sıcak Çikolata 400 g",
+    "shortDescription": "Sütle hazırlanan, kış günlerinin sıcak içeceği.",
+    "description": "Sütle hazırlanan, kış günlerinin sıcak içeceği. Fincan & Köpük tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "salep-ve-sicak-cikolata",
+    "brandSlug": "fincan-kopuk",
+    "price": 195,
+    "oldPrice": null,
+    "images": [
+      "/img/products/salep-ve-sicak-cikolata-5-1.svg",
+      "/img/products/salep-ve-sicak-cikolata-5-2.svg",
+      "/img/products/salep-ve-sicak-cikolata-5-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "Çok Satan",
+        "color": "#d6a81c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 4
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 13
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 11
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 88,
+    "tags": [
+      "salep ve sıcak çikolata",
+      "fincan & köpük"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Fincan & Köpük"
+      },
+      {
+        "label": "Miktar",
+        "value": "400 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Türkiye"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-09T00:00:00.000Z",
+    "salesCount": 4403
+  },
+  {
+    "id": 117,
+    "slug": "sutlu-kopuklu-hazir-kahve-40-li-117",
+    "name": "Sütlü Köpüklü Hazır Kahve 40'lı",
+    "shortDescription": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve.",
+    "description": "Sıcak suyla saniyeler içinde hazırlanan pratik kahve. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "hazir-kahveler",
+    "brandSlug": "anadolu-kavurma",
+    "price": 410,
+    "oldPrice": null,
+    "images": [
+      "/img/products/hazir-kahveler-1-1.svg",
+      "/img/products/hazir-kahveler-1-2.svg",
+      "/img/products/hazir-kahveler-1-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 63,
+    "tags": [
+      "hazır kahveler",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "40'lı"
+      },
+      {
+        "label": "Menşei",
+        "value": "Brezilya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-02T00:00:00.000Z",
+    "salesCount": 2283
+  },
+  {
+    "id": 118,
+    "slug": "cikolata-surup-700-ml-118",
+    "name": "Çikolata Şurup 700 ml",
+    "shortDescription": "Kahve ve tatlılara aroma katmak için şurup.",
+    "description": "Kahve ve tatlılara aroma katmak için şurup. Anadolu Kavurma tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "kahve",
+    "subcategorySlug": "suruplar",
+    "brandSlug": "anadolu-kavurma",
+    "price": 300,
+    "oldPrice": 375,
+    "images": [
+      "/img/products/suruplar-4-1.svg",
+      "/img/products/suruplar-4-2.svg",
+      "/img/products/suruplar-4-3.svg"
+    ],
+    "badges": [
+      {
+        "text": "İndirim",
+        "color": "#e02d3c"
+      }
+    ],
+    "variants": [
+      {
+        "id": "cekirdek",
+        "label": "Çekirdek",
+        "priceDiff": 0,
+        "stock": 27
+      },
+      {
+        "id": "filtre",
+        "label": "Filtre Makinesi İçin",
+        "priceDiff": 0,
+        "stock": 37
+      },
+      {
+        "id": "french-press",
+        "label": "French Press İçin",
+        "priceDiff": 10,
+        "stock": 12
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 94,
+    "tags": [
+      "şuruplar",
+      "anadolu kavurma"
+    ],
+    "campaignSlugs": [
+      "kahve-haftasi",
+      "kis-sicaklari"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anadolu Kavurma"
+      },
+      {
+        "label": "Miktar",
+        "value": "700 ml"
+      },
+      {
+        "label": "Menşei",
+        "value": "Kolombiya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-02-22T00:00:00.000Z",
+    "salesCount": 1159
+  },
+  {
+    "id": 119,
+    "slug": "findikli-tablet-cikolata-200-g-119",
+    "name": "Fındıklı Tablet Çikolata 200 g",
+    "shortDescription": "Yüksek kakao oranlı, ince dokulu tablet çikolata.",
+    "description": "Yüksek kakao oranlı, ince dokulu tablet çikolata. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "atistirmalik-ve-cikolata",
+    "brandSlug": "kakao-atolyesi",
+    "price": 100,
+    "oldPrice": null,
+    "images": [
+      "/img/products/atistirmalik-ve-cikolata-6-1.svg",
+      "/img/products/atistirmalik-ve-cikolata-6-2.svg",
+      "/img/products/atistirmalik-ve-cikolata-6-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 77,
+    "tags": [
+      "atıştırmalık ve çikolata",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "3-al-2-ode"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "200 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Etiyopya"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-22T00:00:00.000Z",
+    "salesCount": 3063
+  },
+  {
+    "id": 120,
+    "slug": "truf-kutusu-500-g-120",
+    "name": "Trüf Kutusu 500 g",
+    "shortDescription": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu.",
+    "description": "Farklı dolgulu çikolatalardan oluşan hediyelik kutu. Kakao Atölyesi tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)",
+    "categorySlug": "cikolata",
+    "subcategorySlug": "kutu-cikolata",
+    "brandSlug": "kakao-atolyesi",
+    "price": 710,
+    "oldPrice": null,
+    "images": [
+      "/img/products/kutu-cikolata-1-1.svg",
+      "/img/products/kutu-cikolata-1-2.svg",
+      "/img/products/kutu-cikolata-1-3.svg"
+    ],
+    "badges": [],
+    "variants": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "stock": 103,
+    "tags": [
+      "kutu çikolata",
+      "kakao atölyesi"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri"
+    ],
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Kakao Atölyesi"
+      },
+      {
+        "label": "Miktar",
+        "value": "500 g"
+      },
+      {
+        "label": "Menşei",
+        "value": "Fildişi Sahili"
+      },
+      {
+        "label": "Saklama Koşulu",
+        "value": "Serin ve kuru yerde muhafaza ediniz."
+      }
+    ],
+    "createdAt": "2026-10-11T00:00:00.000Z",
+    "salesCount": 4272
+  }
+]

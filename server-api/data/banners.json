@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Kahvenin En Taze Hali",
+    "subtitle": "Günlük kavrulan çekirdekler kapınızda",
+    "buttonText": "Kahveleri Keşfet",
+    "link": "/kategori/kahve",
+    "placement": "hero",
+    "image": "/img/banners/banner-1.svg",
+    "mobileImage": "/img/banners/banner-1-m.svg"
+  },
+  {
+    "id": 2,
+    "title": "Yılbaşına Özel Kutular",
+    "subtitle": "Sevdiklerinize lezzetli bir sürpriz",
+    "buttonText": "Hediyeleri Gör",
+    "link": "/kampanya/yilbasi-lezzetleri",
+    "placement": "hero",
+    "image": "/img/banners/banner-2.svg",
+    "mobileImage": "/img/banners/banner-2-m.svg"
+  },
+  {
+    "id": 3,
+    "title": "Gerçek Çikolata",
+    "subtitle": "Yüksek kakao oranlı tabletler",
+    "buttonText": "Çikolatalar",
+    "link": "/kategori/cikolata",
+    "placement": "hero",
+    "image": "/img/banners/banner-3.svg",
+    "mobileImage": "/img/banners/banner-3-m.svg"
+  },
+  {
+    "id": 4,
+    "title": "Kahve Haftası",
+    "subtitle": "2. üründe %50 indirim",
+    "buttonText": "İncele",
+    "link": "/kampanya/kahve-haftasi",
+    "placement": "news",
+    "image": "/img/banners/banner-4.svg",
+    "mobileImage": "/img/banners/banner-4-m.svg"
+  },
+  {
+    "id": 5,
+    "title": "Kış Sıcakları",
+    "subtitle": "Salep ve sıcak çikolata",
+    "buttonText": "İncele",
+    "link": "/kampanya/kis-sicaklari",
+    "placement": "news",
+    "image": "/img/banners/banner-5.svg",
+    "mobileImage": "/img/banners/banner-5-m.svg"
+  },
+  {
+    "id": 6,
+    "title": "Atölyelerimize Katılın",
+    "subtitle": "Kahve ve çikolata atölyeleri",
+    "buttonText": "İncele",
+    "link": "/atolye",
+    "placement": "news",
+    "image": "/img/banners/banner-6.svg",
+    "mobileImage": "/img/banners/banner-6-m.svg"
+  },
+  {
+    "id": 7,
+    "title": "Uygulamayı İndirin",
+    "subtitle": "Size özel fırsatlar uygulamada",
+    "buttonText": "Detaylar",
+    "link": "/kampanya",
+    "placement": "promo",
+    "image": "/img/banners/banner-7.svg",
+    "mobileImage": "/img/banners/banner-7-m.svg"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "slug": "hediye-gonder",
+    "name": "Hediye Gönder",
+    "parentSlug": null,
+    "order": 0,
+    "description": "Hediye Gönder kategorisindeki tüm ürünleri keşfedin.",
+    "image": "/img/categories/hediye-gonder.svg"
+  },
+  {
+    "id": 2,
+    "slug": "hediye-kutulari",
+    "name": "Hediye Kutuları",
+    "parentSlug": "hediye-gonder",
+    "order": 0,
+    "description": "Hediye Kutuları çeşitlerimiz.",
+    "image": "/img/categories/sub-hediye-kutulari.svg"
+  },
+  {
+    "id": 3,
+    "slug": "ozel-gun",
+    "name": "Özel Gün",
+    "parentSlug": "hediye-gonder",
+    "order": 1,
+    "description": "Özel Gün çeşitlerimiz.",
+    "image": "/img/categories/sub-ozel-gun.svg"
+  },
+  {
+    "id": 4,
+    "slug": "kahve",
+    "name": "Kahve",
+    "parentSlug": null,
+    "order": 1,
+    "description": "Kahve kategorisindeki tüm ürünleri keşfedin.",
+    "image": "/img/categories/kahve.svg"
+  },
+  {
+    "id": 5,
+    "slug": "turk-kahvesi",
+    "name": "Türk Kahvesi",
+    "parentSlug": "kahve",
+    "order": 0,
+    "description": "Türk Kahvesi çeşitlerimiz.",
+    "image": "/img/categories/sub-turk-kahvesi.svg"
+  },
+  {
+    "id": 6,
+    "slug": "filtre-kahve",
+    "name": "Filtre Kahve",
+    "parentSlug": "kahve",
+    "order": 1,
+    "description": "Filtre Kahve çeşitlerimiz.",
+    "image": "/img/categories/sub-filtre-kahve.svg"
+  },
+  {
+    "id": 7,
+    "slug": "kapsul-kahve",
+    "name": "Kapsül Kahve",
+    "parentSlug": "kahve",
+    "order": 2,
+    "description": "Kapsül Kahve çeşitlerimiz.",
+    "image": "/img/categories/sub-kapsul-kahve.svg"
+  },
+  {
+    "id": 8,
+    "slug": "espresso",
+    "name": "Espresso",
+    "parentSlug": "kahve",
+    "order": 3,
+    "description": "Espresso çeşitlerimiz.",
+    "image": "/img/categories/sub-espresso.svg"
+  },
+  {
+    "id": 9,
+    "slug": "salep-ve-sicak-cikolata",
+    "name": "Salep ve Sıcak Çikolata",
+    "parentSlug": "kahve",
+    "order": 4,
+    "description": "Salep ve Sıcak Çikolata çeşitlerimiz.",
+    "image": "/img/categories/sub-salep-ve-sicak-cikolata.svg"
+  },
+  {
+    "id": 10,
+    "slug": "hazir-kahveler",
+    "name": "Hazır Kahveler",
+    "parentSlug": "kahve",
+    "order": 5,
+    "description": "Hazır Kahveler çeşitlerimiz.",
+    "image": "/img/categories/sub-hazir-kahveler.svg"
+  },
+  {
+    "id": 11,
+    "slug": "suruplar",
+    "name": "Şuruplar",
+    "parentSlug": "kahve",
+    "order": 6,
+    "description": "Şuruplar çeşitlerimiz.",
+    "image": "/img/categories/sub-suruplar.svg"
+  },
+  {
+    "id": 12,
+    "slug": "cikolata",
+    "name": "Çikolata",
+    "parentSlug": null,
+    "order": 2,
+    "description": "Çikolata kategorisindeki tüm ürünleri keşfedin.",
+    "image": "/img/categories/cikolata.svg"
+  },
+  {
+    "id": 13,
+    "slug": "atistirmalik-ve-cikolata",
+    "name": "Atıştırmalık ve Çikolata",
+    "parentSlug": "cikolata",
+    "order": 0,
+    "description": "Atıştırmalık ve Çikolata çeşitlerimiz.",
+    "image": "/img/categories/sub-atistirmalik-ve-cikolata.svg"
+  },
+  {
+    "id": 14,
+    "slug": "kutu-cikolata",
+    "name": "Kutu Çikolata",
+    "parentSlug": "cikolata",
+    "order": 1,
+    "description": "Kutu Çikolata çeşitlerimiz.",
+    "image": "/img/categories/sub-kutu-cikolata.svg"
+  },
+  {
+    "id": 15,
+    "slug": "cikolata-kaplilar",
+    "name": "Çikolata Kaplılar",
+    "parentSlug": "cikolata",
+    "order": 2,
+    "description": "Çikolata Kaplılar çeşitlerimiz.",
+    "image": "/img/categories/sub-cikolata-kaplilar.svg"
+  },
+  {
+    "id": 16,
+    "slug": "fit-lezzetler",
+    "name": "Fit Lezzetler",
+    "parentSlug": "cikolata",
+    "order": 3,
+    "description": "Fit Lezzetler çeşitlerimiz.",
+    "image": "/img/categories/sub-fit-lezzetler.svg"
+  },
+  {
+    "id": 17,
+    "slug": "aksesuar",
+    "name": "Aksesuar",
+    "parentSlug": null,
+    "order": 3,
+    "description": "Aksesuar kategorisindeki tüm ürünleri keşfedin.",
+    "image": "/img/categories/aksesuar.svg"
+  },
+  {
+    "id": 18,
+    "slug": "fincan-ve-kupa",
+    "name": "Fincan ve Kupa",
+    "parentSlug": "aksesuar",
+    "order": 0,
+    "description": "Fincan ve Kupa çeşitlerimiz.",
+    "image": "/img/categories/sub-fincan-ve-kupa.svg"
+  },
+  {
+    "id": 19,
+    "slug": "termos",
+    "name": "Termos",
+    "parentSlug": "aksesuar",
+    "order": 1,
+    "description": "Termos çeşitlerimiz.",
+    "image": "/img/categories/sub-termos.svg"
+  },
+  {
+    "id": 20,
+    "slug": "demleme-ekipmani",
+    "name": "Demleme Ekipmanı",
+    "parentSlug": "aksesuar",
+    "order": 2,
+    "description": "Demleme Ekipmanı çeşitlerimiz.",
+    "image": "/img/categories/sub-demleme-ekipmani.svg"
+  },
+  {
+    "id": 21,
+    "slug": "pastacilik",
+    "name": "Pastacılık",
+    "parentSlug": null,
+    "order": 4,
+    "description": "Pastacılık kategorisindeki tüm ürünleri keşfedin.",
+    "image": "/img/categories/pastacilik.svg"
+  },
+  {
+    "id": 22,
+    "slug": "kakao",
+    "name": "Kakao",
+    "parentSlug": "pastacilik",
+    "order": 0,
+    "description": "Kakao çeşitlerimiz.",
+    "image": "/img/categories/sub-kakao.svg"
+  },
+  {
+    "id": 23,
+    "slug": "kuvertur-cikolata",
+    "name": "Kuvertür Çikolata",
+    "parentSlug": "pastacilik",
+    "order": 1,
+    "description": "Kuvertür Çikolata çeşitlerimiz.",
+    "image": "/img/categories/sub-kuvertur-cikolata.svg"
+  },
+  {
+    "id": 24,
+    "slug": "pul-cikolata",
+    "name": "Pul Çikolata",
+    "parentSlug": "pastacilik",
+    "order": 2,
+    "description": "Pul Çikolata çeşitlerimiz.",
+    "image": "/img/categories/sub-pul-cikolata.svg"
+  }
+]

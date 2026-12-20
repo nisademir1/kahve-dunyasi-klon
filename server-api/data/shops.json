@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "name": "Kadıköy Sahil",
+    "city": "İstanbul",
+    "district": "Kadıköy",
+    "address": "Örnek Mah. 42. Sok. No:8 Kadıköy/İstanbul",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 61 53",
+    "concept": "magaza"
+  },
+  {
+    "id": 2,
+    "name": "Kadıköy Sahil",
+    "city": "İstanbul",
+    "district": "Kadıköy",
+    "address": "Örnek Mah. 74. Sok. No:21 Kadıköy/İstanbul",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 51 37",
+    "concept": "fabrika"
+  },
+  {
+    "id": 3,
+    "name": "Beşiktaş Cadde",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "address": "Örnek Mah. 74. Sok. No:5 Beşiktaş/İstanbul",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 37 62",
+    "concept": "paket"
+  },
+  {
+    "id": 4,
+    "name": "Beşiktaş Park",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "address": "Örnek Mah. 67. Sok. No:53 Beşiktaş/İstanbul",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 89 49",
+    "concept": "paket"
+  },
+  {
+    "id": 5,
+    "name": "Şişli Cadde",
+    "city": "İstanbul",
+    "district": "Şişli",
+    "address": "Örnek Mah. 54. Sok. No:12 Şişli/İstanbul",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 41 14",
+    "concept": "fabrika"
+  },
+  {
+    "id": 6,
+    "name": "Şişli Park",
+    "city": "İstanbul",
+    "district": "Şişli",
+    "address": "Örnek Mah. 6. Sok. No:24 Şişli/İstanbul",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 38 14",
+    "concept": "paket"
+  },
+  {
+    "id": 7,
+    "name": "Üsküdar Çarşı",
+    "city": "İstanbul",
+    "district": "Üsküdar",
+    "address": "Örnek Mah. 82. Sok. No:30 Üsküdar/İstanbul",
+    "hours": "08:00 - 22:00",
+    "phone": "0 (850) 000 30 74",
+    "concept": "atolye"
+  },
+  {
+    "id": 8,
+    "name": "Üsküdar Sahil",
+    "city": "İstanbul",
+    "district": "Üsküdar",
+    "address": "Örnek Mah. 32. Sok. No:53 Üsküdar/İstanbul",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 40 60",
+    "concept": "atolye"
+  },
+  {
+    "id": 9,
+    "name": "Bakırköy Çarşı",
+    "city": "İstanbul",
+    "district": "Bakırköy",
+    "address": "Örnek Mah. 5. Sok. No:57 Bakırköy/İstanbul",
+    "hours": "08:00 - 22:00",
+    "phone": "0 (850) 000 52 23",
+    "concept": "paket"
+  },
+  {
+    "id": 10,
+    "name": "Bakırköy Sahil",
+    "city": "İstanbul",
+    "district": "Bakırköy",
+    "address": "Örnek Mah. 46. Sok. No:47 Bakırköy/İstanbul",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 42 95",
+    "concept": "magaza"
+  },
+  {
+    "id": 11,
+    "name": "Ataşehir Park",
+    "city": "İstanbul",
+    "district": "Ataşehir",
+    "address": "Örnek Mah. 55. Sok. No:10 Ataşehir/İstanbul",
+    "hours": "08:00 - 22:00",
+    "phone": "0 (850) 000 47 66",
+    "concept": "paket"
+  },
+  {
+    "id": 12,
+    "name": "Ataşehir Meydan",
+    "city": "İstanbul",
+    "district": "Ataşehir",
+    "address": "Örnek Mah. 2. Sok. No:11 Ataşehir/İstanbul",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 96 11",
+    "concept": "magaza"
+  },
+  {
+    "id": 13,
+    "name": "Beylikdüzü Cadde",
+    "city": "İstanbul",
+    "district": "Beylikdüzü",
+    "address": "Örnek Mah. 87. Sok. No:57 Beylikdüzü/İstanbul",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 79 89",
+    "concept": "atolye"
+  },
+  {
+    "id": 14,
+    "name": "Beylikdüzü Çarşı",
+    "city": "İstanbul",
+    "district": "Beylikdüzü",
+    "address": "Örnek Mah. 61. Sok. No:51 Beylikdüzü/İstanbul",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 50 60",
+    "concept": "magaza"
+  },
+  {
+    "id": 15,
+    "name": "Çankaya Çarşı",
+    "city": "Ankara",
+    "district": "Çankaya",
+    "address": "Örnek Mah. 19. Sok. No:24 Çankaya/Ankara",
+    "hours": "09:00 - 23:00",
+    "phone": "0 (850) 000 60 41",
+    "concept": "atolye"
+  },
+  {
+    "id": 16,
+    "name": "Yenimahalle Park",
+    "city": "Ankara",
+    "district": "Yenimahalle",
+    "address": "Örnek Mah. 20. Sok. No:50 Yenimahalle/Ankara",
+    "hours": "08:00 - 22:00",
+    "phone": "0 (850) 000 96 56",
+    "concept": "magaza"
+  },
+  {
+    "id": 17,
+    "name": "Keçiören Çarşı",
+    "city": "Ankara",
+    "district": "Keçiören",
+    "address": "Örnek Mah. 42. Sok. No:49 Keçiören/Ankara",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 52 48",
+    "concept": "magaza"
+  },
+  {
+    "id": 18,
+    "name": "Konak Sahil",
+    "city": "İzmir",
+    "district": "Konak",
+    "address": "Örnek Mah. 79. Sok. No:53 Konak/İzmir",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 22 60",
+    "concept": "magaza"
+  },
+  {
+    "id": 19,
+    "name": "Karşıyaka Sahil",
+    "city": "İzmir",
+    "district": "Karşıyaka",
+    "address": "Örnek Mah. 27. Sok. No:59 Karşıyaka/İzmir",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 84 88",
+    "concept": "magaza"
+  },
+  {
+    "id": 20,
+    "name": "Bornova Park",
+    "city": "İzmir",
+    "district": "Bornova",
+    "address": "Örnek Mah. 95. Sok. No:55 Bornova/İzmir",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 60 59",
+    "concept": "paket"
+  },
+  {
+    "id": 21,
+    "name": "Nilüfer Cadde",
+    "city": "Bursa",
+    "district": "Nilüfer",
+    "address": "Örnek Mah. 9. Sok. No:53 Nilüfer/Bursa",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 29 87",
+    "concept": "magaza"
+  },
+  {
+    "id": 22,
+    "name": "Osmangazi Sahil",
+    "city": "Bursa",
+    "district": "Osmangazi",
+    "address": "Örnek Mah. 25. Sok. No:6 Osmangazi/Bursa",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 77 54",
+    "concept": "paket"
+  },
+  {
+    "id": 23,
+    "name": "Muratpaşa Park",
+    "city": "Antalya",
+    "district": "Muratpaşa",
+    "address": "Örnek Mah. 42. Sok. No:52 Muratpaşa/Antalya",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 54 13",
+    "concept": "atolye"
+  },
+  {
+    "id": 24,
+    "name": "Konyaaltı Meydan",
+    "city": "Antalya",
+    "district": "Konyaaltı",
+    "address": "Örnek Mah. 73. Sok. No:60 Konyaaltı/Antalya",
+    "hours": "08:00 - 22:00",
+    "phone": "0 (850) 000 58 13",
+    "concept": "atolye"
+  },
+  {
+    "id": 25,
+    "name": "Merkez Meydan",
+    "city": "Yalova",
+    "district": "Merkez",
+    "address": "Örnek Mah. 62. Sok. No:9 Merkez/Yalova",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 60 77",
+    "concept": "magaza"
+  },
+  {
+    "id": 26,
+    "name": "Tepebaşı Cadde",
+    "city": "Eskişehir",
+    "district": "Tepebaşı",
+    "address": "Örnek Mah. 68. Sok. No:55 Tepebaşı/Eskişehir",
+    "hours": "10:00 - 22:00",
+    "phone": "0 (850) 000 78 55",
+    "concept": "fabrika"
+  },
+  {
+    "id": 27,
+    "name": "Odunpazarı Cadde",
+    "city": "Eskişehir",
+    "district": "Odunpazarı",
+    "address": "Örnek Mah. 17. Sok. No:11 Odunpazarı/Eskişehir",
+    "hours": "08:00 - 22:00",
+    "phone": "0 (850) 000 98 60",
+    "concept": "magaza"
+  },
+  {
+    "id": 28,
+    "name": "Ortahisar Park",
+    "city": "Trabzon",
+    "district": "Ortahisar",
+    "address": "Örnek Mah. 78. Sok. No:25 Ortahisar/Trabzon",
+    "hours": "09:00 - 23:00",
+    "phone": "0 (850) 000 82 78",
+    "concept": "fabrika"
+  }
+]

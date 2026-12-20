@@ -1,0 +1,26 @@
+[
+  {
+    "id": "standart",
+    "name": "Standart Kargo",
+    "description": "1-4 iş gününde teslimat",
+    "price": 79.9,
+    "freeOver": 1250,
+    "estimatedDays": "1-4 iş günü"
+  },
+  {
+    "id": "hizli",
+    "name": "Hızlı Kargo",
+    "description": "Ertesi gün teslimat (seçili iller)",
+    "price": 149.9,
+    "freeOver": null,
+    "estimatedDays": "1 iş günü"
+  },
+  {
+    "id": "magaza",
+    "name": "Mağazadan Teslim Al",
+    "description": "Seçtiğiniz mağazadan ücretsiz teslim alın",
+    "price": 0,
+    "freeOver": null,
+    "estimatedDays": "2-3 iş günü"
+  }
+]

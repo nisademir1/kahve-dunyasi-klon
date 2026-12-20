@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "title": "Yetişkinler İçin Çikolata Atölyesi",
+    "place": "Kadıköy Atölye",
+    "district": "İstanbul",
+    "image": "/img/workshops/atolye-1.svg",
+    "duration": "2 saat",
+    "dates": [
+      "Cumartesi 14:00",
+      "Pazar 14:00"
+    ],
+    "price": 950,
+    "capacity": 12
+  },
+  {
+    "id": 2,
+    "title": "Çocuklar İçin Çikolata Atölyesi",
+    "place": "Kadıköy Atölye",
+    "district": "İstanbul",
+    "image": "/img/workshops/atolye-2.svg",
+    "duration": "1,5 saat",
+    "dates": [
+      "Cumartesi 11:00"
+    ],
+    "price": 650,
+    "capacity": 12
+  },
+  {
+    "id": 3,
+    "title": "Evde Filtre Kahve Atölyesi",
+    "place": "Çankaya Atölye",
+    "district": "Ankara",
+    "image": "/img/workshops/atolye-3.svg",
+    "duration": "2 saat",
+    "dates": [
+      "Pazar 13:00"
+    ],
+    "price": 750,
+    "capacity": 12
+  },
+  {
+    "id": 4,
+    "title": "Türk Kahvesi Pişirme Atölyesi",
+    "place": "Konak Atölye",
+    "district": "İzmir",
+    "image": "/img/workshops/atolye-4.svg",
+    "duration": "1,5 saat",
+    "dates": [
+      "Cumartesi 15:00"
+    ],
+    "price": 600,
+    "capacity": 12
+  },
+  {
+    "id": 5,
+    "title": "Pasta ve Kurabiye Atölyesi",
+    "place": "Kadıköy Atölye",
+    "district": "İstanbul",
+    "image": "/img/workshops/atolye-5.svg",
+    "duration": "3 saat",
+    "dates": [
+      "Pazar 16:00"
+    ],
+    "price": 1100,
+    "capacity": 12
+  },
+  {
+    "id": 6,
+    "title": "Latte Art Atölyesi",
+    "place": "Merkez Atölye",
+    "district": "Yalova",
+    "image": "/img/workshops/atolye-6.svg",
+    "duration": "2 saat",
+    "dates": [
+      "Cumartesi 17:00"
+    ],
+    "price": 850,
+    "capacity": 12
+  }
+]

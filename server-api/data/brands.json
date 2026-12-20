@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "slug": "anadolu-kavurma",
+    "name": "Anadolu Kavurma",
+    "color": "#6f4e37",
+    "logoText": "AK",
+    "description": "Anadolu Kavurma, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+  },
+  {
+    "id": 2,
+    "slug": "kakao-atolyesi",
+    "name": "Kakao Atölyesi",
+    "color": "#4a2c2a",
+    "logoText": "KA",
+    "description": "Kakao Atölyesi, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+  },
+  {
+    "id": 3,
+    "slug": "fincan-kopuk",
+    "name": "Fincan & Köpük",
+    "color": "#005e5b",
+    "logoText": "F&K",
+    "description": "Fincan & Köpük, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+  },
+  {
+    "id": 4,
+    "slug": "cekirdek-evi",
+    "name": "Çekirdek Evi",
+    "color": "#8b5a2b",
+    "logoText": "ÇE",
+    "description": "Çekirdek Evi, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+  },
+  {
+    "id": 5,
+    "slug": "bitter-dukkan",
+    "name": "Bitter Dükkan",
+    "color": "#262626",
+    "logoText": "BD",
+    "description": "Bitter Dükkan, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+  },
+  {
+    "id": 6,
+    "slug": "sutlu-ruya",
+    "name": "Sütlü Rüya",
+    "color": "#c0896b",
+    "logoText": "SR",
+    "description": "Sütlü Rüya, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+  },
+  {
+    "id": 7,
+    "slug": "findik-bahcesi",
+    "name": "Fındık Bahçesi",
+    "color": "#a67c00",
+    "logoText": "FB",
+    "description": "Fındık Bahçesi, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+  },
+  {
+    "id": 8,
+    "slug": "demlik",
+    "name": "Demlik",
+    "color": "#6c0733",
+    "logoText": "D",
+    "description": "Demlik, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "topic": "Üyelik",
+    "question": "Üye olmadan alışveriş yapabilir miyim?",
+    "answer": "Sepetinize üye olmadan ürün ekleyebilirsiniz. Siparişi tamamlamak ve takip edebilmek için ödeme adımında giriş yapmanız ya da üye olmanız gerekir."
+  },
+  {
+    "id": 2,
+    "topic": "Üyelik",
+    "question": "Şifremi unuttum, ne yapmalıyım?",
+    "answer": "Giriş sayfasındaki \"Şifremi Unuttum\" bağlantısından e-posta adresinizi girerek sıfırlama bağlantısı alabilirsiniz."
+  },
+  {
+    "id": 3,
+    "topic": "Üyelik",
+    "question": "Üyelik bilgilerimi nasıl güncellerim?",
+    "answer": "Hesabım > Profilim sayfasından ad, soyad ve telefon bilgilerinizi güncelleyebilirsiniz."
+  },
+  {
+    "id": 4,
+    "topic": "Sipariş",
+    "question": "Siparişimi nasıl takip ederim?",
+    "answer": "Hesabım > Siparişlerim sayfasından siparişinizin durumunu görebilirsiniz."
+  },
+  {
+    "id": 5,
+    "topic": "Sipariş",
+    "question": "Siparişimi iptal edebilir miyim?",
+    "answer": "Kargoya verilmemiş siparişlerinizi müşteri hizmetlerimizle iletişime geçerek iptal ettirebilirsiniz."
+  },
+  {
+    "id": 6,
+    "topic": "Sipariş",
+    "question": "Minimum sipariş tutarı var mı?",
+    "answer": "Minimum sipariş tutarı yoktur; belirli tutarın üzerindeki siparişlerde kargo ücretsizdir."
+  },
+  {
+    "id": 7,
+    "topic": "Kargo",
+    "question": "Kargo ücreti ne kadar?",
+    "answer": "Standart kargo ücreti ödeme adımında gösterilir. 1.250 TL ve üzeri siparişlerde kargo ücretsizdir."
+  },
+  {
+    "id": 8,
+    "topic": "Kargo",
+    "question": "Siparişim ne zaman elime ulaşır?",
+    "answer": "Siparişler genellikle 1-3 iş günü içinde kargoya verilir ve bulunduğunuz bölgeye göre 1-4 iş gününde teslim edilir."
+  },
+  {
+    "id": 9,
+    "topic": "Ödeme",
+    "question": "Hangi ödeme yöntemlerini kullanabilirim?",
+    "answer": "Kredi kartı, banka kartı ve kapıda ödeme seçeneklerini kullanabilirsiniz. (Bu projede ödeme simülasyondur.)"
+  },
+  {
+    "id": 10,
+    "topic": "Ödeme",
+    "question": "Kart bilgilerim saklanıyor mu?",
+    "answer": "Hayır. Kart bilgileriniz saklanmaz; bu projede yalnızca kartın son dört hanesi siparişte gösterilir."
+  },
+  {
+    "id": 11,
+    "topic": "İade",
+    "question": "İade süresi ne kadar?",
+    "answer": "Açılmamış ve kullanılmamış ürünleri teslim tarihinden itibaren 14 gün içinde iade edebilirsiniz."
+  },
+  {
+    "id": 12,
+    "topic": "İade",
+    "question": "Gıda ürünlerini iade edebilir miyim?",
+    "answer": "Hijyen nedeniyle ambalajı açılmış gıda ürünleri iade alınmaz; hasarlı ürünler için müşteri hizmetlerine başvurabilirsiniz."
+  }
+]

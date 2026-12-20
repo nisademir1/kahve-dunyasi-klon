@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "slug": "cikolatanin-tarihcesi",
+    "title": "Çikolatanın Tarihçesi",
+    "category": "Çikolata",
+    "date": "2026-11-20",
+    "image": "/img/blog/cikolatanin-tarihcesi.svg",
+    "paragraphs": [
+      "Çikolatanın hikâyesi binlerce yıl önce Orta Amerika’da başlar. Olmekler, Mayalar ve Aztekler kakao çekirdeklerini öğütüp suyla ve baharatlarla karıştırarak acı bir içecek hazırlardı.",
+      "16. yüzyılda Avrupa’ya ulaşan kakao, şeker ve vanilyayla tatlandırılarak saray çevrelerinde sevilen bir içeceğe dönüştü.",
+      "19. yüzyılda kakao yağını ayırma yöntemlerinin geliştirilmesiyle katı çikolata üretildi ve çikolata bugün bildiğimiz hâlini aldı."
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "evde-filtre-kahve-nasil-yapilir",
+    "title": "Evde Filtre Kahve Nasıl Yapılır?",
+    "category": "Tarif",
+    "date": "2026-11-02",
+    "image": "/img/blog/evde-filtre-kahve-nasil-yapilir.svg",
+    "paragraphs": [
+      "Evde filtre kahve hazırlamak için karmaşık ekipmanlara ihtiyacınız yok; birkaç temel kurala dikkat etmeniz yeterli.",
+      "Her 250 ml su için yaklaşık 15 gram orta incelikte öğütülmüş kahve iyi bir başlangıçtır. Suyun 90-96 derece aralığında olması idealdir.",
+      "Filtre kâğıdını önce ıslatın, kahveyi ekleyip 30 saniye demlendirin, ardından kalan suyu yavaşça dökün."
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "kahvenizi-nasil-saklamalisiniz",
+    "title": "Kahvenizi Nasıl Saklamalısınız?",
+    "category": "Kahve",
+    "date": "2026-10-18",
+    "image": "/img/blog/kahvenizi-nasil-saklamalisiniz.svg",
+    "paragraphs": [
+      "Hava, nem, ışık ve ısı kahvenin aromasını kısa sürede kaybetmesine neden olur.",
+      "Kahvenizi ağzı sıkıca kapanan, ışık geçirmeyen bir kapta ve serin bir dolapta saklayın.",
+      "Mümkünse çekirdek alıp demlemeden hemen önce öğütün."
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "turk-kahveli-kek",
+    "title": "Türk Kahveli Kek",
+    "category": "Tarif",
+    "date": "2026-10-05",
+    "image": "/img/blog/turk-kahveli-kek.svg",
+    "paragraphs": [
+      "Türk kahvesinin aromasını keklere taşıyan pratik bir tarif.",
+      "Malzemeler: 3 yumurta, 1 su bardağı şeker, 1 su bardağı süt, yarım su bardağı sıvı yağ, 2 yemek kaşığı Türk kahvesi, 2,5 su bardağı un, 1 paket kabartma tozu.",
+      "Yumurta ve şekeri çırpın, sıvıları ve kahveyi ekleyin, unu katıp 170 derecede 40 dakika pişirin."
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "kahve-ve-cikolata-eslestirme-rehberi",
+    "title": "Kahve ve Çikolata Eşleştirme Rehberi",
+    "category": "Çikolata",
+    "date": "2026-09-22",
+    "image": "/img/blog/kahve-ve-cikolata-eslestirme-rehberi.svg",
+    "paragraphs": [
+      "Meyvemsi kahveler, yüksek kakao oranlı çikolatalarla dengeli bir eşleşme oluşturur.",
+      "Gövdeli ve fındık notalı kahveler ise sütlü ya da karamel notalı çikolatalarla uyum sağlar.",
+      "Önce kahveden bir yudum alın, ardından çikolatayı ağzınızda eritin ve tatların nasıl birleştiğini gözlemleyin."
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "kahve-posasiyla-geri-donusum",
+    "title": "Kahve Posasıyla Geri Dönüşüm",
+    "category": "Haberler",
+    "date": "2026-09-01",
+    "image": "/img/blog/kahve-posasiyla-geri-donusum.svg",
+    "paragraphs": [
+      "Demlenen kahvelerden geriye kalan posa, doğru değerlendirildiğinde çöp olmaktan çıkar.",
+      "Kurutulan posa bitkiler için gübre, doğal bir koku giderici ya da el yapımı ürünlerde dolgu malzemesi olarak kullanılabilir.",
+      "Küçük alışkanlıklarla atığı azaltmak, sürdürülebilir bir yaşamın ilk adımıdır."
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "kis-icin-sicak-cikolata-tarifi",
+    "title": "Kış İçin Sıcak Çikolata Tarifi",
+    "category": "Tarif",
+    "date": "2026-12-10",
+    "image": "/img/blog/kis-icin-sicak-cikolata-tarifi.svg",
+    "paragraphs": [
+      "Soğuk günlerin vazgeçilmezi sıcak çikolatayı evde kolayca hazırlayabilirsiniz.",
+      "Bir bardak sütü ısıtın, 40 gram bitter çikolatayı ekleyip eriyene kadar karıştırın, isteğe göre bir tutam tarçın ekleyin.",
+      "Üzerine köpürtülmüş süt ekleyerek servis edin."
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "kapsul-kahve-rehberi",
+    "title": "Kapsül Kahve Rehberi",
+    "category": "Kahve",
+    "date": "2026-08-14",
+    "image": "/img/blog/kapsul-kahve-rehberi.svg",
+    "paragraphs": [
+      "Kapsül kahve, yoğun sabahlar için en pratik çözümlerden biridir.",
+      "Yoğun gövdeli espressolardan yumuşak içimli seçeneklere kadar farklı yoğunlukları deneyerek damak zevkinizi bulabilirsiniz.",
+      "Süt ekleyerek latte veya cappuccino gibi içecekleri de evde hazırlayabilirsiniz."
+    ]
+  }
+]
