@@ -1,0 +1,97 @@
+/* =========================================================
+   Tasarım değişkenleri (design tokens)
+   Renk paleti ve ölçüler hedef sitenin görünümüne benzetilerek seçilmiştir.
+   ========================================================= */
+:root {
+  /* --- Hedef siteye benzer renk paleti --- */
+  --black: #000;
+  --white: #fff;
+  --neutral-0: #f4f4f4;
+  --neutral-50: #f6f6f6;
+  --neutral-100: #e7e7e7;
+  --neutral-200: #d1d1d1;
+  --neutral-300: #b0b0b0;
+  --neutral-400: #888;
+  --neutral-500: #6d6d6d;
+  --neutral-600: #5d5d5d;
+  --neutral-700: #454545;
+  --neutral-800: #363636;
+  --neutral-900: #262626;
+  --primary-100: #ebfffe;
+  --primary-700: #005e5b;
+  --primary-800: #438c8a;
+  --primary-900: #004947;
+  --secondary-100: #fef1f6;
+  --secondary-700: #6c0733;
+  --secondary-800: #8c1146;
+  --secondary-900: #5c0a2e;
+  --tertiary-100: #fffde0;
+  --tertiary-700: #fff46d;
+  --tertiary-800: #f4e965;
+  --tertiary-900: #e7dc49;
+  --error-700: #e02d3c;
+  --light-green: #01a49f;
+  --brown-100: #f4eee0;
+  --mobile-margin: 20px;
+
+  /* --- Projede kullanılan kısa adlar (yukarıdaki palete bağlı) --- */
+  --color-primary: var(--primary-700);
+  --color-primary-dark: var(--primary-900);
+  --color-primary-light: var(--primary-100);
+  --color-burgundy: var(--secondary-700);
+  --color-burgundy-dark: var(--secondary-900);
+  --color-gold: #d6a81c; /* "Popüler Ürün" rozeti (ekran görüntüsü) */
+  --color-yellow: var(--tertiary-700);
+  --color-yellow-logo: #f2c230;
+  --color-red: var(--secondary-700);
+
+  --color-text: var(--black);
+  --color-text-soft: var(--neutral-800);
+  --color-muted: var(--neutral-400);
+  --color-border: var(--neutral-100);
+  --color-border-strong: var(--neutral-200);
+  --color-bg: var(--white);
+  --color-bg-soft: var(--neutral-50);
+  --color-page: var(--white);
+  --color-overlay: #00000080;
+
+  /* Tipografi: gerçek sitedeki gothamFont ağırlık eşlemesi (bkz. fonts.css) */
+  --font-base: 'Montserrat', system-ui, Arial, sans-serif;
+  --font-display: 'Oswald', 'Montserrat', Arial, sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.25rem;
+  --fs-2xl: 1.5rem;
+  --fs-3xl: 2.25rem;
+  --fs-4xl: 3.25rem;
+
+  /* Boşluklar */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Şekil */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 15px;
+  --radius-xl: 20px;
+  --radius-pill: 100px;
+
+  --shadow-sm: 0 2px 4px #0000000d;
+  --shadow-md: 0 2px 10px #0000001a;
+  --shadow-lg: -2px 0 5px #00000080;
+
+  --container: 1320px;
+  --transition: 0.2s ease;
+  --z-header: 50;
+  --z-drawer: 100;
+  --z-toast: 200;
+}
