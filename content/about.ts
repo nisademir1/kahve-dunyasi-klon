@@ -1,6 +1,6 @@
 /*
  * Hikayemiz sayfasının içeriği. Metinler bu proje için özgün olarak yazılmıştır; kurgusal bir
- * kahve ve çikolata markasını anlatır. Görseller public/img/about altındaki yer tutuculardır.
+ * kahve ve çikolata markasını anlatır. Görseller hedef sitenin sunucusundan yüklenir; proje kartları yer tutucudur.
  */
 export interface AboutItem {
   title: string
@@ -8,13 +8,15 @@ export interface AboutItem {
 }
 
 const IMG = '/img/about'
+// Hocanın açıklaması (21.12.2026) üzerine hedef sitenin Hakkımızda görselleri kullanılır
+const SITE_IMG = 'https://kd-prod.sm.mncdn.com/static-page-config/assets'
 
 export const about = {
   hero: {
     title: 'Hepimizin Ortak Noktası',
     desc: 'Bir fincan kahvenin insanları bir araya getirdiğine inanıyoruz. Her gün daha fazla misafirimizle aynı masada buluşmak için çalışıyoruz.',
-    img: `${IMG}/hero.svg`,
-    bg: `${IMG}/hero-bg.svg`
+    img: `${SITE_IMG}/about-us-top-new.png`,
+    bg: `${SITE_IMG}/about-us-bg.png`
   },
   who: {
     title: 'Biz Kimiz',
@@ -27,7 +29,7 @@ export const about = {
       ['Çikolata Atölyesi:', 'Tablet, pralin ve kaplamalı ürünlerimizi kendi ustalarımızla hazırlıyoruz.'],
       ['Mağazacılık:', 'Mağazalarımızda misafirlerimizi taze demlenmiş kahve ve günlük tatlılarla ağırlıyoruz.']
     ] as Array<[string, string]>,
-    img: `${IMG}/who.svg`
+    img: `${SITE_IMG}/biz-kimiz-genis.png`
   },
   stores: {
     title: 'Mağazalarımız',
@@ -36,7 +38,7 @@ export const about = {
       'İlk mağazamızı açtığımız günden bu yana, her yeni mağazayı bulunduğu semtin bir buluşma noktası olarak tasarlıyoruz.',
       'Mağazalarımızın tamamını kendimiz işletiyor, hizmet standardımızı her şubede aynı tutmaya özen gösteriyoruz.'
     ],
-    img: `${IMG}/stores.svg`
+    img: `${SITE_IMG}/magaza-anlayisi.jpg`
   },
   global: {
     title: 'Büyüme Hikayemiz',
@@ -44,7 +46,7 @@ export const about = {
       'Yerel bir kahve dükkânı olarak başladığımız yolculukta, ürünlerimizi online mağazamız sayesinde Türkiye’nin her yerine ulaştırıyoruz.',
       'Hedefimiz, kahve kültürümüzü yeni şehirlere ve yeni nesillere taşımak.'
     ],
-    img: `${IMG}/global.svg`
+    img: `${SITE_IMG}/global-basari.jpg`
   },
   quality: {
     title: 'Tazeliğe ve Özene Bağlılık',
@@ -55,8 +57,8 @@ export const about = {
     img: `${IMG}/quality.svg`
   },
   mv: [
-    { icon: `${IMG}/mission.svg`, title: 'MİSYON', text: 'Taze kahve ve özenle hazırlanmış çikolatayı ulaşılabilir fiyatlarla sunmak, her ziyareti keyifli bir molaya dönüştürmek.' },
-    { icon: `${IMG}/vision.svg`, title: 'VİZYON', text: 'Kahve kültürünü yaşatan, yenilikçi ürünleriyle akla ilk gelen yerel kahve ve çikolata markası olmak.' }
+    { icon: `${SITE_IMG}/about-us-coffee-cup-drawing.svg`, title: 'MİSYON', text: 'Taze kahve ve özenle hazırlanmış çikolatayı ulaşılabilir fiyatlarla sunmak, her ziyareti keyifli bir molaya dönüştürmek.' },
+    { icon: `${SITE_IMG}/about-us-coffee-sack-drawing.svg`, title: 'VİZYON', text: 'Kahve kültürünü yaşatan, yenilikçi ürünleriyle akla ilk gelen yerel kahve ve çikolata markası olmak.' }
   ],
   social: {
     title: 'SOSYAL SORUMLULUK',
@@ -80,7 +82,7 @@ export const about = {
       'Mağazalarımızın duvarlarını genç sanatçıların eserlerine açıyoruz. Her mevsim farklı bir sanatçının çalışmaları misafirlerimizle buluşuyor.',
       'Bu sayede sanat, günlük hayatın içinde ve herkesin ulaşabileceği bir yerde yer alıyor.'
     ],
-    img: `${IMG}/art.svg`
+    img: `${SITE_IMG}/yankose.png`
   },
   values: {
     title: 'İNANDIĞIMIZ DEĞERLER',

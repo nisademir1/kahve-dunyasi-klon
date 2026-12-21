@@ -33,7 +33,7 @@
 - **Elle yapılan düzeltmeler:** `titleTemplate` ilk olarak `nuxt.config.ts` içine fonksiyon olarak yazılmıştı; fonksiyon config içinde serileştirilemediği için `app.vue` içindeki `useHead`'e taşındı. İlk `npm run dev` çalıştırmasında çıkan Nuxt telemetri sorusuna "No" cevabı verildi.
 
 ### 5. Örnek veri üreticisi
-- **Çıktı:** `server-api/scripts/generate-data.ts` — 120 kurgusal ürün, 24 kategori (5 ana + 19 alt), 8 kurgusal marka, kampanya, mağaza, SSS; ürün görselleri SVG yer tutucu olarak çiziliyor.
+- **Çıktı:** `server-api/scripts/generate-data.ts` — 120 kurgusal ürün, 24 kategori (5 ana + 19 alt), 8 kurgusal marka (15. kayıtta gerçek katalogla değiştirildi), kampanya, mağaza, SSS; ürün görselleri SVG yer tutucu olarak çiziliyor.
 - **Değerlendirme:** Hedef sitenin verisi kullanılmadığı için etik kurala uygun. Tohumlu rastgele sayı üreteciyle her çalıştırmada aynı veri üretiliyor.
 
 ### 6. Express API
@@ -82,6 +82,14 @@
 - **Tarih:** 20 Aralık 2026
 - **Yapılan:** Proje 58 anlamlı parçaya bölünerek commit edildi (iskelet, tipler, API, store'lar, bileşen katmanları, sayfalar, dokümanlar) ve GitHub'a yüklendi. `.env` dosyasının repoya gitmediği kontrol edildi.
 - **Karşılaşılan sorun:** GitHub'da depo oluşturulmadan `git push` yapıldığı için "Repository not found" hatası alındı; depo açıldıktan sonra yükleme başarılı oldu.
+
+### 15. Öğretim üyesinin açıklamasına göre güncelleme
+- **Tarih:** 21 Aralık 2026
+- **Durum:** Hoca ders grubunda gereksinimdeki "siteden resim almayın" ifadesini kastetmediğini, sitedeki görsellerin veya benzerlerinin kullanılması gerektiğini yazdı. Ayrıca videoda arayüzle birlikte kodun da gösterilmesini (store'lar, molecule bileşenleri ve kullanıldıkları sayfa/template'ler) istedi.
+- **İstem (özet):** "Hoca şimdi de bunları diyor, projeyi bunlara göre tekrar düzenle."
+- **Çıktı:** Logo, ürün fotoğrafları, kategori kart ve banner görselleri, ana sayfa slider ve "Haberler Ve Fırsatlar" görselleri, blog kapakları, atölye ve Hakkımızda görselleri hedef sitedekilerle değiştirildi. Ürün listesi görsellerle eşleşmesi için ilk Vue sürümünde derlenen 149 ürünlük katalogla yenilendi (`server-api/scripts/real-catalog.json`); markalar sitedeki ürün serileri oldu (Frutibon, Gofrik, Lavi…). Kullanılmayan 4 bileşen (BaseTag, LinkGroup, ProductPrice, SectionHeader) silindi. Videoda kodu göstermek için `docs/KOD-HARITASI.md` hazırlandı: her store, composable, middleware, layout ve bileşenin kullanıldığı yerler kaynak koddan otomatik çıkarıldı.
+- **Kontrol:** TypeScript kontrolü, build ve uçtan uca akış testi tekrar çalıştırıldı. Görseller hedef sitenin sunucusundan yüklendiği için kendi bilgisayarımda tarayıcıda kontrol ettim.
+- **Değerlendirme:** Yapay zeka kullanılmayan bileşenleri kod haritasını çıkarırken fark etti; bunlar savunmada "bu bileşen nerede kullanılıyor?" sorusuna cevapsız kalacağı için silindi.
 
 ---
 

@@ -13,7 +13,7 @@ defineProps<{ name: string; image: string; to: string }>()
 
 <style scoped>
 .cat-card { position: relative; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; width: 100%; aspect-ratio: 3 / 2; padding: 20px; border: 1px solid var(--neutral-50); border-radius: 15px; color: var(--black); overflow: hidden; background: linear-gradient(135deg, #f7f5f2 0%, #e9e4dd 100%); }
-.cat-card__img { position: absolute; right: 2%; bottom: 0; width: 70%; height: 92%; object-fit: contain; object-position: right bottom; transition: transform 0.4s; }
+.cat-card__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
 .cat-card:hover .cat-card__img { transform: scale(1.04); }
 .cat-card__title, .cat-card__btn { position: relative; z-index: 1; }
 .cat-card__title { font-size: 16px; font-weight: 700; line-height: 140%; }

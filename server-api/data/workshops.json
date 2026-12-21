@@ -4,7 +4,7 @@
     "title": "Yetişkinler İçin Çikolata Atölyesi",
     "place": "Kadıköy Atölye",
     "district": "İstanbul",
-    "image": "/img/workshops/atolye-1.svg",
+    "image": "https://1cc70113f19cb055.mncdn.com/kahvedunyasi-prod/workshop/atolye1.jpg",
     "duration": "2 saat",
     "dates": [
       "Cumartesi 14:00",
@@ -18,7 +18,7 @@
     "title": "Çocuklar İçin Çikolata Atölyesi",
     "place": "Kadıköy Atölye",
     "district": "İstanbul",
-    "image": "/img/workshops/atolye-2.svg",
+    "image": "https://1cc70113f19cb055.mncdn.com/kahvedunyasi-prod/workshop/atolye2.jpg",
     "duration": "1,5 saat",
     "dates": [
       "Cumartesi 11:00"
@@ -31,7 +31,7 @@
     "title": "Evde Filtre Kahve Atölyesi",
     "place": "Çankaya Atölye",
     "district": "Ankara",
-    "image": "/img/workshops/atolye-3.svg",
+    "image": "https://1cc70113f19cb055.mncdn.com/kahvedunyasi-prod/workshop/atolye3.jpg",
     "duration": "2 saat",
     "dates": [
       "Pazar 13:00"
@@ -44,7 +44,7 @@
     "title": "Türk Kahvesi Pişirme Atölyesi",
     "place": "Konak Atölye",
     "district": "İzmir",
-    "image": "/img/workshops/atolye-4.svg",
+    "image": "https://1cc70113f19cb055.mncdn.com/kahvedunyasi-prod/workshop/atolye4.jpg",
     "duration": "1,5 saat",
     "dates": [
       "Cumartesi 15:00"
@@ -57,7 +57,7 @@
     "title": "Pasta ve Kurabiye Atölyesi",
     "place": "Kadıköy Atölye",
     "district": "İstanbul",
-    "image": "/img/workshops/atolye-5.svg",
+    "image": "https://1cc70113f19cb055.mncdn.com/kahvedunyasi-prod/workshop/atolye1.jpg",
     "duration": "3 saat",
     "dates": [
       "Pazar 16:00"
@@ -70,7 +70,7 @@
     "title": "Latte Art Atölyesi",
     "place": "Merkez Atölye",
     "district": "Yalova",
-    "image": "/img/workshops/atolye-6.svg",
+    "image": "https://1cc70113f19cb055.mncdn.com/kahvedunyasi-prod/workshop/atolye2.jpg",
     "duration": "2 saat",
     "dates": [
       "Cumartesi 17:00"

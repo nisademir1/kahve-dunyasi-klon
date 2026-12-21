@@ -54,6 +54,8 @@ export interface Category {
   name: string
   description: string
   image: string
+  /** Kategori sayfasının üstündeki geniş görsel (yalnızca ana kategorilerde) */
+  bannerImage?: string
   parentSlug: string | null
   order: number
 }

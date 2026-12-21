@@ -1,66 +1,66 @@
 [
   {
     "id": 1,
-    "slug": "anadolu-kavurma",
-    "name": "Anadolu Kavurma",
-    "color": "#6f4e37",
-    "logoText": "AK",
-    "description": "Anadolu Kavurma, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+    "slug": "kahve-dunyasi",
+    "name": "Kahve Dünyası",
+    "color": "#6c0733",
+    "logoText": "KD",
+    "description": "Kahve Dünyası ürünleri. (Marka açıklaması proje için yazılmış örnek metindir.)"
   },
   {
     "id": 2,
-    "slug": "kakao-atolyesi",
-    "name": "Kakao Atölyesi",
-    "color": "#4a2c2a",
-    "logoText": "KA",
-    "description": "Kakao Atölyesi, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+    "slug": "frutibon",
+    "name": "Frutibon",
+    "color": "#c0392b",
+    "logoText": "F",
+    "description": "Frutibon ürünleri. (Marka açıklaması proje için yazılmış örnek metindir.)"
   },
   {
     "id": 3,
-    "slug": "fincan-kopuk",
-    "name": "Fincan & Köpük",
-    "color": "#005e5b",
-    "logoText": "F&K",
-    "description": "Fincan & Köpük, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+    "slug": "gofrik",
+    "name": "Gofrik",
+    "color": "#8b5a2b",
+    "logoText": "G",
+    "description": "Gofrik ürünleri. (Marka açıklaması proje için yazılmış örnek metindir.)"
   },
   {
     "id": 4,
-    "slug": "cekirdek-evi",
-    "name": "Çekirdek Evi",
-    "color": "#8b5a2b",
-    "logoText": "ÇE",
-    "description": "Çekirdek Evi, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+    "slug": "bonte",
+    "name": "Bonte",
+    "color": "#4a2c2a",
+    "logoText": "B",
+    "description": "Bonte ürünleri. (Marka açıklaması proje için yazılmış örnek metindir.)"
   },
   {
     "id": 5,
-    "slug": "bitter-dukkan",
-    "name": "Bitter Dükkan",
-    "color": "#262626",
-    "logoText": "BD",
-    "description": "Bitter Dükkan, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+    "slug": "lavi",
+    "name": "Lavi",
+    "color": "#005e5b",
+    "logoText": "L",
+    "description": "Lavi ürünleri. (Marka açıklaması proje için yazılmış örnek metindir.)"
   },
   {
     "id": 6,
-    "slug": "sutlu-ruya",
-    "name": "Sütlü Rüya",
-    "color": "#c0896b",
-    "logoText": "SR",
-    "description": "Sütlü Rüya, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+    "slug": "roche",
+    "name": "Roche",
+    "color": "#a67c00",
+    "logoText": "R",
+    "description": "Roche ürünleri. (Marka açıklaması proje için yazılmış örnek metindir.)"
   },
   {
     "id": 7,
-    "slug": "findik-bahcesi",
-    "name": "Fındık Bahçesi",
-    "color": "#a67c00",
-    "logoText": "FB",
-    "description": "Fındık Bahçesi, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+    "slug": "popcik",
+    "name": "Popçik",
+    "color": "#e67e22",
+    "logoText": "P",
+    "description": "Popçik ürünleri. (Marka açıklaması proje için yazılmış örnek metindir.)"
   },
   {
     "id": 8,
-    "slug": "demlik",
-    "name": "Demlik",
-    "color": "#6c0733",
+    "slug": "draje",
+    "name": "Draje",
+    "color": "#6f4e37",
     "logoText": "D",
-    "description": "Demlik, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır."
+    "description": "Draje ürünleri. (Marka açıklaması proje için yazılmış örnek metindir.)"
   }
 ]

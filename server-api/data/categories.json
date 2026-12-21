@@ -6,7 +6,8 @@
     "parentSlug": null,
     "order": 0,
     "description": "Hediye Gönder kategorisindeki tüm ürünleri keşfedin.",
-    "image": "/img/categories/hediye-gonder.svg"
+    "image": "https://kd-prod.sm.mncdn.com/category/image/1757573203_1737452374_hediyekategorisi-17.avif",
+    "bannerImage": "https://kd-prod.sm.mncdn.com/category/image/1767867589_KD_24_264_Hediye_Kutunu_Tasarla_AnasayfaAnaSlider,Web-1760x800.jpg"
   },
   {
     "id": 2,
@@ -19,24 +20,16 @@
   },
   {
     "id": 3,
-    "slug": "ozel-gun",
-    "name": "Özel Gün",
-    "parentSlug": "hediye-gonder",
-    "order": 1,
-    "description": "Özel Gün çeşitlerimiz.",
-    "image": "/img/categories/sub-ozel-gun.svg"
-  },
-  {
-    "id": 4,
     "slug": "kahve",
     "name": "Kahve",
     "parentSlug": null,
     "order": 1,
     "description": "Kahve kategorisindeki tüm ürünleri keşfedin.",
-    "image": "/img/categories/kahve.svg"
+    "image": "https://kd-prod.sm.mncdn.com/category/image/1735216668_webiçinkategoriikonları-08.png",
+    "bannerImage": "https://kd-prod.sm.mncdn.com/category/image/1734531024_deneme_kd_03_2228883.jpg"
   },
   {
-    "id": 5,
+    "id": 4,
     "slug": "turk-kahvesi",
     "name": "Türk Kahvesi",
     "parentSlug": "kahve",
@@ -45,7 +38,7 @@
     "image": "/img/categories/sub-turk-kahvesi.svg"
   },
   {
-    "id": 6,
+    "id": 5,
     "slug": "filtre-kahve",
     "name": "Filtre Kahve",
     "parentSlug": "kahve",
@@ -54,7 +47,7 @@
     "image": "/img/categories/sub-filtre-kahve.svg"
   },
   {
-    "id": 7,
+    "id": 6,
     "slug": "kapsul-kahve",
     "name": "Kapsül Kahve",
     "parentSlug": "kahve",
@@ -63,7 +56,7 @@
     "image": "/img/categories/sub-kapsul-kahve.svg"
   },
   {
-    "id": 8,
+    "id": 7,
     "slug": "espresso",
     "name": "Espresso",
     "parentSlug": "kahve",
@@ -72,7 +65,7 @@
     "image": "/img/categories/sub-espresso.svg"
   },
   {
-    "id": 9,
+    "id": 8,
     "slug": "salep-ve-sicak-cikolata",
     "name": "Salep ve Sıcak Çikolata",
     "parentSlug": "kahve",
@@ -81,7 +74,7 @@
     "image": "/img/categories/sub-salep-ve-sicak-cikolata.svg"
   },
   {
-    "id": 10,
+    "id": 9,
     "slug": "hazir-kahveler",
     "name": "Hazır Kahveler",
     "parentSlug": "kahve",
@@ -90,7 +83,7 @@
     "image": "/img/categories/sub-hazir-kahveler.svg"
   },
   {
-    "id": 11,
+    "id": 10,
     "slug": "suruplar",
     "name": "Şuruplar",
     "parentSlug": "kahve",
@@ -99,16 +92,17 @@
     "image": "/img/categories/sub-suruplar.svg"
   },
   {
-    "id": 12,
+    "id": 11,
     "slug": "cikolata",
     "name": "Çikolata",
     "parentSlug": null,
     "order": 2,
     "description": "Çikolata kategorisindeki tüm ürünleri keşfedin.",
-    "image": "/img/categories/cikolata.svg"
+    "image": "https://kd-prod.sm.mncdn.com/category/image/1735216629_webiçinkategoriikonları-06.png",
+    "bannerImage": "https://kd-prod.sm.mncdn.com/category/image/1734531222_rochedeneme.jpg"
   },
   {
-    "id": 13,
+    "id": 12,
     "slug": "atistirmalik-ve-cikolata",
     "name": "Atıştırmalık ve Çikolata",
     "parentSlug": "cikolata",
@@ -117,7 +111,7 @@
     "image": "/img/categories/sub-atistirmalik-ve-cikolata.svg"
   },
   {
-    "id": 14,
+    "id": 13,
     "slug": "kutu-cikolata",
     "name": "Kutu Çikolata",
     "parentSlug": "cikolata",
@@ -126,7 +120,7 @@
     "image": "/img/categories/sub-kutu-cikolata.svg"
   },
   {
-    "id": 15,
+    "id": 14,
     "slug": "cikolata-kaplilar",
     "name": "Çikolata Kaplılar",
     "parentSlug": "cikolata",
@@ -135,7 +129,7 @@
     "image": "/img/categories/sub-cikolata-kaplilar.svg"
   },
   {
-    "id": 16,
+    "id": 15,
     "slug": "fit-lezzetler",
     "name": "Fit Lezzetler",
     "parentSlug": "cikolata",
@@ -144,52 +138,54 @@
     "image": "/img/categories/sub-fit-lezzetler.svg"
   },
   {
-    "id": 17,
+    "id": 16,
     "slug": "aksesuar",
     "name": "Aksesuar",
     "parentSlug": null,
     "order": 3,
     "description": "Aksesuar kategorisindeki tüm ürünleri keşfedin.",
-    "image": "/img/categories/aksesuar.svg"
+    "image": "https://kd-prod.sm.mncdn.com/category/image/1735216615_webiçinkategoriikonları-07.png",
+    "bannerImage": "https://kd-prod.sm.mncdn.com/category/image/1735048669_aksesuar(1).jpg"
   },
   {
-    "id": 18,
-    "slug": "fincan-ve-kupa",
-    "name": "Fincan ve Kupa",
-    "parentSlug": "aksesuar",
-    "order": 0,
-    "description": "Fincan ve Kupa çeşitlerimiz.",
-    "image": "/img/categories/sub-fincan-ve-kupa.svg"
-  },
-  {
-    "id": 19,
+    "id": 17,
     "slug": "termos",
     "name": "Termos",
     "parentSlug": "aksesuar",
-    "order": 1,
+    "order": 0,
     "description": "Termos çeşitlerimiz.",
     "image": "/img/categories/sub-termos.svg"
   },
   {
-    "id": 20,
+    "id": 18,
     "slug": "demleme-ekipmani",
     "name": "Demleme Ekipmanı",
     "parentSlug": "aksesuar",
-    "order": 2,
+    "order": 1,
     "description": "Demleme Ekipmanı çeşitlerimiz.",
     "image": "/img/categories/sub-demleme-ekipmani.svg"
   },
   {
-    "id": 21,
+    "id": 19,
+    "slug": "canta-ve-aksesuar",
+    "name": "Çanta ve Aksesuar",
+    "parentSlug": "aksesuar",
+    "order": 2,
+    "description": "Çanta ve Aksesuar çeşitlerimiz.",
+    "image": "/img/categories/sub-canta-ve-aksesuar.svg"
+  },
+  {
+    "id": 20,
     "slug": "pastacilik",
     "name": "Pastacılık",
     "parentSlug": null,
     "order": 4,
     "description": "Pastacılık kategorisindeki tüm ürünleri keşfedin.",
-    "image": "/img/categories/pastacilik.svg"
+    "image": "https://kd-prod.sm.mncdn.com/category/image/1735217077_webiçinkategoriikonları-09.jpg",
+    "bannerImage": "https://kd-prod.sm.mncdn.com/category/image/1735048690_pastacılık.jpg"
   },
   {
-    "id": 22,
+    "id": 21,
     "slug": "kakao",
     "name": "Kakao",
     "parentSlug": "pastacilik",
@@ -198,7 +194,7 @@
     "image": "/img/categories/sub-kakao.svg"
   },
   {
-    "id": 23,
+    "id": 22,
     "slug": "kuvertur-cikolata",
     "name": "Kuvertür Çikolata",
     "parentSlug": "pastacilik",
@@ -207,7 +203,7 @@
     "image": "/img/categories/sub-kuvertur-cikolata.svg"
   },
   {
-    "id": 24,
+    "id": 23,
     "slug": "pul-cikolata",
     "name": "Pul Çikolata",
     "parentSlug": "pastacilik",

@@ -1,0 +1,1417 @@
+[
+ {
+  "oldId": 1,
+  "name": "Orta Kavrulmuş Türk Kahvesi 250g",
+  "price": 300,
+  "image": "7103fd2.jpg",
+  "mobileImage": "baa2e13.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 2,
+  "name": "12'li Orta Kavrulmuş Türk Kahvesi 100g",
+  "price": 1200,
+  "image": "b28903a.jpg",
+  "mobileImage": "c0d9243.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 3,
+  "name": "Çok Kavrulmuş Türk Kahvesi 100g",
+  "price": 100,
+  "image": "98c92e6.jpg",
+  "mobileImage": "8a6d5f3.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 4,
+  "name": "Çok Kavrulmuş Türk Kahvesi 250g",
+  "price": 300,
+  "image": "be74137.jpg",
+  "mobileImage": "fbba9e6.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 5,
+  "name": "Orta Kavrulmuş Türk Kahvesi Çekirdek 1 Kg.",
+  "price": 1000,
+  "image": "efb54c0.jpg",
+  "mobileImage": "8a002d6.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 6,
+  "name": "12'li Çok Kavrulmuş Türk Kahvesi 100g",
+  "price": 1200,
+  "image": "784a264.jpg",
+  "mobileImage": "802d4d0.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 7,
+  "name": "4'lü Orta Kavrulmuş Türk Kahvesi 100g",
+  "price": 400,
+  "image": "83a28b0.jpg",
+  "mobileImage": "a284f19.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 8,
+  "name": "Çok Kavrulmuş Türk Kahvesi Çekirdek 1 Kg.",
+  "price": 1000,
+  "image": "44677d2.jpg",
+  "mobileImage": "ce63f13.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 10,
+  "name": "Orta Kavrulmuş Türk Kahvesi 100g",
+  "price": 100,
+  "image": "f13f207.jpg",
+  "mobileImage": "5b32032.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 11,
+  "name": "Kapsül Kahve Ecopresso",
+  "price": 300,
+  "image": "8378e2f.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "KAPSÜL KAHVE"
+ },
+ {
+  "oldId": 12,
+  "name": "Selection Kapsül Kahve 10''lu Kutu",
+  "price": 300,
+  "image": "0df77db.jpg",
+  "mobileImage": "1a0a8b4.jpg",
+  "badges": [],
+  "realCategory": "KAPSÜL KAHVE"
+ },
+ {
+  "oldId": 13,
+  "name": "Kolombiya Kapsül Kahve 10''lu Kutu",
+  "price": 300,
+  "image": "03acfc3.jpg",
+  "mobileImage": "fa7e76b.jpg",
+  "badges": [],
+  "realCategory": "KAPSÜL KAHVE"
+ },
+ {
+  "oldId": 14,
+  "name": "Kolombiya Filtre Kahve Kilitli 250g",
+  "price": 365,
+  "image": "917fecd.jpg",
+  "mobileImage": "eca274c.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 15,
+  "name": "Antigua Yöresel Filtre Kahve 200g-Çekirdek",
+  "price": 290,
+  "image": "c2094de.jpg",
+  "mobileImage": "4e947b6.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 16,
+  "name": "Espresso Çekirdek 1 Kg.",
+  "price": 1400,
+  "image": "a14d8ed.jpg",
+  "mobileImage": "2fa0475.jpg",
+  "badges": [],
+  "realCategory": "ESPRESSO"
+ },
+ {
+  "oldId": 17,
+  "name": "Espresso Kilitli 250g",
+  "price": 395,
+  "image": "6f3171c.jpg",
+  "mobileImage": "e0b0e5b.jpg",
+  "badges": [],
+  "realCategory": "ESPRESSO"
+ },
+ {
+  "oldId": 20,
+  "name": "40'lı 3'ü 1 Arada Damla Sakızı Aromalı Hazır Kahve",
+  "price": 400,
+  "image": "391dc16.jpg",
+  "mobileImage": "2921da4.jpg",
+  "badges": [
+   {
+    "text": "Online Özel",
+    "color": "#6c0c33"
+   }
+  ],
+  "realCategory": "HAZIR KAHVELER"
+ },
+ {
+  "oldId": 23,
+  "name": "Draje Mix Kahveli 120 gr",
+  "price": 195,
+  "image": "befc16c.jpg",
+  "mobileImage": "0f958cd.jpg",
+  "badges": [],
+  "realCategory": "FRUTİBON"
+ },
+ {
+  "oldId": 24,
+  "name": "24'lü Sütlü Gofrik",
+  "price": 1040,
+  "image": "76a3a7c.jpg",
+  "mobileImage": "11de013.jpg",
+  "badges": [],
+  "realCategory": "GOFRİK"
+ },
+ {
+  "oldId": 25,
+  "name": "6'lı Bitter Kaşık Çikolata 48g",
+  "price": 80,
+  "image": "2625a63.jpg",
+  "mobileImage": "189af7b.jpg",
+  "badges": [],
+  "realCategory": "KAŞIK ÇİKOLATA"
+ },
+ {
+  "oldId": 26,
+  "name": "Bonte Bitter Çikolatalı 400g Kova",
+  "price": 450,
+  "image": "6755f98.jpg",
+  "mobileImage": "46ea41b.jpg",
+  "badges": [],
+  "realCategory": "BONTE"
+ },
+ {
+  "oldId": 27,
+  "name": "Bonte Sütlü Çikolatalı Portakal Parçacıklı 400g Kova",
+  "price": 450,
+  "image": "a688f53.jpg",
+  "mobileImage": "d5d82e5.jpg",
+  "badges": [],
+  "realCategory": "BONTE"
+ },
+ {
+  "oldId": 28,
+  "name": "Bonte Sütlü Çikolatalı 200g",
+  "price": 240,
+  "image": "6909333.jpg",
+  "mobileImage": "9e06425.jpg",
+  "badges": [],
+  "realCategory": "BONTE"
+ },
+ {
+  "oldId": 29,
+  "name": "Bonte Sütlü Çikolatalı Portakal Parçacıklı 200g",
+  "price": 240,
+  "image": "e08ad44.jpg",
+  "mobileImage": "8936a52.jpg",
+  "badges": [],
+  "realCategory": "BONTE"
+ },
+ {
+  "oldId": 30,
+  "name": "Lavi Bitter Dolgulu Çikolata 300g",
+  "price": 330,
+  "image": "9492be3.jpg",
+  "mobileImage": "6f44f4b.jpg",
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 31,
+  "name": "Lavi Karışık Dolgulu Çikolata Kutulu 1 kg",
+  "price": 1100,
+  "image": "a1c826b.jpg",
+  "mobileImage": "14fe1dc.jpg",
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 32,
+  "name": "Lavi Fıstıklı, Sütlü Dolgulu Çikolata 300g",
+  "price": 330,
+  "image": "5bf9a25.jpg",
+  "mobileImage": "91537c3.jpg",
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 33,
+  "name": "Yer Fıstığı Ezmesi 330 gr",
+  "price": 315,
+  "image": "fc7f53a.jpg",
+  "mobileImage": "bc0399b.jpg",
+  "badges": [],
+  "realCategory": "FİT LEZZETLER"
+ },
+ {
+  "oldId": 35,
+  "name": "24'lü Bitter Gofrik",
+  "price": 1040,
+  "image": "87e2ba5.jpg",
+  "mobileImage": "52b23f1.jpg",
+  "badges": [],
+  "realCategory": "GOFRİK"
+ },
+ {
+  "oldId": 37,
+  "name": "Bitter Kuvertür Çikolata 2500g",
+  "price": 2762.5,
+  "image": "d5ad365.jpg",
+  "mobileImage": "9e7a329.jpg",
+  "badges": [],
+  "realCategory": "KUVERTÜR ÇİKOLATA"
+ },
+ {
+  "oldId": 38,
+  "name": "Beyaz (Fildişi) Kuvertür Çikolata 2500g",
+  "price": 2762.5,
+  "image": "24e6fcd.jpg",
+  "mobileImage": "69ba5b5.jpg",
+  "badges": [],
+  "realCategory": "KUVERTÜR ÇİKOLATA"
+ },
+ {
+  "oldId": 39,
+  "name": "Bitter Para Çikolata 500g",
+  "price": 690,
+  "image": "dda5dba.jpg",
+  "mobileImage": "4b575ff.jpg",
+  "badges": [],
+  "realCategory": "PUL ÇİKOLATA"
+ },
+ {
+  "oldId": 41,
+  "name": "Kahve Dünyası Algötür Metal Termos 460 ml",
+  "price": 1300,
+  "image": "63b1f37.jpg",
+  "mobileImage": "6135af6.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 42,
+  "name": "Bu Dünya Hepimizin Termos 1 lt",
+  "price": 1740,
+  "image": "0f31501.jpg",
+  "mobileImage": "06820ff.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 43,
+  "name": "Reform Alışveriş Çantası",
+  "price": 870,
+  "image": "b691e83.jpg",
+  "mobileImage": "739d165.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 44,
+  "name": "Reform Laptop Çantası",
+  "price": 850,
+  "image": "5c8e97d.jpg",
+  "mobileImage": "8adc373.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 45,
+  "name": "French Press Siyah Kulplu",
+  "price": 550,
+  "image": "3d40794.jpg",
+  "mobileImage": "45f070e.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 53,
+  "name": "Yılbaşı Büyük Dolu Kutu",
+  "price": 5250,
+  "image": "dd79fe6.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "HEDİYE GÖNDER"
+ },
+ {
+  "oldId": 54,
+  "name": "Yılbaşı Küçük Dolu Kutu",
+  "price": 2600,
+  "image": "13e2629.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "HEDİYE GÖNDER"
+ },
+ {
+  "oldId": 55,
+  "name": "Lavi Yılbaşı Kutulu 500 gr",
+  "price": 600,
+  "image": "288f996.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 56,
+  "name": "Lavi Çanta Yılbaşı 1 kg",
+  "price": 1100,
+  "image": "219855f.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 57,
+  "name": "Lavi Yılbaşı 6 Çeşit 400 gr",
+  "price": 500,
+  "image": "edf1d99.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 59,
+  "name": "Çokoliko 400 gr",
+  "price": 290,
+  "image": "4da7040.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "SALEP VE SICAK ÇİKOLATA"
+ },
+ {
+  "oldId": 62,
+  "name": "Lavi Karışık Dolgulu Çikolata Silindir Kutu 400g",
+  "price": 500,
+  "image": "03b414a.jpg",
+  "mobileImage": "fb66259.jpg",
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 64,
+  "name": "Orijin Çikolata Ekvador 100g",
+  "price": 200,
+  "image": "26beacc.jpg",
+  "mobileImage": "59c030a.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 65,
+  "name": "Orijin Çikolata Madagaskar 100g",
+  "price": 200,
+  "image": "b52e7f7.jpg",
+  "mobileImage": "8800fc8.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 66,
+  "name": "Orijin Çikolata Tanzanya 100g",
+  "price": 200,
+  "image": "1a66cd1.jpg",
+  "mobileImage": "2855fc9.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 67,
+  "name": "Taze Çekilmiş Türk Kahvesi Çok Kavrulmuş 100g",
+  "price": 100,
+  "image": "5f5b7f7.jpg",
+  "mobileImage": "4af6748.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 68,
+  "name": "Taze Çekilmiş Türk Kahvesi Orta Kavrulmuş 200g",
+  "price": 200,
+  "image": "a6fe6dc.jpg",
+  "mobileImage": "02ef364.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 69,
+  "name": "Taze Çekilmiş Türk Kahvesi Çok Kavrulmuş 200g",
+  "price": 200,
+  "image": "f04fbd8.jpg",
+  "mobileImage": "6b4c1e5.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ },
+ {
+  "oldId": 70,
+  "name": "Orijin Çikolata Kolombiya 100g",
+  "price": 200,
+  "image": "f25773a.jpg",
+  "mobileImage": "6c05bce.jpg",
+  "badges": [],
+  "realCategory": "ATIŞTIRMALIK VE ÇİKOLATA"
+ },
+ {
+  "oldId": 72,
+  "name": "5'li Sütlü Gofrik",
+  "price": 247.5,
+  "image": "d8c2a2b.jpg",
+  "mobileImage": "06584ae.jpg",
+  "badges": [],
+  "realCategory": "GOFRİK"
+ },
+ {
+  "oldId": 73,
+  "name": "5'li Bitter Gofrik",
+  "price": 247.5,
+  "image": "4e33a14.jpg",
+  "mobileImage": "be9cbf0.jpg",
+  "badges": [],
+  "realCategory": "GOFRİK"
+ },
+ {
+  "oldId": 74,
+  "name": "Roche Fıstıklı Bitter Çikolata 250g",
+  "price": 625,
+  "image": "c891e50.jpg",
+  "mobileImage": "fecd44c.jpg",
+  "badges": [],
+  "realCategory": "ROCHE"
+ },
+ {
+  "oldId": 75,
+  "name": "Roche Fıstıklı Sütlü Çikolata 250g",
+  "price": 625,
+  "image": "6e79aea.jpg",
+  "mobileImage": "ae7b445.jpg",
+  "badges": [],
+  "realCategory": "ROCHE"
+ },
+ {
+  "oldId": 76,
+  "name": "Popçik Patırdak Çikolata 40g",
+  "price": 75,
+  "image": "42a4d6e.jpg",
+  "mobileImage": "b8ed0b4.jpg",
+  "badges": [],
+  "realCategory": "POPÇİK"
+ },
+ {
+  "oldId": 77,
+  "name": "Popçik Patırdak Çikolata 250g Kova",
+  "price": 340,
+  "image": "8701be0.jpg",
+  "mobileImage": "3abc2a0.jpg",
+  "badges": [],
+  "realCategory": "POPÇİK"
+ },
+ {
+  "oldId": 78,
+  "name": "Draje Sütlü Fındıklı 120 gr",
+  "price": 210,
+  "image": "c483cbf.jpg",
+  "mobileImage": "2d4faae.jpg",
+  "badges": [],
+  "realCategory": "DRAJE"
+ },
+ {
+  "oldId": 79,
+  "name": "Draje Badem Sütlü 120 gr",
+  "price": 205,
+  "image": "91d7a28.jpg",
+  "mobileImage": "2a1ed04.jpg",
+  "badges": [],
+  "realCategory": "DRAJE"
+ },
+ {
+  "oldId": 80,
+  "name": "Antep Fıstıklı Draje, Sütlü Çikolatalı 120g",
+  "price": 235,
+  "image": "f4b04cb.jpg",
+  "mobileImage": "10fff45.jpg",
+  "badges": [],
+  "realCategory": "DRAJE"
+ },
+ {
+  "oldId": 81,
+  "name": "Bonte Bitter Çikolatalı 200g",
+  "price": 240,
+  "image": "797b69a.jpg",
+  "mobileImage": "6992243.jpg",
+  "badges": [],
+  "realCategory": "BONTE"
+ },
+ {
+  "oldId": 82,
+  "name": "Filtre Kahve Kilitli 250 gr",
+  "price": 325,
+  "image": "befb24d.jpg",
+  "mobileImage": "e40b2ee.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 83,
+  "name": "Kenya Yöresel Filtre Kahve 200g-French Press",
+  "price": 290,
+  "image": "9e7c22b.jpg",
+  "mobileImage": "1af9492.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 84,
+  "name": "Fındık Aromalı Filtre Kahve Çekirdek 1 Kg.",
+  "price": 1380,
+  "image": "95de9f9.jpg",
+  "mobileImage": "f6963e6.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 85,
+  "name": "Etiyopya Yöresel Filtre Kahve 200g-Çekirdek",
+  "price": 325,
+  "image": "d970cbf.jpg",
+  "mobileImage": "b779c32.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 86,
+  "name": "40'lı 3'ü 1 Arada Fındık Aromalı Hazır Kahve",
+  "price": 400,
+  "image": "d08b680.jpg",
+  "mobileImage": "3636642.jpg",
+  "badges": [
+   {
+    "text": "Online Özel",
+    "color": "#6c0c33"
+   }
+  ],
+  "realCategory": "HAZIR KAHVELER"
+ },
+ {
+  "oldId": 87,
+  "name": "Karamel Aromalı Filtre Kahve Çekirdek 1 Kg.",
+  "price": 1380,
+  "image": "6b8d197.jpg",
+  "mobileImage": "ab9f9a6.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 88,
+  "name": "40'lı 2'si 1 Arada Klasik Hazır Kahve",
+  "price": 400,
+  "image": "1995119.jpg",
+  "mobileImage": "11794ef.jpg",
+  "badges": [
+   {
+    "text": "Online Özel",
+    "color": "#6c0c33"
+   }
+  ],
+  "realCategory": "HAZIR KAHVELER"
+ },
+ {
+  "oldId": 89,
+  "name": "40'lı 3'ü 1 Arada Klasik Hazır Kahve",
+  "price": 400,
+  "image": "58d4e8f.jpg",
+  "mobileImage": "1d08975.jpg",
+  "badges": [
+   {
+    "text": "Online Özel",
+    "color": "#6c0c33"
+   }
+  ],
+  "realCategory": "HAZIR KAHVELER"
+ },
+ {
+  "oldId": 90,
+  "name": "Filtre Kahve Çekirdek 1 Kg.",
+  "price": 1200,
+  "image": "9c206e9.jpg",
+  "mobileImage": "d66d563.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 92,
+  "name": "Koruncuk İyilik Kutusu",
+  "price": 1000,
+  "image": "04699b2.jpg",
+  "mobileImage": "1fd86dc.jpg",
+  "badges": [],
+  "realCategory": "SOSYAL SORUMLULUK ÇİKOLATA KUTULARI"
+ },
+ {
+  "oldId": 93,
+  "name": "Darüşşafaka Cemiyeti Kupa Bardağı",
+  "price": 300,
+  "image": "e18e736.jpg",
+  "mobileImage": "225a00a.jpg",
+  "badges": [],
+  "realCategory": "SOSYAL SORUMLULUK ÇİKOLATA KUTULARI"
+ },
+ {
+  "oldId": 94,
+  "name": "Spesiyal Kutu Yılbaşı 5x5",
+  "price": 570,
+  "image": "6980b28.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "SPESİYAL ÇİKOLATA"
+ },
+ {
+  "oldId": 95,
+  "name": "Orijin Sütlü Çikolata Gana Fildişi Şeker İlavesiz 100g",
+  "price": 200,
+  "image": "8cb0b5b.jpg",
+  "mobileImage": "cac1982.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 96,
+  "name": "Sütlü Çikolata Kaplı Lokum 500g",
+  "price": 850,
+  "image": "4c223f7.jpg",
+  "mobileImage": "4464b88.jpg",
+  "badges": [],
+  "realCategory": "ÇİKOLATA KAPLI LOKUM"
+ },
+ {
+  "oldId": 97,
+  "name": "Fındık Kreması 380g",
+  "price": 395,
+  "image": "e794baa.jpg",
+  "mobileImage": "7561ce7.jpg",
+  "badges": [
+   {
+    "text": "Popüler Ürün",
+    "color": "#cca60a"
+   }
+  ],
+  "realCategory": "FİT LEZZETLER"
+ },
+ {
+  "oldId": 98,
+  "name": "Bitter Çikolata Kaplı Çubuk Portakal 250g",
+  "price": 550,
+  "image": "b037851.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "ÇİKOLATA KAPLI ÇUBUK PORTAKAL"
+ },
+ {
+  "oldId": 100,
+  "name": "8'li Bitter Gofrik",
+  "price": 396,
+  "image": "131ba63.jpg",
+  "mobileImage": "f91362b.jpg",
+  "badges": [
+   {
+    "text": "Popüler Ürün",
+    "color": "#cca60a"
+   }
+  ],
+  "realCategory": "GOFRİK"
+ },
+ {
+  "oldId": 101,
+  "name": "Lavi Sütlü, Fındık Dolgulu Çikolata 300g",
+  "price": 330,
+  "image": "9a13f69.jpg",
+  "mobileImage": "06f726e.jpg",
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 102,
+  "name": "Bonte Sütlü Çikolatalı 400g Kova",
+  "price": 450,
+  "image": "ac6ff31.jpg",
+  "mobileImage": "32f9e9e.jpg",
+  "badges": [],
+  "realCategory": "BONTE"
+ },
+ {
+  "oldId": 103,
+  "name": "Frutibon Bitter Çilek 100 gr",
+  "price": 220,
+  "image": "6754c1d.jpg",
+  "mobileImage": "31ce6c0.jpg",
+  "badges": [
+   {
+    "text": "Rainforest Alliance Sertifikalı",
+    "color": "#165258"
+   }
+  ],
+  "realCategory": "FRUTİBON"
+ },
+ {
+  "oldId": 104,
+  "name": "Reform Şapka",
+  "price": 450,
+  "image": "ce1c834.jpg",
+  "mobileImage": "61277a7.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 106,
+  "name": "KD Logolu Kraft Büyük Poşet",
+  "price": 5,
+  "image": "f765265.jpg",
+  "mobileImage": "9f9eab9.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 107,
+  "name": "KD Logolu Kraft Orta Poşet",
+  "price": 5,
+  "image": "428e4b9.jpg",
+  "mobileImage": "d983ed1.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 108,
+  "name": "80'li Filtre Kahve Kağıdı",
+  "price": 175,
+  "image": "f65caf3.jpg",
+  "mobileImage": "037f79d.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 109,
+  "name": "Yeşil Termos 450 ml",
+  "price": 1300,
+  "image": "37dc760.jpg",
+  "mobileImage": "10dd558.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 111,
+  "name": "KD Logolu Kraft Küçük Poşet",
+  "price": 5,
+  "image": "be658ac.jpg",
+  "mobileImage": "ec900a6.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 112,
+  "name": "Kahve Dünyası Bordo Termos 420 ml.",
+  "price": 1300,
+  "image": "17df137.jpg",
+  "mobileImage": "17b82ec.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 115,
+  "name": "Elektrikli Cezve",
+  "price": 1500,
+  "image": "9b09f1b.jpg",
+  "mobileImage": "1165789.jpg",
+  "badges": [],
+  "realCategory": "AKSESUAR"
+ },
+ {
+  "oldId": 120,
+  "name": "El Salvador Yöresel Filtre Kahve 200g-Çekirdek",
+  "price": 270,
+  "image": "4092aa0.jpg",
+  "mobileImage": "35f0723.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 121,
+  "name": "Kenya Kavrulmuş Çekirdek 1 Kg.",
+  "price": 1450,
+  "image": "6fc5777.jpg",
+  "mobileImage": "f5a218b.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 122,
+  "name": "Antigua Kavrulmuş Çekirdek 1 Kg.",
+  "price": 1450,
+  "image": "54b746f.jpg",
+  "mobileImage": "8082a96.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 123,
+  "name": "Etiyopya Kavrulmuş Çekirdek 1kg",
+  "price": 1450,
+  "image": "73ac5e8.jpg",
+  "mobileImage": "9cbcca2.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 124,
+  "name": "Özel Seri Sıcak Cappuccino 10'lu",
+  "price": 250,
+  "image": "22fa51d.jpg",
+  "mobileImage": "a530f17.jpg",
+  "badges": [],
+  "realCategory": "HAZIR KAHVELER"
+ },
+ {
+  "oldId": 125,
+  "name": "Kafeinsiz Kapsül Kahve 10''lu Kutu",
+  "price": 300,
+  "image": "0179929.jpg",
+  "mobileImage": "6f2bdd9.jpg",
+  "badges": [],
+  "realCategory": "KAPSÜL KAHVE"
+ },
+ {
+  "oldId": 126,
+  "name": "Espresso Kapsül Kahve 10''lu Kutu",
+  "price": 300,
+  "image": "f4b0008.jpg",
+  "mobileImage": "fd51166.jpg",
+  "badges": [],
+  "realCategory": "KAPSÜL KAHVE"
+ },
+ {
+  "oldId": 127,
+  "name": "Fındık Aromalı Kapsül Kahve 10''lu Kutu",
+  "price": 300,
+  "image": "590b88c.jpg",
+  "mobileImage": "43b00bf.jpg",
+  "badges": [],
+  "realCategory": "KAPSÜL KAHVE"
+ },
+ {
+  "oldId": 128,
+  "name": "3''ü 1 Arada Klasik Hazır Kahve 8'li Paket",
+  "price": 120,
+  "image": "8185ee6.jpg",
+  "mobileImage": "6711411.jpg",
+  "badges": [
+   {
+    "text": "Online Özel",
+    "color": "#6c0c33"
+   }
+  ],
+  "realCategory": "HAZIR KAHVELER"
+ },
+ {
+  "oldId": 129,
+  "name": "Karamel Aromalı Kapsül Kahve 10''lu Kutu",
+  "price": 300,
+  "image": "e754929.jpg",
+  "mobileImage": "0c72577.jpg",
+  "badges": [],
+  "realCategory": "KAPSÜL KAHVE"
+ },
+ {
+  "oldId": 130,
+  "name": "2'si 1 Arada Klasik Hazır Kahve 8'li Paket",
+  "price": 120,
+  "image": "8f1d990.jpg",
+  "mobileImage": "7e610d3.jpg",
+  "badges": [
+   {
+    "text": "Online Özel",
+    "color": "#6c0c33"
+   }
+  ],
+  "realCategory": "HAZIR KAHVELER"
+ },
+ {
+  "oldId": 131,
+  "name": "Kenya Yöresel Filtre Kahve 200g-Çekirdek",
+  "price": 290,
+  "image": "435e1a3.jpg",
+  "mobileImage": "3082b9e.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 132,
+  "name": "Etiyopya Kapsül Kahve 10''lu Kutu",
+  "price": 300,
+  "image": "318d8f1.jpg",
+  "mobileImage": "0cd5119.jpg",
+  "badges": [],
+  "realCategory": "KAPSÜL KAHVE"
+ },
+ {
+  "oldId": 133,
+  "name": "Ristretto Kapsül Kahve 10''lu Kutu",
+  "price": 300,
+  "image": "24a24da.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "KAPSÜL KAHVE"
+ },
+ {
+  "oldId": 134,
+  "name": "Jamaica Blue Mountain 200 gr",
+  "price": 3200,
+  "image": "5f0941f.jpg",
+  "mobileImage": "ad1c8e5.jpg",
+  "badges": [
+   {
+    "text": "Her Çarşamba Taze Kavrulur!",
+    "color": "#6c0c33"
+   },
+   {
+    "text": "Online Özel",
+    "color": "#cca60a"
+   }
+  ],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 135,
+  "name": "Etiyopya Yöresel Filtre Kahve 200g-French Press",
+  "price": 325,
+  "image": "e3a0230.jpg",
+  "mobileImage": "c0e79e5.jpg",
+  "badges": [],
+  "realCategory": "FİLTRE KAHVE"
+ },
+ {
+  "oldId": 136,
+  "name": "Sütlü Çikolatalı Fındıklı Tablet Çikolata 150g",
+  "price": 250,
+  "image": "afb8a94.jpg",
+  "mobileImage": "5413cea.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 137,
+  "name": "%70 Bitter Çikolatalı Tablet Çikolata 150g",
+  "price": 250,
+  "image": "268b608.jpg",
+  "mobileImage": "b55743b.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 138,
+  "name": "Lavi Karışık Dolgulu Çikolata 500g",
+  "price": 550,
+  "image": "2a61db5.jpg",
+  "mobileImage": "8906122.jpg",
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 139,
+  "name": "Madlen Sütlü-Bitter Çikolata Küçük Boy 358g",
+  "price": 750,
+  "image": "ab4d811.jpg",
+  "mobileImage": "f098479.jpg",
+  "badges": [],
+  "realCategory": "MADLEN ÇİKOLATA KUTULARI"
+ },
+ {
+  "oldId": 140,
+  "name": "Glütensiz Kakao Nibi 200g",
+  "price": 500,
+  "image": "df1a98f.jpg",
+  "mobileImage": "14b436f.jpg",
+  "badges": [],
+  "realCategory": "FİT LEZZETLER"
+ },
+ {
+  "oldId": 141,
+  "name": "8'li Sütlü Gofrik",
+  "price": 396,
+  "image": "ca73207.jpg",
+  "mobileImage": "8575662.jpg",
+  "badges": [
+   {
+    "text": "Popüler Ürün",
+    "color": "#cca60a"
+   }
+  ],
+  "realCategory": "GOFRİK"
+ },
+ {
+  "oldId": 142,
+  "name": "Lavi Sütlü Dolgulu Çikolata 300g",
+  "price": 330,
+  "image": "d687110.jpg",
+  "mobileImage": "1c26124.jpg",
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 143,
+  "name": "6'lı Sütlü Kaşık Çikolata 48g",
+  "price": 80,
+  "image": "b038757.jpg",
+  "mobileImage": "c04bec6.jpg",
+  "badges": [],
+  "realCategory": "KAŞIK ÇİKOLATA"
+ },
+ {
+  "oldId": 144,
+  "name": "Bitter Çikolatalı Fındıklı Üzümlü Portakallı Tablet Çikolata 150g",
+  "price": 250,
+  "image": "051f876.jpg",
+  "mobileImage": "a4779f5.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 145,
+  "name": "Beyaz Çikolatalı Portakallı Fındıklı Tablet Çikolata 150g",
+  "price": 247.5,
+  "image": "cd54085.jpg",
+  "mobileImage": "0d46f4d.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 146,
+  "name": "Sütlü Çikolatalı Portakallı Fındıklı Tablet Çikolata 150g",
+  "price": 250,
+  "image": "51e257e.jpg",
+  "mobileImage": "d93130b.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 147,
+  "name": "Bitter Çikolata Kaplı Lokum 500g",
+  "price": 850,
+  "image": "190dbbc.jpg",
+  "mobileImage": "99e75b0.jpg",
+  "badges": [],
+  "realCategory": "ÇİKOLATA KAPLI LOKUM"
+ },
+ {
+  "oldId": 148,
+  "name": "Badem Ezmesi Bitter 225 gr",
+  "price": 520,
+  "image": "71434fc.jpg",
+  "mobileImage": "b89e09a.jpg",
+  "badges": [],
+  "realCategory": "ÇİKOLATA KAPLI BADEM EZMESİ"
+ },
+ {
+  "oldId": 149,
+  "name": "Föyetinli Fındık Kreması 380g",
+  "price": 395,
+  "image": "ebe2341.jpg",
+  "mobileImage": "9eb17bf.jpg",
+  "badges": [],
+  "realCategory": "FİT LEZZETLER"
+ },
+ {
+  "oldId": 150,
+  "name": "Mini Gofrik Sütlü 12,5g * 10 adet",
+  "price": 184.5,
+  "image": "e2f17f6.jpg",
+  "mobileImage": "17a7f49.jpg",
+  "badges": [],
+  "realCategory": "GOFRİK"
+ },
+ {
+  "oldId": 151,
+  "name": "Bitter Çikolatalı Fındıklı Tablet Çikolata 150g",
+  "price": 250,
+  "image": "6ac2828.jpg",
+  "mobileImage": "e9c770c.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 152,
+  "name": "Madlen Sütlü-Bitter Çikolata Büyük Boy 572g",
+  "price": 1000,
+  "image": "bf68ee2.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "MADLEN ÇİKOLATA KUTULARI"
+ },
+ {
+  "oldId": 153,
+  "name": "Frutibon Bitter Yaban Mersini 100 gr",
+  "price": 195,
+  "image": "6bf22eb.jpg",
+  "mobileImage": "eebc54c.jpg",
+  "badges": [],
+  "realCategory": "FRUTİBON"
+ },
+ {
+  "oldId": 154,
+  "name": "Nello Bar 3lü (33g*3)",
+  "price": 119.25,
+  "image": "ffbab74.jpg",
+  "mobileImage": "b5c7078.jpg",
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 155,
+  "name": "Kaçuv İyilik Kutusu",
+  "price": 845,
+  "image": "55625de.jpg",
+  "mobileImage": "09af25e.jpg",
+  "badges": [],
+  "realCategory": "SOSYAL SORUMLULUK ÇİKOLATA KUTULARI"
+ },
+ {
+  "oldId": 156,
+  "name": "Darüşşafaka İyilik Kutusu",
+  "price": 1075,
+  "image": "b8dffbf.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "SOSYAL SORUMLULUK ÇİKOLATA KUTULARI"
+ },
+ {
+  "oldId": 157,
+  "name": "Açev İyilik Kutusu",
+  "price": 850,
+  "image": "5a44f8c.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "SOSYAL SORUMLULUK ÇİKOLATA KUTULARI"
+ },
+ {
+  "oldId": 158,
+  "name": "Türkiye Spastik Çocuklar Vakfı İyilik Kutusu",
+  "price": 900,
+  "image": "c982304.jpg",
+  "mobileImage": "ea34411.jpg",
+  "badges": [],
+  "realCategory": "SOSYAL SORUMLULUK ÇİKOLATA KUTULARI"
+ },
+ {
+  "oldId": 159,
+  "name": "Tegv İyilik Kutusu",
+  "price": 1000,
+  "image": "2eeaef1.jpg",
+  "mobileImage": "7ecda9d.jpg",
+  "badges": [],
+  "realCategory": "SOSYAL SORUMLULUK ÇİKOLATA KUTULARI"
+ },
+ {
+  "oldId": 160,
+  "name": "Lavi Karışık Dolgulu Çikolata 1kg",
+  "price": 1100,
+  "image": "8352c2e.jpg",
+  "mobileImage": "a5b651d.jpg",
+  "badges": [],
+  "realCategory": "LAVİ"
+ },
+ {
+  "oldId": 161,
+  "name": "Roche Fıstıklı, Sütlü-Bitter Çikolata 700g",
+  "price": 1750,
+  "image": "e1c9610.jpg",
+  "mobileImage": null,
+  "badges": [],
+  "realCategory": "ROCHE"
+ },
+ {
+  "oldId": 162,
+  "name": "Roche Fıstıklı, Sütlü Çikolata 450g",
+  "price": 1125,
+  "image": "840d60f.jpg",
+  "mobileImage": "182c3ad.jpg",
+  "badges": [],
+  "realCategory": "ROCHE"
+ },
+ {
+  "oldId": 163,
+  "name": "Roche Fıstıklı, Sütlü Çikolata 700g",
+  "price": 1750,
+  "image": "abd8468.jpg",
+  "mobileImage": "f0130c2.jpg",
+  "badges": [],
+  "realCategory": "ROCHE"
+ },
+ {
+  "oldId": 164,
+  "name": "Tambol Bol Sütlü 77 gr",
+  "price": 95,
+  "image": "c6f7c29.jpg",
+  "mobileImage": "b66e188.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 165,
+  "name": "Tambol Sütlü Bütün Fıstıklı 77 gr",
+  "price": 140,
+  "image": "664a2cc.jpg",
+  "mobileImage": "f99859c.jpg",
+  "badges": [
+   {
+    "text": "%35 Bütün Antep Fıstıklı",
+    "color": "#005e5b"
+   }
+  ],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 166,
+  "name": "Tambol Sütlü Bütün Fındık 77 gr",
+  "price": 84.5,
+  "image": "25b7520.jpg",
+  "mobileImage": "6c0f107.jpg",
+  "badges": [
+   {
+    "text": "%30 Bütün Fındıklı",
+    "color": "#005e5b"
+   }
+  ],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 167,
+  "name": "Tambol Sütlü Bütün Badem 77 g",
+  "price": 95,
+  "image": "9f863a0.jpg",
+  "mobileImage": "6f3bd99.jpg",
+  "badges": [
+   {
+    "text": "%30 Bütün Bademli",
+    "color": "#005e5b"
+   }
+  ],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 168,
+  "name": "Tambol Çilekli Milföy Dolgulu 100 gr",
+  "price": 95,
+  "image": "a8b7c02.jpg",
+  "mobileImage": "9f9dfd3.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 169,
+  "name": "Tambol Caffe Latte Dolgulu 100 gr",
+  "price": 95,
+  "image": "143413a.jpg",
+  "mobileImage": "4a0cfca.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 170,
+  "name": "Tambol Sütlü Fındık Kreması Dolgulu 100 gr",
+  "price": 95,
+  "image": "ced85bc.jpg",
+  "mobileImage": "736d8d1.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 171,
+  "name": "Tambol Mini Karışık 234g",
+  "price": 329,
+  "image": "50ef726.jpg",
+  "mobileImage": "113b9c6.jpg",
+  "badges": [],
+  "realCategory": "TABLET ÇİKOLATA"
+ },
+ {
+  "oldId": 172,
+  "name": "Rochetta Bitter 250 gr",
+  "price": 600,
+  "image": "78eae41.jpg",
+  "mobileImage": "be1c8d5.jpg",
+  "badges": [],
+  "realCategory": "ROCHE"
+ },
+ {
+  "oldId": 173,
+  "name": "Trüf Çikolata Küçük Boy 130g",
+  "price": 330,
+  "image": "af0d8a3.jpg",
+  "mobileImage": "1d4b8eb.jpg",
+  "badges": [],
+  "realCategory": "TRÜF ÇİKOLATA"
+ },
+ {
+  "oldId": 174,
+  "name": "Spesiyal Çikolata Büyük Kutu 418g",
+  "price": 940,
+  "image": "283cf9b.jpg",
+  "mobileImage": "99d140b.jpg",
+  "badges": [],
+  "realCategory": "SPESİYAL ÇİKOLATA"
+ },
+ {
+  "oldId": 175,
+  "name": "Trüf Çikolata Orta Boy 280g",
+  "price": 650,
+  "image": "a010713.jpg",
+  "mobileImage": "31511f3.jpg",
+  "badges": [],
+  "realCategory": "TRÜF ÇİKOLATA"
+ },
+ {
+  "oldId": 176,
+  "name": "Spesiyal Çikolata Küçük Boy 127g",
+  "price": 340,
+  "image": "b38c2db.jpg",
+  "mobileImage": "eaa427f.jpg",
+  "badges": [],
+  "realCategory": "SPESİYAL ÇİKOLATA"
+ },
+ {
+  "oldId": 177,
+  "name": "Trüf Çikolata Büyük Kutu 450g",
+  "price": 930,
+  "image": "18e2a89.jpg",
+  "mobileImage": "4f6896c.jpg",
+  "badges": [],
+  "realCategory": "TRÜF ÇİKOLATA"
+ },
+ {
+  "oldId": 178,
+  "name": "Spesiyal Çikolata Orta Boy 266g",
+  "price": 660,
+  "image": "b60ad63.jpg",
+  "mobileImage": "6e78731.jpg",
+  "badges": [],
+  "realCategory": "SPESİYAL ÇİKOLATA"
+ },
+ {
+  "oldId": 179,
+  "name": "Taze Çekilmiş Türk Kahvesi Orta Kavrulmuş 100g",
+  "price": 100,
+  "image": "dd20930.jpg",
+  "mobileImage": "dad716c.jpg",
+  "badges": [],
+  "realCategory": "TÜRK KAHVESİ"
+ }
+]

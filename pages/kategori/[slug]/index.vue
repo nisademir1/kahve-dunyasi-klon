@@ -13,7 +13,7 @@ if (catError.value || !category.value) {
 
 const { products, pagination, filters, pending, error: listError, activeFilterCount, update, reset, refresh } = await useProductList(() => ({ category: slug.value }))
 // Hedef sitedeki gibi: en başta seçili "Tüm Ürünler"; Hediye Gönder sayfasında alt kategori butonu yoktur
-const NO_SUB_CHIPS = ['hediye-gonder']
+const NO_SUB_CHIPS = ['hediye-gonder', 'aksesuar']
 const subcategories = computed(() => [
   { label: 'Tüm Ürünler', to: `/kategori/${slug.value}`, active: true, keepCase: true },
   ...(NO_SUB_CHIPS.includes(slug.value) ? [] : (category.value?.children ?? []).map((c) => ({ label: c.name, to: catalog.categoryPath(c), active: false })))
@@ -38,9 +38,9 @@ usePageSeo(() => ({
 <template>
   <div v-if="category" class="category">
     <div class="container category__banner">
-      <img :src="`/img/categories/banner-${category.slug}.svg`" alt="" class="category__banner-img">
+      <img :src="category.bannerImage ?? `/img/categories/banner-${category.slug}.svg`" :alt="category.name" class="category__banner-img">
       <BreadcrumbNav :items="[{ label: category.name }]" light class="category__crumb" />
-      <h1 class="category__title">{{ category.name }}</h1>
+      <h1 class="category__title" :class="{ 'visually-hidden': category.bannerImage }">{{ category.name }}</h1>
     </div>
     <div class="container">
       <ProductListing

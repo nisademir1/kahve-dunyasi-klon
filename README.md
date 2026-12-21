@@ -3,9 +3,12 @@
 Web Programlama dersi dönem projesi: bir kahve ve çikolata e-ticaret sitesinin ön yüzünün
 **Nuxt 3 · Vue 3 · TypeScript · Pinia · SSR/SSG · Express · Firebase · Atomic Design** ile yeniden geliştirilmesi.
 
-> Proje yalnızca eğitim amaçlıdır; yayımlanmaz ve ticari kullanılmaz. Hedef sitenin logosu, ürün
-> fotoğrafları, metinleri ve verisi **kullanılmamıştır**: ürünler, markalar, mağazalar ve metinler
-> kurgusaldır, görseller proje için çizilmiş SVG yer tutuculardır.
+> Proje yalnızca eğitim amaçlıdır; yayımlanmaz ve ticari kullanılmaz. Öğretim üyesinin 21.12.2026
+> tarihli açıklaması üzerine **görseller hedef siteden alınmıştır** (logo, ürün fotoğrafları, kategori,
+> ana sayfa, blog ve Hakkımızda görselleri). Görseller Kahve Dünyası'nın sunucusundan yüklenir, bu yüzden
+> projeyi çalıştırırken internet bağlantısı gerekir; bir görsel açılmazsa yerine gri kutu gösterilir.
+> Ürün adları ve fiyatları görsellerle eşleşmesi için sitedeki katalogdan derlenmiştir; ürün açıklamaları,
+> blog yazıları, SSS ve bilgilendirme metinleri proje için yazılmış özgün metinlerdir.
 
 ## Hedef site
 
@@ -31,7 +34,7 @@ Diğer komutlar:
 | `npm run preview` | Derlemeyi yerelde çalıştırır |
 | `npm run generate` | Statik çıktı (API açıkken çalıştırın) |
 | `npm run typecheck` | TypeScript kontrolü (vue-tsc) |
-| `npm run data` | `server-api/data/*.json` ve yer tutucu görselleri yeniden üretir |
+| `npm run data` | `server-api/data/*.json` dosyalarını `server-api/scripts/real-catalog.json` katalog listesinden yeniden üretir |
 
 ### Firebase
 
@@ -50,14 +53,17 @@ Proje önce Vue 3 + Vite ile hedef sitenin tasarımı birebir örnek alınarak g
 yayımlandıktan sonra bu sürümün bileşen tasarımları (header, menüler, ürün kartı, kategori ve ürün sayfaları,
 sepet, Hikayemiz, Atölye, SSS, Mağazalar, Blog, giriş ekranı, footer) Nuxt 3 + TypeScript yapısına taşındı;
 gerçek site görselleri, logo, ürün verisi ve metinleri kaldırılıp özgün içerik ve yer tutucularla değiştirildi.
+Öğretim üyesi 21.12.2026'da sitedeki görsellerin kullanılması gerektiğini açıkladı; bunun üzerine logo, ürün,
+kategori, ana sayfa, blog, atölye ve Hakkımızda görselleri hedef sitedeki görsellerle değiştirildi ve ürün listesi
+sitedeki katalogdan derlenen 149 ürünle yenilendi.
 
 ## Klasör yapısı
 
 ```
 .
 ├── components/
-│   ├── atoms/        (17) BaseButton, BaseInput, BaseIcon, BaseRating, BasePrice, BaseSpinner…
-│   ├── molecules/    (25) FormField, SearchBar, QuantitySelector, CartItemRow, BreadcrumbNav, ModalShell…
+│   ├── atoms/        (16) BaseButton, BaseInput, BaseIcon, BaseRating, BasePrice, BaseSpinner…
+│   ├── molecules/    (22) FormField, SearchBar, QuantitySelector, CartItemRow, BreadcrumbNav, ModalShell…
 │   └── organisms/    (37) AppHeader, AppFooter, MiniCart, FilterPanel, ProductListing, CheckoutSummary…
 ├── layouts/          (4)  default, auth, checkout, account   ← Template katmanı
 ├── pages/            (43) rotalar                             ← Page katmanı
@@ -68,7 +74,8 @@ gerçek site görselleri, logo, ürün verisi ve metinleri kaldırılıp özgün
 ├── utils/            biçimlendirme, sabitler, doğrulama kuralları
 ├── plugins/          firebase.client.ts, session.client.ts
 ├── server-api/       Express uygulaması + data/*.json + scripts/generate-data.ts
-├── public/img/       yer tutucu SVG görseller
+├── public/img/       logo ve görseli olmayan alanlar için SVG çizimler
+├── docs/KOD-HARITASI.md  store, composable, bileşen → kullanıldığı sayfa/layout eşlemesi
 ├── firestore.rules   Firestore güvenlik kuralları
 ├── nuxt.config.ts    routeRules, runtimeConfig
 ├── AGENTS.md         yapay zeka ajanı kuralları
@@ -148,7 +155,7 @@ Hatalar tutarlı biçimde döner: `{ "success": false, "status": 404, "message":
 - `npm run generate` çıktısında SSR sayfaları statik HTML olarak üretilmez (yalnızca SSG sayfaları); bu sayfalar `200.html` üzerinden tarayıcıda çizilir. Karma render için `npm run build` kullanılmalıdır.
 - Google ile giriş eklenmedi.
 - Gerçek site SMS ile giriş yapıyor; bu projede Firebase e-posta/şifre girişi kullanıldı (giriş sayfasının görünümü hedef siteye benzetildi).
-- Hedef sitenin logosu, ürün fotoğrafları, ürün adları/fiyatları ve sayfa metinleri etik kural gereği kullanılmadı; yerlerinde yer tutucu görseller ve özgün metinler var.
+- Görseller hedef sitenin sunucusundan yüklendiği için internet bağlantısı gerekir; site görsel adreslerini değiştirirse o görseller gri kutu olarak görünür.
 - "Filtrele" butonu hedef sitede yok; gereksinimdeki mobil filtre paneli için yalnızca mobilde gösteriliyor.
 - İngilizce dil seçeneği ve mobil uygulama indirme bağlantıları çalışmıyor (yalnızca görünüm).
 - Mağazalar sayfasındaki harita için internet bağlantısı gerekir.

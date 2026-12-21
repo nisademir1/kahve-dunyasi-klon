@@ -7,8 +7,8 @@ defineProps<{ banners: Banner[] }>()
 <template>
   <SliderSection title="Haberler Ve Fırsatlar" link="/kampanya" fill>
     <NuxtLink v-for="b in banners" :key="b.id" :to="b.link" class="news">
-      <img :src="b.image" alt="" class="news__img" loading="lazy">
-      <span class="news__text"><strong>{{ b.title }}</strong><span>{{ b.subtitle }}</span></span>
+      <picture><source media="(max-width: 767px)" :srcset="b.mobileImage"><img :src="b.image" :alt="b.title" class="news__img" loading="lazy"></picture>
+      <span v-if="b.subtitle" class="news__text"><strong>{{ b.title }}</strong><span>{{ b.subtitle }}</span></span>
     </NuxtLink>
   </SliderSection>
 </template>

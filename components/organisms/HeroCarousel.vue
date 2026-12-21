@@ -25,7 +25,7 @@ const current = computed(() => props.banners[index.value])
           <source media="(max-width: 768px)" :srcset="current.mobileImage">
           <img :src="current.image" :alt="current.title" :loading="index === 0 ? 'eager' : 'lazy'">
         </picture>
-        <span class="hero__content">
+        <span v-if="current.subtitle || current.buttonText" class="hero__content">
           <span class="hero__title">{{ current.title }}</span>
           <span class="hero__subtitle">{{ current.subtitle }}</span>
           <span class="hero__cta">{{ current.buttonText }}</span>

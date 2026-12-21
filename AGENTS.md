@@ -64,7 +64,7 @@ server-api/data/*.json                     → Örnek veri (npm run data ile ür
 
 ## Yapılmaması gerekenler
 
-- Hedef sitenin logosunu, ürün fotoğraflarını, metinlerini veya verisini **kopyalama**; gerçek API'sine istek atma (scraping yasak).
+- Hedef sitenin gerçek API'sine istek atma (scraping yasak). Görseller hedef siteden kullanılabilir (öğretim üyesinin 21.12.2026 açıklaması); ürün açıklamaları, blog ve bilgilendirme metinleri özgün yazılır.
 - API anahtarlarını, Firebase ayarlarını veya kişisel veriyi koda, commit'e ya da ajan bağlamına koyma — yalnızca `.env`.
 - Options API, `json-server`, hazır UI kütüphanesi veya şablon kullanma.
 - Kart numarası saklama; ödeme yalnızca simülasyondur (son 4 hane hariç hiçbir kart bilgisi kaydedilmez).

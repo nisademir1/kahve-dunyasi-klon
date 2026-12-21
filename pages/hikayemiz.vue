@@ -156,7 +156,7 @@ const reports = about.reports.map((r) => ({ ...r, icon: r.video ? '/img/about/vi
         <div class="twihs__text">
           <h2 class="twihs__title">{{ about.quality.title }}</h2>
           <p v-for="p in about.quality.paras" :key="p">{{ p }}</p>
-          <img class="twihs__icon" src="/img/logo.svg" alt="" />
+          <img class="twihs__icon" src="/img/logo-kd.svg" alt="" />
         </div>
         <img class="twihs__image" :src="about.quality.img" :alt="about.quality.title" />
       </div>

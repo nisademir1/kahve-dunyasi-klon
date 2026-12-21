@@ -18,6 +18,13 @@ const imgDir = join(root, 'public', 'img')
 
 // Her çalıştırmada aynı veriyi üretmek için basit, tohumlu rastgele sayı üreteci
 let seed = 20261219
+// Hocanın açıklaması (21.12.2026): hedef sitedeki görseller kullanılabilir. Ürün listesi ve görseller
+// gerçek sitenin katalog sayfalarından derlenen real-catalog.json dosyasından gelir; görseller
+// Kahve Dünyası'nın CDN'inden yüklenir (yalnızca ders projesi, yayınlanmaz).
+import realCatalog from './real-catalog.json'
+const CDN = 'https://kd-prod.sm.mncdn.com'
+interface RealItem { oldId: number; name: string; price: number; image: string; mobileImage: string | null; badges: Array<{ text: string; color: string }>; realCategory: string }
+
 function rand(): number {
   seed = (seed * 1664525 + 1013904223) % 4294967296
   return seed / 4294967296
@@ -46,12 +53,21 @@ function svg(file: string, content: string, w = 600, h = 600): void {
 
 // ---------------- Kategoriler ----------------
 const categoryDefs = [
-  { name: 'Hediye Gönder', color: '#6c0733', children: ['Hediye Kutuları', 'Özel Gün'] },
+  { name: 'Hediye Gönder', color: '#6c0733', children: ['Hediye Kutuları'] },
   { name: 'Kahve', color: '#6f4e37', children: ['Türk Kahvesi', 'Filtre Kahve', 'Kapsül Kahve', 'Espresso', 'Salep ve Sıcak Çikolata', 'Hazır Kahveler', 'Şuruplar'] },
   { name: 'Çikolata', color: '#4a2c2a', children: ['Atıştırmalık ve Çikolata', 'Kutu Çikolata', 'Çikolata Kaplılar', 'Fit Lezzetler'] },
-  { name: 'Aksesuar', color: '#005e5b', children: ['Fincan ve Kupa', 'Termos', 'Demleme Ekipmanı'] },
+  { name: 'Aksesuar', color: '#005e5b', children: ['Termos', 'Demleme Ekipmanı', 'Çanta ve Aksesuar'] },
   { name: 'Pastacılık', color: '#8b5a2b', children: ['Kakao', 'Kuvertür Çikolata', 'Pul Çikolata'] }
 ] as const
+
+// Gerçek sitenin kategori kartı ve kategori sayfası banner görselleri
+const realCategoryImages: Record<string, { card: string; banner: string }> = {
+  'hediye-gonder': { card: `${CDN}/category/image/1757573203_1737452374_hediyekategorisi-17.avif`, banner: `${CDN}/category/image/1767867589_KD_24_264_Hediye_Kutunu_Tasarla_AnasayfaAnaSlider,Web-1760x800.jpg` },
+  kahve: { card: `${CDN}/category/image/1735216668_webiçinkategoriikonları-08.png`, banner: `${CDN}/category/image/1734531024_deneme_kd_03_2228883.jpg` },
+  cikolata: { card: `${CDN}/category/image/1735216629_webiçinkategoriikonları-06.png`, banner: `${CDN}/category/image/1734531222_rochedeneme.jpg` },
+  aksesuar: { card: `${CDN}/category/image/1735216615_webiçinkategoriikonları-07.png`, banner: `${CDN}/category/image/1735048669_aksesuar(1).jpg` },
+  pastacilik: { card: `${CDN}/category/image/1735217077_webiçinkategoriikonları-09.jpg`, banner: `${CDN}/category/image/1735048690_pastacılık.jpg` }
+}
 
 const categories: Category[] = []
 let catId = 1
@@ -60,7 +76,8 @@ categoryDefs.forEach((def, i) => {
   categories.push({
     id: catId++, slug, name: def.name, parentSlug: null, order: i,
     description: `${def.name} kategorisindeki tüm ürünleri keşfedin.`,
-    image: `/img/categories/${slug}.svg`
+    image: realCategoryImages[slug]?.card ?? `/img/categories/${slug}.svg`,
+    bannerImage: realCategoryImages[slug]?.banner ?? `/img/categories/banner-${slug}.svg`
   })
   def.children.forEach((child, j) => {
     const childSlug = slugify(child)
@@ -76,15 +93,16 @@ categoryDefs.forEach((def, i) => {
 })
 
 // ---------------- Markalar (kurgusal) ----------------
+// Hedef sitedeki ürün serileri marka olarak kullanılır
 const brandDefs = [
-  ['Anadolu Kavurma', '#6f4e37'], ['Kakao Atölyesi', '#4a2c2a'], ['Fincan & Köpük', '#005e5b'],
-  ['Çekirdek Evi', '#8b5a2b'], ['Bitter Dükkan', '#262626'], ['Sütlü Rüya', '#c0896b'],
-  ['Fındık Bahçesi', '#a67c00'], ['Demlik', '#6c0733']
+  ['Kahve Dünyası', '#6c0733'], ['Frutibon', '#c0392b'], ['Gofrik', '#8b5a2b'],
+  ['Bonte', '#4a2c2a'], ['Lavi', '#005e5b'], ['Roche', '#a67c00'],
+  ['Popçik', '#e67e22'], ['Draje', '#6f4e37']
 ] as const
 const brands: Brand[] = brandDefs.map(([name, color], i) => ({
   id: i + 1, slug: slugify(name), name, color,
   logoText: name.split(' ').map((w) => w[0]).join(''),
-  description: `${name}, bu projede kullanılan kurgusal bir markadır. Ürünleri özenle seçilmiş malzemelerle hazırlanır.`
+  description: `${name} ürünleri. (Marka açıklaması proje için yazılmış örnek metindir.)`
 }))
 
 // ---------------- Ürün görselleri (yer tutucu SVG) ----------------
@@ -93,7 +111,7 @@ const shapeFor: Record<string, Shape> = {
   'turk-kahvesi': 'bag', 'filtre-kahve': 'bag', 'kapsul-kahve': 'capsule', espresso: 'bag', 'hazir-kahveler': 'box',
   'atistirmalik-ve-cikolata': 'bar', 'kutu-cikolata': 'box', 'cikolata-kaplilar': 'jar', 'fit-lezzetler': 'bar',
   kakao: 'jar', 'kuvertur-cikolata': 'bar', 'pul-cikolata': 'jar', 'salep-ve-sicak-cikolata': 'jar', suruplar: 'jar',
-  'fincan-ve-kupa': 'cup', termos: 'cup', 'demleme-ekipmani': 'cup', 'hediye-kutulari': 'box', 'ozel-gun': 'box'
+  termos: 'cup', 'demleme-ekipmani': 'cup', 'canta-ve-aksesuar': 'box', 'hediye-kutulari': 'box'
 }
 const palette = ['#6f4e37', '#4a2c2a', '#8b5a2b', '#005e5b', '#6c0733', '#a0522d', '#c0896b', '#262626', '#438c8a', '#a67c00']
 
@@ -110,22 +128,6 @@ function drawShape(shape: Shape, color: string, view: number, transparent = fals
     capsule: `<rect x="170" y="200" width="260" height="240" rx="18" fill="${color}"/><circle cx="240" cy="300" r="28" fill="#fff" opacity=".6"/><circle cx="300" cy="300" r="28" fill="#fff" opacity=".6"/><circle cx="360" cy="300" r="28" fill="#fff" opacity=".6"/>`
   }
   return `<rect width="600" height="600" fill="${bg}"/><ellipse cx="300" cy="500" rx="170" ry="18" fill="#000" opacity=".08"/><g${tilt}>${bodies[shape]}</g>`
-}
-
-const imageCache = new Map<string, string[]>()
-function productImages(sub: string, colorIndex: number): string[] {
-  const key = `${sub}-${colorIndex}`
-  const cached = imageCache.get(key)
-  if (cached) return cached
-  const shape = shapeFor[sub] ?? 'box'
-  const color = palette[colorIndex % palette.length] ?? '#6f4e37'
-  const files = [0, 1, 2].map((view) => {
-    const file = `products/${key}-${view + 1}.svg`
-    svg(file, drawShape(shape, color, view))
-    return `/img/${file}`
-  })
-  imageCache.set(key, files)
-  return files
 }
 
 // ---------------- Ürünler ----------------
@@ -145,76 +147,85 @@ const templates: Record<string, Template> = {
   'pul-cikolata': { names: ['Bitter Pul Çikolata', 'Sütlü Pul Çikolata'], sizes: ['200 g'], base: [90, 160], desc: 'Kek ve kurabiyeler için damla çikolata.' },
   'salep-ve-sicak-cikolata': { names: ['Geleneksel Salep', 'Tarçınlı Salep', 'Sıcak Çikolata', 'Bitter Sıcak Çikolata', 'Beyaz Sıcak Çikolata'], sizes: ['250 g', '400 g'], base: [150, 300], desc: 'Sütle hazırlanan, kış günlerinin sıcak içeceği.' },
   suruplar: { names: ['Karamel Şurup', 'Vanilya Şurup', 'Fındık Şurup', 'Çikolata Şurup'], sizes: ['250 ml', '700 ml'], base: [180, 380], desc: 'Kahve ve tatlılara aroma katmak için şurup.' },
-  'fincan-ve-kupa': { names: ['Türk Kahvesi Fincanı İkili', 'Porselen Kupa', 'Çift Cidarlı Bardak', 'Espresso Fincan Seti'], sizes: ['Standart'], base: [250, 750], desc: 'Kahve keyfini tamamlayan şık servis ürünleri.' },
+  'canta-ve-aksesuar': { names: ['Çanta'], sizes: ['Standart'], base: [5, 900], desc: 'Kahve keyfinizi yanınızda taşımanız için tasarlanmış aksesuar.' },
   termos: { names: ['Paslanmaz Çelik Termos', 'Seyahat Bardağı', 'Mini Termos'], sizes: ['350 ml', '500 ml'], base: [350, 800], desc: 'İçeceğinizin sıcaklığını saatlerce koruyan termos.' },
   'demleme-ekipmani': { names: ['French Press', 'Bakır Cezve', 'Dripper Seti', 'Manuel Kahve Değirmeni'], sizes: ['Standart'], base: [300, 1200], desc: 'Evde kahve demlemek için gerekli ekipmanlar.' },
   'hediye-kutulari': { names: ['Kahve Severler Hediye Kutusu', 'Çikolata Severler Hediye Kutusu', 'Yılbaşı Hediye Kutusu', 'Teşekkürler Hediye Kutusu'], sizes: ['Standart', 'Büyük'], base: [450, 2500], desc: 'Kahve ve çikolatadan oluşan özenle hazırlanmış hediye kutusu.' },
-  'ozel-gun': { names: ['Doğum Günü Kutusu', 'Geçmiş Olsun Kutusu', 'Öğretmenler Günü Kutusu'], sizes: ['Standart'], base: [200, 700], desc: 'Özel günler için mesaj kartlı hediyelik ürünler.' }
 }
 
-const badgePool = [
-  { text: 'Yeni', color: '#01a49f' }, { text: 'Online Özel', color: '#6c0733' },
-  { text: 'Çok Satan', color: '#d6a81c' }, { text: 'İndirim', color: '#e02d3c' }
-]
-
 const products: Product[] = []
-let productId = 1
 const subcats = categories.filter((c) => c.parentSlug)
-// Her alt kategoriden sırayla ürün üret; toplam 120 ürün
-outer: for (let round = 0; round < 10; round++) {
-  for (const sub of subcats) {
-    const t = templates[sub.slug]
-    if (!t) continue
-    const name = t.names[round % t.names.length]
-    if (!name || round >= t.names.length * t.sizes.length) continue
-    const size = t.sizes[Math.floor(round / t.names.length) % t.sizes.length] ?? ''
-    const fullName = size === 'Standart' ? name : `${name} ${size}`
-    if (products.some((p) => p.name === fullName)) continue
-    const price = Math.round(between(t.base[0], t.base[1]) / 5) * 5
-    const discounted = rand() < 0.25
-    const variants: ProductVariant[] = sub.parentSlug === 'kahve' && sub.slug !== 'kapsul-kahve' && sub.slug !== 'hazir-kahveler'
-      ? [
-          { id: 'cekirdek', label: 'Çekirdek', priceDiff: 0, stock: between(0, 40) },
-          { id: 'filtre', label: 'Filtre Makinesi İçin', priceDiff: 0, stock: between(5, 40) },
-          { id: 'french-press', label: 'French Press İçin', priceDiff: 10, stock: between(0, 30) }
-        ]
-      : []
-    const badges = [] as Product['badges']
-    if (rand() < 0.2) badges.push(pick(badgePool))
-    if (discounted) badges.push({ text: 'İndirim', color: '#e02d3c' })
-    const brand = pick(brands)
-    const id = productId++
-    products.push({
-      id,
-      slug: `${slugify(fullName)}-${id}`,
-      name: fullName,
-      shortDescription: t.desc,
-      description: `${t.desc} ${brand.name} tarafından hazırlanan bu ürün, günlük kullanım ve hediye için uygundur. Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)`,
-      categorySlug: sub.parentSlug ?? sub.slug,
-      subcategorySlug: sub.slug,
-      brandSlug: brand.slug,
-      price,
-      oldPrice: discounted ? Math.round((price * 1.25) / 5) * 5 : null,
-      images: productImages(sub.slug, between(0, palette.length - 1)),
-      badges: badges.filter((b, i, arr) => arr.findIndex((x) => x.text === b.text) === i),
-      variants,
-      // Yorumlar Firestore'dan gelir; katalogda başlangıç değeri 0'dır ("Henüz Yok!")
-      rating: 0,
-      reviewCount: 0,
-      stock: rand() < 0.08 ? 0 : between(3, 120),
-      tags: [sub.name.toLocaleLowerCase('tr-TR'), brand.name.toLocaleLowerCase('tr-TR')],
-      campaignSlugs: [],
-      details: [
-        { label: 'Marka', value: brand.name },
-        { label: 'Miktar', value: size },
-        { label: 'Menşei', value: pick(['Türkiye', 'Kolombiya', 'Brezilya', 'Etiyopya', 'Fildişi Sahili']) },
-        { label: 'Saklama Koşulu', value: 'Serin ve kuru yerde muhafaza ediniz.' }
-      ],
-      createdAt: new Date(Date.UTC(2026, between(0, 11), between(1, 28))).toISOString(),
-      salesCount: between(0, 5000)
-    })
-    if (products.length >= 120) break outer
+
+/** Gerçek sitedeki alt kategori adını projedeki alt kategoriye eşler */
+function subFor(item: RealItem): string {
+  const c = item.realCategory
+  const n = item.name.toLocaleLowerCase('tr-TR')
+  if (c === 'AKSESUAR') {
+    if (/termos|matara/.test(n)) return 'termos'
+    if (/french|cezve|filtre kahve kağıdı|değirmen/.test(n)) return 'demleme-ekipmani'
+    return 'canta-ve-aksesuar'
   }
+  const map: Record<string, string> = {
+    'TÜRK KAHVESİ': 'turk-kahvesi', 'KAPSÜL KAHVE': 'kapsul-kahve', 'FİLTRE KAHVE': 'filtre-kahve', ESPRESSO: 'espresso',
+    'HAZIR KAHVELER': 'hazir-kahveler', 'SALEP VE SICAK ÇİKOLATA': 'salep-ve-sicak-cikolata',
+    'FİT LEZZETLER': 'fit-lezzetler', 'KUVERTÜR ÇİKOLATA': 'kuvertur-cikolata', 'PUL ÇİKOLATA': 'pul-cikolata',
+    'HEDİYE GÖNDER': 'hediye-kutulari', 'SOSYAL SORUMLULUK ÇİKOLATA KUTULARI': 'hediye-kutulari',
+    ROCHE: 'kutu-cikolata', 'SPESİYAL ÇİKOLATA': 'kutu-cikolata', 'MADLEN ÇİKOLATA KUTULARI': 'kutu-cikolata', 'TRÜF ÇİKOLATA': 'kutu-cikolata'
+  }
+  if (map[c]) return map[c]
+  if (c.startsWith('ÇİKOLATA KAPLI')) return 'cikolata-kaplilar'
+  return 'atistirmalik-ve-cikolata'
+}
+
+/** Ürün serisinden markayı bulur (Frutibon, Gofrik…); bulamazsa Kahve Dünyası */
+function brandFor(item: RealItem): Brand {
+  const key = `${item.realCategory} ${item.name}`.toLocaleLowerCase('tr-TR')
+  return brands.find((b) => b.slug !== 'kahve-dunyasi' && key.includes(b.name.toLocaleLowerCase('tr-TR'))) ?? brands[0]!
+}
+
+for (const item of realCatalog as RealItem[]) {
+  const subSlug = subFor(item)
+  const sub = subcats.find((c) => c.slug === subSlug)
+  if (!sub) throw new Error(`Alt kategori bulunamadı: ${subSlug}`)
+  const t = templates[sub.slug] ?? templates['canta-ve-aksesuar']!
+  const brand = brandFor(item)
+  const id = products.length + 1
+  const size = item.name.match(/\d+(?:[.,]\d+)?\s?(?:g|gr|kg|ml|lt|l)\b\.?/i)?.[0] ?? ''
+  const variants: ProductVariant[] = ['turk-kahvesi', 'filtre-kahve', 'espresso'].includes(sub.slug) && /çekirdek|kavrulmuş/i.test(item.name)
+    ? [
+        { id: 'cekirdek', label: 'Çekirdek', priceDiff: 0, stock: between(0, 40) },
+        { id: 'filtre', label: 'Filtre Makinesi İçin', priceDiff: 0, stock: between(5, 40) },
+        { id: 'french-press', label: 'French Press İçin', priceDiff: 10, stock: between(0, 30) }
+      ]
+    : []
+  products.push({
+    id,
+    slug: `${slugify(item.name)}-${id}`,
+    name: item.name,
+    shortDescription: t.desc,
+    description: `${t.desc} Serin ve kuru bir yerde, ağzı kapalı olarak saklayınız. (Örnek ürün açıklamasıdır.)`,
+    categorySlug: sub.parentSlug ?? sub.slug,
+    subcategorySlug: sub.slug,
+    brandSlug: brand.slug,
+    price: item.price,
+    oldPrice: null,
+    images: [`${CDN}/product/image/${item.image}`, ...(item.mobileImage ? [`${CDN}/product/image/${item.mobileImage}`] : [])],
+    badges: item.badges,
+    variants,
+    // Yorumlar Firestore'dan gelir; katalogda başlangıç değeri 0'dır ("Henüz Yok!")
+    rating: 0,
+    reviewCount: 0,
+    stock: rand() < 0.05 ? 0 : between(3, 120),
+    tags: [sub.name.toLocaleLowerCase('tr-TR'), brand.name.toLocaleLowerCase('tr-TR')],
+    campaignSlugs: [],
+    details: [
+      { label: 'Marka', value: brand.name },
+      ...(size ? [{ label: 'Miktar', value: size }] : []),
+      { label: 'Saklama Koşulu', value: 'Serin ve kuru yerde muhafaza ediniz.' }
+    ],
+    createdAt: new Date(Date.UTC(2026, between(0, 11), between(1, 28))).toISOString(),
+    salesCount: between(0, 5000)
+  })
 }
 
 // Alt kategori ikonları (menüdeki küçük kutular)
@@ -246,22 +257,20 @@ const campaigns: Campaign[] = campaignDefs.map((def, i) => {
 })
 
 // ---------------- Bannerlar ----------------
-const bannerDefs: Array<Omit<Banner, 'id' | 'image' | 'mobileImage'> & { color: string }> = [
-  { title: 'Kahvenin En Taze Hali', subtitle: 'Günlük kavrulan çekirdekler kapınızda', buttonText: 'Kahveleri Keşfet', link: '/kategori/kahve', placement: 'hero', color: '#6f4e37' },
-  { title: 'Yılbaşına Özel Kutular', subtitle: 'Sevdiklerinize lezzetli bir sürpriz', buttonText: 'Hediyeleri Gör', link: '/kampanya/yilbasi-lezzetleri', placement: 'hero', color: '#6c0733' },
-  { title: 'Gerçek Çikolata', subtitle: 'Yüksek kakao oranlı tabletler', buttonText: 'Çikolatalar', link: '/kategori/cikolata', placement: 'hero', color: '#4a2c2a' },
-  { title: 'Kahve Haftası', subtitle: '2. üründe %50 indirim', buttonText: 'İncele', link: '/kampanya/kahve-haftasi', placement: 'news', color: '#005e5b' },
-  { title: 'Kış Sıcakları', subtitle: 'Salep ve sıcak çikolata', buttonText: 'İncele', link: '/kampanya/kis-sicaklari', placement: 'news', color: '#a0522d' },
-  { title: 'Atölyelerimize Katılın', subtitle: 'Kahve ve çikolata atölyeleri', buttonText: 'İncele', link: '/atolye', placement: 'news', color: '#438c8a' },
-  { title: 'Uygulamayı İndirin', subtitle: 'Size özel fırsatlar uygulamada', buttonText: 'Detaylar', link: '/kampanya', placement: 'promo', color: '#262626' }
-]
-const banners: Banner[] = bannerDefs.map((b, i) => {
-  const file = `banners/banner-${i + 1}`
-  svg(`${file}.svg`, `<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="${b.color}"/><stop offset="1" stop-color="#1a1a1a"/></linearGradient></defs><rect width="1440" height="560" fill="url(#g)"/><circle cx="1120" cy="280" r="220" fill="#fff" opacity=".07"/><circle cx="1240" cy="120" r="90" fill="#fff" opacity=".07"/><circle cx="980" cy="460" r="60" fill="#fff" opacity=".07"/>`, 1440, 560)
-  svg(`${file}-m.svg`, `<defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${b.color}"/><stop offset="1" stop-color="#1a1a1a"/></linearGradient></defs><rect width="750" height="900" fill="url(#g)"/><circle cx="560" cy="680" r="200" fill="#fff" opacity=".07"/>`, 750, 900)
-  const { color: _c, ...rest } = b
-  return { id: i + 1, ...rest, image: `/img/${file}.svg`, mobileImage: `/img/${file}-m.svg` }
-})
+// Ana sayfa slider ve "Haberler Ve Fırsatlar" görselleri hedef siteden alınır (metin görselin içinde)
+const HOME = `${CDN}/assets/home`
+const banners: Banner[] = [
+  { title: 'Kahve Dünyası', subtitle: '', buttonText: '', link: '/kategori/kahve', placement: 'hero', image: `${HOME}/2652x1306@2x-100.jpg`, mobileImage: `${HOME}/1059x1080@2x-100.jpg` },
+  { title: 'Kahve Dünyası', subtitle: '', buttonText: '', link: '/kategori/cikolata', placement: 'hero', image: `${HOME}/2652x1306.jpg`, mobileImage: `${HOME}/1059x1080.jpg` },
+  { title: 'Kahve Dünyası', subtitle: '', buttonText: '', link: '/kategori/hediye-gonder', placement: 'hero', image: `${HOME}/2652x1306-3.jpg`, mobileImage: `${HOME}/1059x1080-3.jpg` },
+  { title: 'Çokoliko', subtitle: '', buttonText: '', link: '/kategori/kahve/salep-ve-sicak-cikolata', placement: 'hero', image: `${HOME}/KD_26_486_Cokoliko_Banner_2652X1306.jpg`, mobileImage: `${HOME}/KD_26_486_Cokoliko_Banner_1059X1080.jpg` },
+  { title: 'Orijin Çikolatalar', subtitle: '', buttonText: '', link: '/kategori/cikolata', placement: 'hero', image: `${HOME}/KD_24_489_Orijin_Iletisimi_SM_Websitesi_web_2652x1306web.jpg`, mobileImage: `${HOME}/KD_24_489_Orijin_Iletisimi_SM_Websitesi_web-05.jpg` },
+  { title: 'İyilik Atölyesi', subtitle: '', buttonText: '', link: '/atolye', placement: 'hero', image: `${HOME}/KD_25_553_KD_TEV_I╠çyilik_Atolyesi_I╠çletisimi_2652x1306.jpg`, mobileImage: `${HOME}/KD_25_553_KD_TEV_I╠çyilik_Atolyesi_I╠çletisimi_670x796.jpg` },
+  { title: 'Sosyal Sorumluluk Hediyelik Koleksiyonu', subtitle: '', buttonText: '', link: '/kategori/hediye-gonder', placement: 'news', image: `${HOME}/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu-1900-800.jpg`, mobileImage: `${HOME}/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu-1059642.jpg` },
+  { title: 'Hediyelik Koleksiyon', subtitle: '', buttonText: '', link: '/kategori/hediye-gonder', placement: 'news', image: `${HOME}/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu_1900800.jpg`, mobileImage: `${HOME}/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu_1059642.jpg` },
+  { title: 'Atölyelerimize Katılın', subtitle: '', buttonText: '', link: '/atolye', placement: 'news', image: `${HOME}/1920400.jpg`, mobileImage: `${HOME}/KD_25_310_I╠çzmir_Tekel_Fabrikasi_Atolye_1320x400.jpg` },
+  { title: 'Uygulamayı İndirin', subtitle: 'Size özel fırsatlar uygulamada', buttonText: 'Detaylar', link: '/kampanya', placement: 'promo', image: '/img/banners/banner-7.svg', mobileImage: '/img/banners/banner-7-m.svg' }
+].map((b, i) => ({ id: i + 1, ...b }) as Banner)
 
 // ---------------- Blog (özgün örnek metinler) ----------------
 const blogDefs: Array<[string, string, string, string[]]> = [
@@ -298,11 +307,22 @@ const blogDefs: Array<[string, string, string, string[]]> = [
     'Yoğun gövdeli espressolardan yumuşak içimli seçeneklere kadar farklı yoğunlukları deneyerek damak zevkinizi bulabilirsiniz.',
     'Süt ekleyerek latte veya cappuccino gibi içecekleri de evde hazırlayabilirsiniz.']]
 ]
+// Blog kapakları: hedef sitede aynı konudaki yazının görseli
+const blogImages: Record<string, string> = {
+  "Çikolatanın Tarihçesi": "https://kd-prod.sm.mncdn.com/blog-content/image/1737031290_KD_25_12_WebSitesi_Blog_BannerGorselleri-120.jpg",
+  "Evde Filtre Kahve Nasıl Yapılır?": "https://kd-prod.sm.mncdn.com/blog-content/image/1737028510_KD_25_12_WebSitesi_Blog_BannerGorselleri-110.jpg",
+  "Kahvenizi Nasıl Saklamalısınız?": "https://kd-prod.sm.mncdn.com/blog-content/image/1737028358_KD_25_12_WebSitesi_Blog_BannerGorselleri-18.jpg",
+  "Türk Kahveli Kek": "https://kd-prod.sm.mncdn.com/blog-content/image/1736942024_KD_25_12_WebSitesi_Blog_BannerGorselleri-14.jpg",
+  "Kahve ve Çikolata Eşleştirme Rehberi": "https://kd-prod.sm.mncdn.com/blog-content/image/1737029324_KD_25_12_WebSitesi_Blog_BannerGorselleri-112.jpg",
+  "Kahve Posasıyla Geri Dönüşüm": "https://kd-prod.sm.mncdn.com/blog-content/image/1742906183_KD_25_97_IleriDonusumDuvar_BlogBanner.jpg",
+  "Kış İçin Sıcak Çikolata Tarifi": "https://kd-prod.sm.mncdn.com/blog-content/image/1767007467_KD_25_525_Salep_S─▒cak_Cikolata_Bardak_Hediye_KD_25_525_Salep_S─▒cak_Cikolata_Bardak_Hediye_E-ticaret_2652x1306.jpg",
+  "Kapsül Kahve Rehberi": "https://kd-prod.sm.mncdn.com/blog-content/image/1746515104_KD_25_12_WebSitesi_Blog_BannerGorselleri-123.jpg"
+}
 const blogColors = ['#4a2c2a', '#6f4e37', '#005e5b', '#8b5a2b', '#6c0733', '#438c8a', '#a0522d', '#262626']
 const blog: BlogPost[] = blogDefs.map(([title, category, date, paragraphs], i) => {
   const slug = slugify(title)
   svg(`blog/${slug}.svg`, `<rect width="900" height="415" fill="${blogColors[i % blogColors.length]}"/><circle cx="700" cy="210" r="150" fill="#fff" opacity=".1"/><circle cx="160" cy="90" r="70" fill="#fff" opacity=".08"/>`, 900, 415)
-  return { id: i + 1, slug, title, category, date, image: `/img/blog/${slug}.svg`, paragraphs }
+  return { id: i + 1, slug, title, category, date, image: blogImages[title] ?? `/img/blog/${slug}.svg`, paragraphs }
 })
 
 // ---------------- Mağazalar (kurgusal adresler) ----------------
@@ -369,7 +389,7 @@ const workshopDefs: Array<[string, string, string, string, string[], number]> = 
 ]
 const workshops: Workshop[] = workshopDefs.map(([title, place, district, duration, dates, price], i) => {
   svg(`workshops/atolye-${i + 1}.svg`, `<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="${blogColors[i % blogColors.length]}"/><stop offset="1" stop-color="#1f1f1f"/></linearGradient></defs><rect width="600" height="600" fill="url(#g)"/><circle cx="420" cy="200" r="140" fill="#fff" opacity=".08"/><rect x="200" y="300" width="200" height="110" rx="14" fill="#fff" opacity=".85"/><rect x="220" y="270" width="160" height="40" rx="10" fill="#fff" opacity=".6"/>`, 600, 600)
-  return { id: i + 1, title, place, district, image: `/img/workshops/atolye-${i + 1}.svg`, duration, dates, price, capacity: 12 }
+  return { id: i + 1, title, place, district, image: `https://1cc70113f19cb055.mncdn.com/kahvedunyasi-prod/workshop/atolye${(i % 4) + 1}.jpg`, duration, dates, price, capacity: 12 }
 })
 svg('workshops/top.svg', `<rect width="720" height="560" rx="20" fill="#f4eee0"/><circle cx="360" cy="280" r="190" fill="#6f4e37"/><circle cx="360" cy="280" r="120" fill="#4a2c2a"/><path d="M300 290h120v40a60 60 0 0 1-120 0z" fill="#fff"/>`, 720, 560)
 svg('workshops/pastry.svg', `<rect width="600" height="420" rx="20" fill="#ebfffe"/><circle cx="300" cy="230" r="150" fill="#6c0733" opacity=".9"/><rect x="190" y="210" width="220" height="90" rx="12" fill="#fff"/><path d="M190 210c40-50 180-50 220 0" fill="#f2c230"/>`, 600, 420)
