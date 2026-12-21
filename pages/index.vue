@@ -11,7 +11,9 @@ usePageSeo({
   description: 'Kahve, çikolata, hediye kutuları ve aksesuarlar. Web Programlama dersi için hazırlanmış e-ticaret ön yüz klonu.'
 })
 const { data, status, error, refresh } = await useApiData<HomeData>('home', '/home')
-const instagramImages = computed(() => (data.value ? [...data.value.newProducts, ...data.value.bestSellers].map((p) => p.images[1] ?? p.images[0] ?? '') : []))
+// Instagram bölümü: hedef sitenin ana sayfasındaki Instagram görselleri
+const INSTA = 'https://kd-prod.sm.mncdn.com/assets/home'
+const instagramImages = ['k0667', 'kd_09_240973', 'kd_0151', 'k0263', 'k0359', '154A1880'].map((n) => `${INSTA}/${n}.jpg`)
 </script>
 
 <template>

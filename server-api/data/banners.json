@@ -6,91 +6,81 @@
     "buttonText": "",
     "link": "/kategori/kahve",
     "placement": "hero",
-    "image": "https://kd-prod.sm.mncdn.com/assets/home/2652x1306@2x-100.jpg",
-    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/1059x1080@2x-100.jpg"
+    "image": "https://kd-prod.sm.mncdn.com/assets/home/2652x1306.jpg",
+    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/2652x1306.jpg"
   },
   {
     "id": 2,
     "title": "Kahve Dünyası",
     "subtitle": "",
     "buttonText": "",
-    "link": "/kategori/cikolata",
-    "placement": "hero",
-    "image": "https://kd-prod.sm.mncdn.com/assets/home/2652x1306.jpg",
-    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/1059x1080.jpg"
-  },
-  {
-    "id": 3,
-    "title": "Kahve Dünyası",
-    "subtitle": "",
-    "buttonText": "",
     "link": "/kategori/hediye-gonder",
     "placement": "hero",
     "image": "https://kd-prod.sm.mncdn.com/assets/home/2652x1306-3.jpg",
-    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/1059x1080-3.jpg"
+    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/2652x1306-3.jpg"
   },
   {
-    "id": 4,
+    "id": 3,
     "title": "Çokoliko",
     "subtitle": "",
     "buttonText": "",
     "link": "/kategori/kahve/salep-ve-sicak-cikolata",
     "placement": "hero",
     "image": "https://kd-prod.sm.mncdn.com/assets/home/KD_26_486_Cokoliko_Banner_2652X1306.jpg",
-    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/KD_26_486_Cokoliko_Banner_1059X1080.jpg"
+    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/KD_26_486_Cokoliko_Banner_2652X1306.jpg"
   },
   {
-    "id": 5,
+    "id": 4,
     "title": "Orijin Çikolatalar",
     "subtitle": "",
     "buttonText": "",
     "link": "/kategori/cikolata",
     "placement": "hero",
     "image": "https://kd-prod.sm.mncdn.com/assets/home/KD_24_489_Orijin_Iletisimi_SM_Websitesi_web_2652x1306web.jpg",
-    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/KD_24_489_Orijin_Iletisimi_SM_Websitesi_web-05.jpg"
+    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/KD_24_489_Orijin_Iletisimi_SM_Websitesi_web_2652x1306web.jpg"
   },
   {
-    "id": 6,
+    "id": 5,
     "title": "İyilik Atölyesi",
     "subtitle": "",
     "buttonText": "",
     "link": "/atolye",
     "placement": "hero",
-    "image": "https://kd-prod.sm.mncdn.com/assets/home/KD_25_553_KD_TEV_I╠çyilik_Atolyesi_I╠çletisimi_2652x1306.jpg",
-    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/KD_25_553_KD_TEV_I╠çyilik_Atolyesi_I╠çletisimi_670x796.jpg"
+    "image": "https://kd-prod.sm.mncdn.com/assets/home/KD_25_553_KD_TEV_I%E2%95%A0%C3%A7yilik_Atolyesi_I%E2%95%A0%C3%A7letisimi_2652x1306.jpg",
+    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/KD_25_553_KD_TEV_I%E2%95%A0%C3%A7yilik_Atolyesi_I%E2%95%A0%C3%A7letisimi_2652x1306.jpg"
   },
   {
-    "id": 7,
+    "id": 6,
     "title": "Sosyal Sorumluluk Hediyelik Koleksiyonu",
     "subtitle": "",
     "buttonText": "",
     "link": "/kategori/hediye-gonder",
     "placement": "news",
     "image": "https://kd-prod.sm.mncdn.com/assets/home/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu-1900-800.jpg",
-    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu-1059642.jpg"
+    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu-1900-800.jpg"
   },
   {
-    "id": 8,
+    "id": 7,
     "title": "Hediyelik Koleksiyon",
     "subtitle": "",
     "buttonText": "",
     "link": "/kategori/hediye-gonder",
     "placement": "news",
-    "image": "https://kd-prod.sm.mncdn.com/assets/home/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu_1900800.jpg",
-    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu_1059642.jpg"
+    "image": "https://kd-prod.sm.mncdn.com/assets/home/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu_1900%EF%80%A1800.jpg",
+    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu_1900%EF%80%A1800.jpg"
   },
   {
-    "id": 9,
+    "id": 8,
     "title": "Atölyelerimize Katılın",
     "subtitle": "",
     "buttonText": "",
     "link": "/atolye",
     "placement": "news",
     "image": "https://kd-prod.sm.mncdn.com/assets/home/1920400.jpg",
-    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/KD_25_310_I╠çzmir_Tekel_Fabrikasi_Atolye_1320x400.jpg"
+    "mobileImage": "https://kd-prod.sm.mncdn.com/assets/home/1920400.jpg"
   },
   {
-    "id": 10,
+    "id": 9,
     "title": "Uygulamayı İndirin",
     "subtitle": "Size özel fırsatlar uygulamada",
     "buttonText": "Detaylar",

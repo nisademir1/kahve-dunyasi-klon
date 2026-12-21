@@ -63,10 +63,10 @@ const categoryDefs = [
 // Gerçek sitenin kategori kartı ve kategori sayfası banner görselleri
 const realCategoryImages: Record<string, { card: string; banner: string }> = {
   'hediye-gonder': { card: `${CDN}/category/image/1757573203_1737452374_hediyekategorisi-17.avif`, banner: `${CDN}/category/image/1767867589_KD_24_264_Hediye_Kutunu_Tasarla_AnasayfaAnaSlider,Web-1760x800.jpg` },
-  kahve: { card: `${CDN}/category/image/1735216668_webiçinkategoriikonları-08.png`, banner: `${CDN}/category/image/1734531024_deneme_kd_03_2228883.jpg` },
-  cikolata: { card: `${CDN}/category/image/1735216629_webiçinkategoriikonları-06.png`, banner: `${CDN}/category/image/1734531222_rochedeneme.jpg` },
-  aksesuar: { card: `${CDN}/category/image/1735216615_webiçinkategoriikonları-07.png`, banner: `${CDN}/category/image/1735048669_aksesuar(1).jpg` },
-  pastacilik: { card: `${CDN}/category/image/1735217077_webiçinkategoriikonları-09.jpg`, banner: `${CDN}/category/image/1735048690_pastacılık.jpg` }
+  kahve: { card: `${CDN}/category/image/1735216668_webic%CC%A7inkategoriikonlar%C4%B1-08.png`, banner: `${CDN}/category/image/1734531024_deneme_kd_03_2228883.jpg` },
+  cikolata: { card: `${CDN}/category/image/1735216629_webic%CC%A7inkategoriikonlar%C4%B1-06.png`, banner: `${CDN}/category/image/1734531222_rochedeneme.jpg` },
+  aksesuar: { card: `${CDN}/category/image/1735216615_webic%CC%A7inkategoriikonlar%C4%B1-07.png`, banner: `${CDN}/category/image/1735048669_aksesuar(1).jpg` },
+  pastacilik: { card: `${CDN}/category/image/1735217077_webic%CC%A7inkategoriikonlar%C4%B1-09.jpg`, banner: `${CDN}/category/image/1735048690_pastacılık.jpg` }
 }
 
 const categories: Category[] = []
@@ -260,17 +260,17 @@ const campaigns: Campaign[] = campaignDefs.map((def, i) => {
 // Ana sayfa slider ve "Haberler Ve Fırsatlar" görselleri hedef siteden alınır (metin görselin içinde)
 const HOME = `${CDN}/assets/home`
 const banners: Banner[] = [
-  { title: 'Kahve Dünyası', subtitle: '', buttonText: '', link: '/kategori/kahve', placement: 'hero', image: `${HOME}/2652x1306@2x-100.jpg`, mobileImage: `${HOME}/1059x1080@2x-100.jpg` },
-  { title: 'Kahve Dünyası', subtitle: '', buttonText: '', link: '/kategori/cikolata', placement: 'hero', image: `${HOME}/2652x1306.jpg`, mobileImage: `${HOME}/1059x1080.jpg` },
+  { title: 'Kahve Dünyası', subtitle: '', buttonText: '', link: '/kategori/kahve', placement: 'hero', image: `${HOME}/2652x1306.jpg`, mobileImage: `${HOME}/1059x1080.jpg` },
   { title: 'Kahve Dünyası', subtitle: '', buttonText: '', link: '/kategori/hediye-gonder', placement: 'hero', image: `${HOME}/2652x1306-3.jpg`, mobileImage: `${HOME}/1059x1080-3.jpg` },
   { title: 'Çokoliko', subtitle: '', buttonText: '', link: '/kategori/kahve/salep-ve-sicak-cikolata', placement: 'hero', image: `${HOME}/KD_26_486_Cokoliko_Banner_2652X1306.jpg`, mobileImage: `${HOME}/KD_26_486_Cokoliko_Banner_1059X1080.jpg` },
   { title: 'Orijin Çikolatalar', subtitle: '', buttonText: '', link: '/kategori/cikolata', placement: 'hero', image: `${HOME}/KD_24_489_Orijin_Iletisimi_SM_Websitesi_web_2652x1306web.jpg`, mobileImage: `${HOME}/KD_24_489_Orijin_Iletisimi_SM_Websitesi_web-05.jpg` },
-  { title: 'İyilik Atölyesi', subtitle: '', buttonText: '', link: '/atolye', placement: 'hero', image: `${HOME}/KD_25_553_KD_TEV_I╠çyilik_Atolyesi_I╠çletisimi_2652x1306.jpg`, mobileImage: `${HOME}/KD_25_553_KD_TEV_I╠çyilik_Atolyesi_I╠çletisimi_670x796.jpg` },
+  { title: 'İyilik Atölyesi', subtitle: '', buttonText: '', link: '/atolye', placement: 'hero', image: `${HOME}/KD_25_553_KD_TEV_I%E2%95%A0%C3%A7yilik_Atolyesi_I%E2%95%A0%C3%A7letisimi_2652x1306.jpg`, mobileImage: `${HOME}/KD_25_553_KD_TEV_I╠çyilik_Atolyesi_I╠çletisimi_670x796.jpg` },
   { title: 'Sosyal Sorumluluk Hediyelik Koleksiyonu', subtitle: '', buttonText: '', link: '/kategori/hediye-gonder', placement: 'news', image: `${HOME}/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu-1900-800.jpg`, mobileImage: `${HOME}/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu-1059642.jpg` },
-  { title: 'Hediyelik Koleksiyon', subtitle: '', buttonText: '', link: '/kategori/hediye-gonder', placement: 'news', image: `${HOME}/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu_1900800.jpg`, mobileImage: `${HOME}/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu_1059642.jpg` },
+  { title: 'Hediyelik Koleksiyon', subtitle: '', buttonText: '', link: '/kategori/hediye-gonder', placement: 'news', image: `${HOME}/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu_1900%EF%80%A1800.jpg`, mobileImage: `${HOME}/KD_24_311_E-ticaret_Sosyal_Sorumluluk_Hediyelik_Koleksiyonu_1059642.jpg` },
   { title: 'Atölyelerimize Katılın', subtitle: '', buttonText: '', link: '/atolye', placement: 'news', image: `${HOME}/1920400.jpg`, mobileImage: `${HOME}/KD_25_310_I╠çzmir_Tekel_Fabrikasi_Atolye_1320x400.jpg` },
   { title: 'Uygulamayı İndirin', subtitle: 'Size özel fırsatlar uygulamada', buttonText: 'Detaylar', link: '/kampanya', placement: 'promo', image: '/img/banners/banner-7.svg', mobileImage: '/img/banners/banner-7-m.svg' }
-].map((b, i) => ({ id: i + 1, ...b }) as Banner)
+].map((b, i) => ({ id: i + 1, ...b, mobileImage: b.image.startsWith('http') ? b.image : b.mobileImage }) as Banner)
+// Not: hedef sitenin mobil görsel adresleri değişebildiği için mobilde de masaüstü görseli kullanılır (object-fit: cover)
 
 // ---------------- Blog (özgün örnek metinler) ----------------
 const blogDefs: Array<[string, string, string, string[]]> = [

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// ORGANISM: InstagramFeed — "Instagram" bölümü: kare gönderi ızgarası (temsili görseller)
+// ORGANISM: InstagramFeed — "Instagram" bölümü: kare gönderi ızgarası (hedef sitedeki Instagram görselleri)
 const props = defineProps<{ images: string[] }>()
 const posts = computed(() => props.images.slice(0, 6))
 </script>

@@ -61,7 +61,7 @@ Bu dosya videoda ve savunmada kodu gösterirken kullanılmak üzere hazırlandı
 | `BaseIcon` | projedeki tüm ikonlar tek bileşenden adla çağrılır: <BaseIcon name="search" /> | `molecules/AccordionItem`, `molecules/AddressCard`, `molecules/CartItemRow`, `molecules/CategoryChips`, `molecules/DrawerShell`, `molecules/EmptyState`, `molecules/ErrorState`, `molecules/ModalShell`, `molecules/OrderCard`, `molecules/PaginationNav`, `molecules/PaymentIcons`, `molecules/QuantitySelector`, `molecules/SearchBar`, `molecules/SortDropdown`, `molecules/StepIndicator`, `organisms/AccountSidebar`, `organisms/AnnouncementBar`, `organisms/AppFooter`, `organisms/AppHeader`, `organisms/AppPromo`, `organisms/CartSummary`, `organisms/ContentSections`, `organisms/CookieBanner`, `organisms/CorporateGiftForm`, `organisms/HeroCarousel`, `organisms/InstagramFeed`, `organisms/LoginForm`, `organisms/MiniCart`, `organisms/MobileMenu`, `organisms/ProductCard`, `organisms/ProductGallery`, `organisms/ProductInfo`, `organisms/ProductListing`, `organisms/SearchPanel`, `organisms/SliderSection`, `organisms/ToastStack`, `layouts/checkout`, `pages/atolye`, `pages/blog/index`, `pages/giris`, `pages/hesabim/adreslerim`, `pages/hikayemiz`, `pages/iletisim`, `pages/kayit`, `pages/odeme/adres`, `pages/odeme/kargo`, `pages/odeme/odeme-bilgileri`, `pages/sepet`, `pages/sifremi-unuttum`, `pages/siparis-onay/[id]`, `pages/siparis-sorgula` |
 | `BaseImage` | tembel yüklenen görsel; yüklenemezse gri yer tutucu gösterir | `molecules/CartItemRow`, `molecules/OrderCard`, `organisms/ProductCard`, `organisms/ProductGallery`, `organisms/SearchPanel` |
 | `BaseInput` | tek satırlık metin kutusu. v-model ile kullanılır. | `molecules/PriceRange`, `organisms/AddressForm`, `organisms/CorporateGiftForm`, `organisms/LoginForm`, `pages/hesabim/index`, `pages/iletisim`, `pages/kayit`, `pages/odeme/odeme-bilgileri`, `pages/sifremi-unuttum`, `pages/siparis-sorgula` |
-| `BaseLogo` | hedef sitenin logosu (hocanın 21.12.2026 açıklaması üzerine sitedeki görseller kullanılır) | `organisms/AppHeader`, `organisms/AppPromo`, `organisms/MobileMenu`, `layouts/auth`, `layouts/checkout`, `pages/atolye` |
+| `BaseLogo` | hedef sitenin logosu (hocanın 21.12.2026 açıklaması üzerine sitedeki görseller kullanılır) | `organisms/AppHeader`, `organisms/MobileMenu`, `layouts/auth`, `layouts/checkout`, `pages/atolye` |
 | `BasePrice` | tek bir fiyatı "1.250,00 TL" biçiminde gösterir | `molecules/OrderCard`, `organisms/CheckoutSummary`, `organisms/ProductCard`, `pages/hesabim/siparislerim/[id]`, `pages/odeme/kargo`, `pages/siparis-onay/[id]` |
 | `BaseRadio` | tek seçimli seçenek (kargo, ödeme yöntemi) | `pages/odeme/kargo`, `pages/odeme/odeme-bilgileri` |
 | `BaseRating` | 5 yıldızlı puan gösterimi. `interactive` ise tıklanarak puan seçilir (v-model). | `molecules/ReviewItem`, `organisms/ProductReviews` |
@@ -107,7 +107,7 @@ Bu dosya videoda ve savunmada kodu gösterirken kullanılmak üzere hazırlandı
 | `AnnouncementBar` | sayfanın en üstündeki kapatılabilir duyuru alanı. | `organisms/AppHeader` |
 | `AppFooter` | hedef sitedeki footer yerleşimi | `layouts/default` |
 | `AppHeader` | hedef sitedeki header düzeni | `layouts/default` |
-| `AppPromo` | kenardan kenara "Uygulamayı İndir" alanı (beyazdan açık sarıya geçiş, telefon çizimi temsili) | `pages/index` |
+| `AppPromo` | kenardan kenara "Uygulamayı İndir" alanı (beyazdan açık sarıya geçiş, hedef sitedeki telefon görseli) | `pages/index` |
 | `BlogSection` | ana sayfadaki "Blog" kaydırıcısı | `pages/index` |
 | `CartSummary` | sepet sayfasındaki sipariş özeti (hedef sitedeki tasarım): toplam, kargo, ürünler | `pages/sepet` |
 | `CategoryShowcase` | ana sayfadaki "Kategoriler" kaydırıcısı (yalnızca ana kategoriler) | `pages/index` |
@@ -119,7 +119,7 @@ Bu dosya videoda ve savunmada kodu gösterirken kullanılmak üzere hazırlandı
 | `FilterPanel` | marka, fiyat aralığı ve stok filtresi. | `organisms/ProductListing` |
 | `HeroCarousel` | ana sayfa üst banner'ı: 20px köşeli görsel, kenarlarda yuvarlak oklar, solda noktalar | `pages/index` |
 | `InfoHero` | bilgi sayfalarının üst alanı (Hikayemiz sayfasındaki banner düzeni): sayfa yolu, başlık, metin, görsel | `pages/franchise`, `pages/kariyer`, `pages/kurumsal-cozumler`, `pages/uretim` |
-| `InstagramFeed` | "Instagram" bölümü: kare gönderi ızgarası (temsili görseller) | `pages/index` |
+| `InstagramFeed` | "Instagram" bölümü: kare gönderi ızgarası (hedef sitedeki Instagram görselleri) | `pages/index` |
 | `LoginForm` | e-posta/şifre ile giriş formu (doğrulama + Firebase Auth). | `organisms/LoginModal`, `pages/giris` |
 | `LoginModal` | sayfadan ayrılmadan giriş yapmayı sağlayan pencere | `layouts/default`, `pages/siparis-sorgula` |
 | `MiniCart` | sağdan açılan sepet çekmecesi (hedef sitedeki tasarım) | `layouts/default` |

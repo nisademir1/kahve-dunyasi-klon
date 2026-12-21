@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// ORGANISM: AppPromo — kenardan kenara "Uygulamayı İndir" alanı (beyazdan açık sarıya geçiş, telefon çizimi temsili)
+// ORGANISM: AppPromo — kenardan kenara "Uygulamayı İndir" alanı (beyazdan açık sarıya geçiş, hedef sitedeki telefon görseli)
 </script>
 
 <template>
@@ -17,7 +17,7 @@
         </div>
       </div>
       <div class="app-promo__image" aria-hidden="true">
-        <div class="phone"><div class="phone__screen"><BaseLogo :size="56" /><span /><span /><span /></div></div>
+        <img src="https://1cc70113f19cb055.mncdn.com/kahvedunyasi-prod/assets/home/mockup.png" alt="Kahve Dünyası mobil uygulaması" class="app-promo__mockup" loading="lazy">
       </div>
     </div>
   </section>
@@ -34,6 +34,7 @@
 .store-btn { display: inline-flex; align-items: center; gap: 10px; width: fit-content; padding: 12px 17px; border-radius: 100px; background: var(--black); color: var(--white); font-size: 14px; font-weight: 500; }
 .app-promo__mobile-btn { margin-top: 30px; }
 .app-promo__image { display: flex; justify-content: center; }
+.app-promo__mockup { display: block; width: 100%; max-width: 420px; height: auto; margin-inline: auto; }
 .phone { width: 230px; height: 360px; padding: 12px 12px 0; border-radius: 36px 36px 0 0; background: #1a1a1a; }
 .phone__screen { display: flex; flex-direction: column; align-items: center; gap: 14px; height: 100%; padding-top: 40px; border-radius: 26px 26px 0 0; background: var(--primary-700); }
 .phone__screen span { width: 70%; height: 44px; border-radius: 12px; background: #ffffff30; }

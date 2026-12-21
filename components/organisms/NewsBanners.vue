@@ -2,12 +2,16 @@
 // ORGANISM: NewsBanners — "Haberler ve Fırsatlar": yan yana iki geniş kampanya görseli (kaydırılabilir)
 import type { Banner } from '~/types'
 defineProps<{ banners: Banner[] }>()
+// Görsel açılamazsa kırık resim ikonu yerine bej zemin görünsün
+function onImgError(e: Event) {
+  (e.target as HTMLImageElement).style.visibility = 'hidden'
+}
 </script>
 
 <template>
   <SliderSection title="Haberler Ve Fırsatlar" link="/kampanya" fill>
     <NuxtLink v-for="b in banners" :key="b.id" :to="b.link" class="news">
-      <picture><source media="(max-width: 767px)" :srcset="b.mobileImage"><img :src="b.image" :alt="b.title" class="news__img" loading="lazy"></picture>
+      <img :src="b.image" :alt="b.title" class="news__img" loading="lazy" @error="onImgError">
       <span v-if="b.subtitle" class="news__text"><strong>{{ b.title }}</strong><span>{{ b.subtitle }}</span></span>
     </NuxtLink>
   </SliderSection>
